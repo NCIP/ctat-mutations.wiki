@@ -4,38 +4,7 @@ Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq vari
 # Public and Free Galaxy Instance
 This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). To run the tool locally continue reading.
 
-# Quick Start
-Download and install the resource files following instructions.
 
-Download demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/demo_data.tar.gz
-
-You will need the following files ( found in the resource bundle ):
-
-A reference genome ( fasta )
-A vcf file of all know variants for your reference genome ( vcf, for example a dbSNP vcf )
-2 paired RNASeq samples ( fasta or fasta.qz)
-Either put the ctat_mutations in your path or go to its directory.
-
-Use the following command: Note: values in {} will need to be updated with actual files / options.
-    
-    ctat_mutations \
-    --reference {reference_genome.fa} \
-    --vcf {reference_genome.vcf} \
-    --left {left_sample.fa} \
-    --right {right_sample.fa} \
-    --threads 8 \
-    --cosmic_vcf {cosmic.vcf} \
-    --rediportal {rediportal.txt} \
-    --radar {radar.txt} \
-    --log log.txt \
-    --tissue_type {tissue} \
-    --email {your@email.com} \
-    --cravat_annotation_header { Trinity_CTAT/mutation/headers/cravat_annotation.txt } \
-    --is_hg19 \
-    --out_dir rnaseq_mut_out \
-    --plot \
-    --index {star_index} \
-    --bed {reference.bed}
 
 # Requirements
 The following software is required before running the RNA-Seq variant calling pipeline. Please look below for the supported versions. PLEASE use the supported versions of the tools, other versions are not supported and may not work.
@@ -76,6 +45,39 @@ Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (
     --mutant_tsv CosmicMutantExport.tsv \
     --coding_vcf CosmicCodingMuts.vc.gz \
     --outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf **OR** CosmicCodingMuts_v72_grch38_updated_chr.vcf
+
+# Run Pipeline
+Download and install the resource files following instructions.
+
+Download demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/demo_data.tar.gz
+
+You will need the following files ( found in the resource bundle ):
+
+A reference genome ( fasta )
+A vcf file of all know variants for your reference genome ( vcf, for example a dbSNP vcf )
+2 paired RNASeq samples ( fasta or fasta.qz)
+Either put the ctat_mutations in your path or go to its directory.
+
+Use the following command: Note: values in {} will need to be updated with actual files / options.
+    
+    ctat_mutations \
+    --reference {reference_genome.fa} \
+    --vcf {reference_genome.vcf} \
+    --left {left_sample.fa} \
+    --right {right_sample.fa} \
+    --threads 8 \
+    --cosmic_vcf {cosmic.vcf} \
+    --rediportal {rediportal.txt} \
+    --radar {radar.txt} \
+    --log log.txt \
+    --tissue_type {tissue} \
+    --email {your@email.com} \
+    --cravat_annotation_header { Trinity_CTAT/mutation/headers/cravat_annotation.txt } \
+    --is_hg19 \
+    --out_dir rnaseq_mut_out \
+    --plot \
+    --index {star_index} \
+    --bed {reference.bed}
 
 Argument Help
 More specific help with command line arguments can be found with the following commands:
