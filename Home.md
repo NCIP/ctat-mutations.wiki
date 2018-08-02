@@ -55,12 +55,27 @@ Make sure to append to your PATH the path to STAR aligner, Picard-Tools and GATK
 
 Two genome versions available hg19 and hg38.
 
-Download the resource files for [hg19](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg19.tar.gz)
+Download the ctat mutation resource files for [hg19](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg19.tar.gz)
 
-Download the resource files for [hg38](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg38.tar.gz)
+Download the ctat mutation resource files for [hg38](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg38.tar.gz)
 
-Next download and install COSMIC 
+Once downloaded follow steps below:
 
+`#Unzip the resource`
+`tar -xvf mutation_resources_hg19.tar.gz or tar -xvf mutation_resources_hg38.tar.gz`
+
+`#Change directory`
+`cd mutation_resources_hg19 or mutation_resources_hg38`
+
+Next download and install [COSMIC resources](https://cancer.sanger.ac.uk/cosmic/download) required in this directory. Depending of the version of genome you need you can install either [hg38](https://cancer.sanger.ac.uk/cosmic/download?genome=38) or [hg19](https://cancer.sanger.ac.uk/cosmic/download?genome=37). You will need to download 2 sets of files: COSMIC Mutation Data (CosmicMutantExport.tsv.gz) and coding VCF File (CosmicCodingMuts.vcf.gz). Please note, for download to succeed you will need to [register and login](https://cancer.sanger.ac.uk/cosmic/login) to their service. 
+
+Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed to integrate these two files.
+
+`#Integrate 2 COSMIC files downloaded`
+`python integrate_cosmic_resouces.py \`
+       `--mutant_tsv CosmicMutantExport.tsv \`
+       `--coding_vcf CosmicCodingMuts.vc.gz \`
+       `--outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf **OR** CosmicCodingMuts_v72_grch38_updated_chr.vcf`
 
 # Pipeline behavior
 Note that if an error occurs on a command, the pipeline should not produce files that would have resulted from that command, so no partial files should be created in the pipeline. As well, if the pipeline was stopped midway for some reason, when ran again with the same settings, the pipeline will pick-up where it left off.
