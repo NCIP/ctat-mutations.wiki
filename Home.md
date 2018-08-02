@@ -1,15 +1,19 @@
 # Overview
 Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq variant calling, several sources of variant annotation, and filtering based on CRAVAT.
 
-# Public and Free Galaxy Instance
-This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). To run the tool locally continue reading.
+You can run the pipeline 2 ways:
+1. [Public and Free Galaxy Instance](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#public-and-free-galaxy-instance)
+2. [Run pipeline locally](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#run-pipeline-locally)
 
+## Public and Free Galaxy Instance
+This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). 
 
+## Run pipeline locally
 
-# Requirements
+### Requirements
 The following software is required before running the RNA-Seq variant calling pipeline. Please look below for the supported versions. PLEASE use the supported versions of the tools, other versions are not supported and may not work.
 
-## Current versions
+### Current versions
 At the time of writing this documentation the following versions of software are being used successfully. Other versions of the software dependencies may also be viable but are not supported.
 
 1. [GATK](https://software.broadinstitute.org/gatk/gatk4) 
@@ -20,7 +24,7 @@ At the time of writing this documentation the following versions of software are
 
 Make sure to append to your PATH the path to STAR aligner, Picard-Tools and GATK jars.
 
-## Resources and installation:
+### Resources and installation:
 
 Two genome versions available hg19 and hg38.
 
@@ -46,7 +50,7 @@ Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (
     --coding_vcf CosmicCodingMuts.vc.gz \
     --outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf **OR** CosmicCodingMuts_v72_grch38_updated_chr.vcf
 
-# Run Pipeline
+### Run Pipeline
 Download and install the resource files following instructions.
 
 Download demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/demo_data.tar.gz
@@ -72,8 +76,8 @@ Use the following command: Note: values in {} will need to be updated with actua
     --log log.txt \
     --tissue_type {tissue} \
     --email {your@email.com} \
-    --cravat_annotation_header { Trinity_CTAT/mutation/headers/cravat_annotation.txt } \
-    --is_hg19 \
+    --cravat_annotation_header { ctat-mutations/headers/cravat_annotation.txt } \
+    --is_hg19 \ #skip this if running hg38
     --out_dir rnaseq_mut_out \
     --plot \
     --index {star_index} \
