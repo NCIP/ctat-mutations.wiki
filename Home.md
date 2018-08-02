@@ -28,21 +28,24 @@ Make sure to append to your PATH the path to STAR aligner, Picard-Tools and GATK
 
 Two genome versions available hg19 and hg38.
 
-Download the ctat mutation resource files for [hg19](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg19.tar.gz)
+Download the ctat mutation resource files for [hg19](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg19.tar.gz) 
+
+OR
 
 Download the ctat mutation resource files for [hg38](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg38.tar.gz)
 
+
 Once downloaded follow steps below:
 
-    #Unzip the resource\
-    tar -xvf mutation_resources_hg19.tar.gz or tar -xvf mutation_resources_hg38.tar.gz`
+    #Unzip the resource
+    tar -xvf mutation_resources_hg19.tar.gz or tar -xvf mutation_resources_hg38.tar.gz
 
-    #Change directory\
+    #Change directory
     cd mutation_resources_hg19 or mutation_resources_hg38
 
-Next download and install [COSMIC resources](https://cancer.sanger.ac.uk/cosmic/download) required in this directory. Depending of the version of genome you need you can install either [hg38](https://cancer.sanger.ac.uk/cosmic/download?genome=38) or [hg19](https://cancer.sanger.ac.uk/cosmic/download?genome=37). You will need to download 2 sets of files: COSMIC Mutation Data (CosmicMutantExport.tsv.gz) and coding VCF File (CosmicCodingMuts.vcf.gz). Please note, for download to succeed you will need to [register and login](https://cancer.sanger.ac.uk/cosmic/login) to their service. 
+Next download and install [COSMIC resources](https://cancer.sanger.ac.uk/cosmic/download) required in this directory. Depending of the version of genome you need you can install either [COSMIC's hg38](https://cancer.sanger.ac.uk/cosmic/download?genome=38) or [COSMIC's hg19](https://cancer.sanger.ac.uk/cosmic/download?genome=37). You will need to download 2 sets of files: COSMIC Mutation Data (CosmicMutantExport.tsv.gz) and coding VCF File (CosmicCodingMuts.vcf.gz). Please note, for download to succeed you will need to [register and login](https://cancer.sanger.ac.uk/cosmic/login) to their service. 
 
-Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed to integrate these two files. You will find this script in the CTAT mutation resource bundle downloaded.
+Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed to integrate these two files. You will find this script in the [CTAT mutation resource bundle](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#resources-and-installation) downloaded.
 
     #Integrate 2 COSMIC files downloaded 
     python integrate_cosmic_resouces.py \
@@ -51,7 +54,6 @@ Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (
     --outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf **OR** CosmicCodingMuts_v72_grch38_updated_chr.vcf
 
 ### Run Pipeline
-Download and install the resource files following instructions.
 
 Download demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/demo_data.tar.gz
 
@@ -61,6 +63,11 @@ A reference genome ( fasta )
 A vcf file of all know variants for your reference genome ( vcf, for example a dbSNP vcf )
 2 paired RNASeq samples ( fasta or fasta.qz)
 Either put the ctat_mutations in your path or go to its directory.
+
+Git Clone the repo
+
+    #Git clone
+    git clone https://github.com/NCIP/ctat-mutations.git
 
 Use the following command: Note: values in {} will need to be updated with actual files / options.
     
