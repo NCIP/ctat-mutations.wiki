@@ -90,7 +90,5 @@ Use the following command: Note: values in {} will need to be updated with actua
     --index {star_index} \
     --bed {reference.bed}
 
-Argument Help
-More specific help with command line arguments can be found with the following commands:
-
-python ctat_mutations --help
+## User support
+Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
