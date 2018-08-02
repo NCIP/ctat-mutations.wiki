@@ -5,7 +5,7 @@ Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq vari
 This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). To run the tool locally continue reading.
 
 # Quick Start
-Download and install the resource files following instructions 
+Download and install the resource files following instructions.
 
 Download demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/demo_data.tar.gz
 
@@ -40,35 +40,27 @@ Use the following command: Note: values in {} will need to be updated with actua
 # Requirements
 The following software is required before running the RNA-Seq variant calling pipeline. Please look below for the supported versions. PLEASE use the supported versions of the tools, other versions are not supported and may not work.
 
-# Current versions
+## Current versions
 At the time of writing this documentation the following versions of software are being used successfully. Other versions of the software dependencies may also be viable but are not supported.
 
-GATK
-gatk-package-4.0.1.2-local.jar
-http://www.broadinstitute.org/gatk
-Java
-java version "1.8.0_121"
-Java(TM) SE Runtime Environment (build 1.8.0_121-b13)
-Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
-PICARD tools
-AddOrReplaceReadGroups.jar
-Version: 1.764(96ec474b689a429463e04256383babd1f62efd88_1410735622)
-MarkDUplicates.jar
-Version: 1.764(96ec474b689a429463e04256383babd1f62efd88_1410735622)
-http://broadinstitute.github.io/picard
-Python
-Python 2.7.1 (r271:86832, Apr 17 2012, 22:46:32)
-[GCC 4.4.3] on linux2
-R
-R version 3.0.2 (2013-09-25) -- "Frisbee Sailing" (64-bit)
-http://cran.r-project.org
-STAR Aligner
-2.5.2b
-https://github.com/alexdobin/STAR
-Make sure to append to your PATH the path the STAR aligner, Picard-Tools and GATK jars are available.
+1. [GATK](https://software.broadinstitute.org/gatk/gatk4) 
+2. [Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+3. [Python 2.7](https://www.python.org/download/releases/2.7/)
+4. [PICARD tools 1.118](https://github.com/broadinstitute/picard/tree/1.118)
+5. [STAR Aligner 2.5.2b](https://github.com/alexdobin/STAR/tree/2.5.2b) 
 
-# Resources:
-Download the resource files for HG19 at https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources.tar.gz
+Make sure to append to your PATH the path to STAR aligner, Picard-Tools and GATK jars.
+
+## Resources and installation:
+
+Two genome versions available hg19 and hg38.
+
+Download the resource files for [hg19](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg19.tar.gz)
+
+Download the resource files for [hg38](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg38.tar.gz)
+
+Next download and install COSMIC 
+
 
 # Pipeline behavior
 Note that if an error occurs on a command, the pipeline should not produce files that would have resulted from that command, so no partial files should be created in the pipeline. As well, if the pipeline was stopped midway for some reason, when ran again with the same settings, the pipeline will pick-up where it left off.
