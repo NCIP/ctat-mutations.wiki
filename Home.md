@@ -17,7 +17,7 @@ A vcf file of all know variants for your reference genome ( vcf, for example a d
 Either put the ctat_mutations in your path or go to its directory.
 
 Use the following command: Note: values in {} will need to be updated with actual files / options.
-
+    
     ctat_mutations \
     --reference {reference_genome.fa} \
     --vcf {reference_genome.vcf} \
@@ -61,36 +61,23 @@ Download the ctat mutation resource files for [hg38](https://data.broadinstitute
 
 Once downloaded follow steps below:
 
-`#Unzip the resource`
-`tar -xvf mutation_resources_hg19.tar.gz or tar -xvf mutation_resources_hg38.tar.gz`
+    #Unzip the resource\
+    tar -xvf mutation_resources_hg19.tar.gz or tar -xvf mutation_resources_hg38.tar.gz`
 
-`#Change directory`
-`cd mutation_resources_hg19 or mutation_resources_hg38`
+    #Change directory\
+    cd mutation_resources_hg19 or mutation_resources_hg38
 
 Next download and install [COSMIC resources](https://cancer.sanger.ac.uk/cosmic/download) required in this directory. Depending of the version of genome you need you can install either [hg38](https://cancer.sanger.ac.uk/cosmic/download?genome=38) or [hg19](https://cancer.sanger.ac.uk/cosmic/download?genome=37). You will need to download 2 sets of files: COSMIC Mutation Data (CosmicMutantExport.tsv.gz) and coding VCF File (CosmicCodingMuts.vcf.gz). Please note, for download to succeed you will need to [register and login](https://cancer.sanger.ac.uk/cosmic/login) to their service. 
 
-Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed to integrate these two files.
+Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed to integrate these two files. You will find this script in the CTAT mutation resource bundle downloaded.
 
-`#Integrate 2 COSMIC files downloaded`
-`python integrate_cosmic_resouces.py \`
-       `--mutant_tsv CosmicMutantExport.tsv \`
-       `--coding_vcf CosmicCodingMuts.vc.gz \`
-       `--outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf **OR** CosmicCodingMuts_v72_grch38_updated_chr.vcf`
-
-# Pipeline behavior
-Note that if an error occurs on a command, the pipeline should not produce files that would have resulted from that command, so no partial files should be created in the pipeline. As well, if the pipeline was stopped midway for some reason, when ran again with the same settings, the pipeline will pick-up where it left off.
-
-There is an option to run the pipeline with a clean command line argument. This is not a default behavior. If used, when an intermediary file is made in the pipeline that is not an input file and not a final result, it is only kept until it is no longer needed for commands and then it is deleted. This keeps the footprint of the run down.
-
-If any of these behaviors are not true, please let me know ttickle@broadinstitute.org
-
-Gzipped files
-The pipeline recognizes the .gz extension and any commands using this will automatically have the .gz file unzipped and piped in for use making any command compatible with zipped files. Please use them space footprints.
-
-Updating paths
-Several jars are used in this pipeline. If you need, you may supply the path of any command. This occurs with the -u/update command .
+    #Integrate 2 COSMIC files downloaded 
+    python integrate_cosmic_resouces.py \
+    --mutant_tsv CosmicMutantExport.tsv \
+    --coding_vcf CosmicCodingMuts.vc.gz \
+    --outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf **OR** CosmicCodingMuts_v72_grch38_updated_chr.vcf
 
 Argument Help
 More specific help with command line arguments can be found with the following commands:
 
-python rnaseq_mutation_pipeline.py --help
+python ctat_mutations --help
