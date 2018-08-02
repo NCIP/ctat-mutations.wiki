@@ -21,6 +21,7 @@ At the time of writing this documentation the following versions of software are
 3. [Python 2.7](https://www.python.org/download/releases/2.7/)
 4. [PICARD tools 1.118](https://github.com/broadinstitute/picard/tree/1.118)
 5. [STAR Aligner 2.5.2b](https://github.com/alexdobin/STAR/tree/2.5.2b) 
+6. [Samtools 1.3](http://www.htslib.org/doc/samtools-1.3.html)
 
 Make sure to append to your PATH the path to STAR aligner, Picard-Tools and GATK jars.
 
