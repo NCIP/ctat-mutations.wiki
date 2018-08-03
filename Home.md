@@ -128,7 +128,7 @@ awk '{print $1 "\t" ($2 - 1) "\t" $2}' rediportal.txt > rediportal_hg37.bed
 Use LiftOver
 ```
 ##### RADAR annotations
-Download RADAR annotations for [Hg19](http://lilab.stanford.edu/GokulR/database/Human_AG_all_hg19_v2.txt).
+Download RADAR annotations for [Hg19](http://lilab.stanford.edu/GokulR/database/Human_AG_all_hg19_v2.txt)
 and [Hg38](https://s3.amazonaws.com/biodata/annotation/RADAR/hg38/RADAR.bed.gz)
 
 ## User support
