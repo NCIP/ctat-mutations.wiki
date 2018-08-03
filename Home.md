@@ -85,7 +85,7 @@ Use the following command: Note: values in {} will need to be updated with actua
     --tissue_type {tissue} \
     --email {your@email.com} \
     --cravat_annotation_header { ctat-mutations/headers/cravat_annotation.txt } \
-    --is_hg19 \ #skip this if running hg38
+    --is_hg19 \ (Use --is_hg38 for hg38)
     --out_dir rnaseq_mut_out \
     --plot \
     --index {star_index} \
