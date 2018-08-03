@@ -29,11 +29,11 @@ Make sure to append to your PATH the path to STAR aligner, Picard-Tools and GATK
 
 Two genome versions available hg19 and hg38.
 
-Download the ctat mutation resource files for [hg19](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg19.tar.gz) 
+Download the ctat mutation resource files for [hg19](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutations_resources_hg19.tar.gz) 
 
 OR
 
-Download the ctat mutation resource files for [hg38](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_resources_hg38.tar.gz)
+Download the ctat mutation resource files for [hg38](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutations_resources_hg38.tar.gz)
 
 
 Once downloaded follow steps below:
