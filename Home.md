@@ -103,5 +103,27 @@ Use the following command: Note: values in {} will need to be updated with actua
     --index {star_index} \
     --bed {reference.bed}
 
+The following arguments are optional and needed to turn on CRAVAT associated functionality:
+```
+--tissue_type
+--email
+--cravat_annotation_header
+--is_hg19 or --is_hg38
+```
+The following arguments are optional and needed for RNA editing filtering:
+```
+--rediportal
+--radar
+```
+
+The following arguments are needed for some of the functionality involved in annotation and filtering:
+```
+--cosmic_vcf
+```
+(Please download from http://cancer.sanger.ac.uk/cosmic, bgzip, and make sure Chr nomenclature matches).
+```
+--vcf
+```
+
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
