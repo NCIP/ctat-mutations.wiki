@@ -5,6 +5,15 @@ You can run the pipeline 2 ways:
 1. [Public and Free Galaxy Instance](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#public-and-free-galaxy-instance)
 2. [Run pipeline locally](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#run-pipeline-locally)
 
+## DBSNP annotations
+The dbsnp annotations in the resource bundle are postprocessed to generate a *.gz file and an index file
+```
+# gzip the vcf file
+bgzip -c dbsnp.vcf > dbsnp.vcf.gz
+
+# Create index
+java -jar gatk.jar IndexFeatureFile -F dbsnp.vcf.gz
+```
 ## Public and Free Galaxy Instance
 This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). 
 
