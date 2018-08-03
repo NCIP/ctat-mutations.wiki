@@ -120,7 +120,7 @@ bgzip -c dbsnp.vcf > dbsnp.vcf.gz
 java -jar gatk.jar IndexFeatureFile -F dbsnp.vcf.gz
 ```
 ##### REDIportal annotations
-For hg19, the dataset for REDIportal annotation was downloaded from http://srv00.recas.ba.infn.it/atlas/download.html
+For hg19, the dataset for REDIportal annotation was downloaded from http://srv00.recas.ba.infn.it/atlas/download.html  
 For hg38 conversion, we used [LiftOver](http://genome.ucsc.edu/cgi-bin/hgLiftOver)
 ```
 Convert the hg19 dataset to bed format:
@@ -128,7 +128,7 @@ awk '{print $1 "\t" ($2 - 1) "\t" $2}' rediportal.txt > rediportal_hg37.bed
 Use LiftOver
 ```
 ##### RADAR annotations
-Download RADAR annotations for [Hg19](http://lilab.stanford.edu/GokulR/database/Human_AG_all_hg19_v2.txt)
+The RADAR annotations were downloaded for [Hg19](http://lilab.stanford.edu/GokulR/database/Human_AG_all_hg19_v2.txt)
 and [Hg38](https://s3.amazonaws.com/biodata/annotation/RADAR/hg38/RADAR.bed.gz)
 
 ## User support
