@@ -52,7 +52,7 @@ Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (
     python integrate_cosmic_resouces.py \
     --CosmicMutantExport CosmicMutantExport.tsv.gz \
     --CosmicCodingMuts CosmicCodingMuts.vcf.gz \
-    --outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf.gz #**OR** CosmicCodingMuts_v72_grch38_updated_chr.vcf.gz
+    --outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf.gz # OR CosmicCodingMuts_v72_grch38_updated_chr.vcf.gz
 
 ### Run Pipeline
 
