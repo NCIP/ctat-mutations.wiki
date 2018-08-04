@@ -46,13 +46,13 @@ Once downloaded follow steps below:
 
 Next download and install [COSMIC resources](https://cancer.sanger.ac.uk/cosmic/download) required in this directory. Depending of the version of genome you need you can install either [COSMIC's hg38](https://cancer.sanger.ac.uk/cosmic/download?genome=38) or [COSMIC's hg19](https://cancer.sanger.ac.uk/cosmic/download?genome=37). You will need to download 2 sets of files: COSMIC Mutation Data (CosmicMutantExport.tsv.gz) and coding VCF File (CosmicCodingMuts.vcf.gz). Please note, for download to succeed you will need to [register and login](https://cancer.sanger.ac.uk/cosmic/login) to their service. 
 
-Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed to integrate these two files. You will find this script in the [CTAT mutation resource bundle](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#resources-and-installation) downloaded.
+Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed to integrate these two files. You will find this script in ctat-mutations repo.
 
     #Integrate 2 COSMIC files downloaded 
     python integrate_cosmic_resouces.py \
-    --mutant_tsv CosmicMutantExport.tsv \
-    --coding_vcf CosmicCodingMuts.vc.gz \
-    --outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf **OR** CosmicCodingMuts_v72_grch38_updated_chr.vcf
+    --CosmicMutantExport CosmicMutantExport.tsv.gz \
+    --CosmicCodingMuts CosmicCodingMuts.vcf.gz \
+    --outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf.gz #**OR** CosmicCodingMuts_v72_grch38_updated_chr.vcf.gz
 
 ### Run Pipeline
 
