@@ -2,16 +2,13 @@
 Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq variant calling, several sources of variant annotation, and filtering based on CRAVAT.
 
 You can run the pipeline 2 ways:
-1. [Public and Free Galaxy Instance](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#public-and-free-galaxy-instance)
-2. [Run pipeline locally](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#run-pipeline-locally)
+1. [Install and Run pipeline locally](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#run-pipeline-locally)
+2. [Public and Free Galaxy Instance](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#public-and-free-galaxy-instance)
 
-## Public and Free Galaxy Instance
-This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). 
-
-## Run pipeline locally
+## Install and Run pipeline locally
 
 ### Requirements
-The following software is required before running the RNA-Seq variant calling pipeline. Please look below for the supported versions. PLEASE use the supported versions of the tools, other versions are not supported and may not work.
+The following software is required before running the RNA-Seq variant calling pipeline. Look below for the supported versions. PLEASE use the supported versions of the tools, other versions are not supported and may not work.
 
 ### Current versions
 At the time of writing this documentation the following versions of software are being used successfully. Other versions of the software dependencies may also be viable but are not supported.
@@ -23,36 +20,47 @@ At the time of writing this documentation the following versions of software are
 5. [STAR Aligner 2.5.2b](https://github.com/alexdobin/STAR/tree/2.5.2b) 
 6. [Samtools 1.3](http://www.htslib.org/doc/samtools-1.3.html)
 
-Make sure to append to your PATH the path to STAR aligner, Picard-Tools and GATK jars.
+### Installation via cloning
+git clone https://github.com/NCIP/ctat-mutations.git
 
 ### Resources and installation:
 
-Two genome versions available hg19 and hg38.
+Two genome versions available hg19 and hg38. Follow 4 steps below depending on version you choose:
 
-Download the ctat mutation resource files for [hg19](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutations_resources_hg19.tar.gz) 
+1. Download [hg19 CTAT_GENOME_LIB](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/GRCh37_v19_CTAT_lib_Feb092018.plug-n-play.tar.gz)
+
+2. Download [ctat mutation resource for hg19](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_lib.hg19.tar.gz)
+
+3. Uncompress GRCh37_v19_CTAT_lib_Feb092018.plug-n-play.tar.gz
+
+    tar -xvf GRCh37_v19_CTAT_lib_Feb092018.plug-n-play.tar.gz
+
+4. Move mutation_lib.hg19.tar.gz into GRCh37_v19_CTAT_lib_Feb092018/
 
 OR
 
-Download the ctat mutation resource files for [hg38](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutations_resources_hg38.tar.gz)
+1. Download the [hg38 CTAT_GENOME_LIB](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/GRCh38_v27_CTAT_lib_Feb092018.plug-n-play.tar.gz)
 
+2. Download the [ctat mutation resource for hg38](https://data.broadinstitute.org/Trinity/CTAT/mutation/mutation_lib.hg38.tar.gz) 
 
-Once downloaded follow steps below:
+3. Uncompress GRCh38_v27_CTAT_lib_Feb092018.plug-n-play.tar.gz
 
-    #Unzip the resource
-    tar -xvf mutation_resources_hg19.tar.gz or tar -xvf mutation_resources_hg38.tar.gz
+    tar -xvf GRCh38_v27_CTAT_lib_Feb092018.plug-n-play.tar.gz
 
-    #Change directory
-    cd mutation_resources_hg19 or mutation_resources_hg38
+4. Move mutation_lib.hg38.tar.gz into GRCh38_v27_CTAT_lib_Feb092018/
 
-Next download and install [COSMIC resources](https://cancer.sanger.ac.uk/cosmic/download) required in this directory. Depending of the version of genome you need you can install either [COSMIC's hg38](https://cancer.sanger.ac.uk/cosmic/download?genome=38) or [COSMIC's hg19](https://cancer.sanger.ac.uk/cosmic/download?genome=37). You will need to download 2 sets of files: COSMIC Mutation Data (CosmicMutantExport.tsv.gz) and coding VCF File (CosmicCodingMuts.vcf.gz). Please note, for download to succeed you will need to [register and login](https://cancer.sanger.ac.uk/cosmic/login) to their service. 
+Next download [COSMIC resources](https://cancer.sanger.ac.uk/cosmic/download) required in this directory. Depending on the version of genome you need you can install either [COSMIC's hg38](https://cancer.sanger.ac.uk/cosmic/download?genome=38) or [COSMIC's hg19](https://cancer.sanger.ac.uk/cosmic/download?genome=37). You will need to download 2 sets of files: COSMIC Mutation Data (CosmicMutantExport.tsv.gz) and COSMIC Coding Mutation VCF File (CosmicCodingMuts.vcf.gz). Please note, for download to succeed you will need to [register and login](https://cancer.sanger.ac.uk/cosmic/login) to their service. 
 
-Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed to integrate these two files. You will find this script in ctat-mutations repo.
+Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed with mutation lib instegration step which will integrate the mutation resource with CTAT_GENOME_LIB. You will find this script in ctat-mutations repo in 'src' directory.
 
-    #Integrate 2 COSMIC files downloaded 
-    python integrate_cosmic_resouces.py \
+    #Integrate CTAT mutations lib with CTAT genome library
+    python ctat-mutation-lib-integration.py \
     --CosmicMutantExport CosmicMutantExport.tsv.gz \
     --CosmicCodingMuts CosmicCodingMuts.vcf.gz \
-    --outfile CosmicCodingMuts_v72_grch37_updated_chr.vcf.gz # OR CosmicCodingMuts_v72_grch38_updated_chr.vcf.gz
+    --genome_lib_dir GRCh37_v19_CTAT_lib_Feb092018/ # OR GRCh38_v27_CTAT_lib_Feb092018/
+
+## Public and Free Galaxy Instance
+This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). 
 
 ### Run Pipeline
 
