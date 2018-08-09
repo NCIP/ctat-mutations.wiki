@@ -3,7 +3,7 @@ Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq vari
 
 You can run the pipeline 2 ways:
 1. [Install and Run pipeline locally](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#run-pipeline-locally)
-2. [Public and Free Galaxy Instance](https://github.com/NCIP/ctat-mutations/wiki/Home/_edit#public-and-free-galaxy-instance)
+2. [Public and Free Galaxy Instance](https://github.com/NCIP/ctat-mutations/wiki#public-and-free-galaxy-instance)
 
 ## Install and Run pipeline locally
 
