@@ -81,6 +81,7 @@ The following arguments are needed for some of the functionality involved in ann
 ```
 --cosmic_vcf (Please refer to Resources and Installation section for COSMIC installation)
 --vcf
+```
 
 ## Public and Free Galaxy Instance
 This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). 
