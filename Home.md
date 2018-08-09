@@ -27,9 +27,6 @@ git clone https://github.com/NCIP/ctat-mutations.git
 
 Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/mutation_lib_prep) on prepping the mutation genome resources.
 
-## Public and Free Galaxy Instance
-This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). 
-
 ### Run Pipeline
 
 Download demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/demo_data.tar.gz
@@ -84,6 +81,9 @@ The following arguments are needed for some of the functionality involved in ann
 ```
 --cosmic_vcf (Please refer to Resources and Installation section for COSMIC installation)
 --vcf
+
+## Public and Free Galaxy Instance
+This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). 
 
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
