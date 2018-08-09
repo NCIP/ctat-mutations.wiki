@@ -20,7 +20,7 @@ At the time of writing this documentation the following versions of software are
 5. [STAR Aligner 2.5.2b](https://github.com/alexdobin/STAR/tree/2.5.2b) 
 6. [Samtools 1.3](http://www.htslib.org/doc/samtools-1.3.html)
 
-### Installation via cloning
+### Clone Repo
 git clone https://github.com/NCIP/ctat-mutations.git
 
 ### Resources and installation:
@@ -52,6 +52,9 @@ OR
 Next download [COSMIC resources](https://cancer.sanger.ac.uk/cosmic/download) required in this directory. Depending on the version of genome you need you can install either [COSMIC's hg38](https://cancer.sanger.ac.uk/cosmic/download?genome=38) or [COSMIC's hg19](https://cancer.sanger.ac.uk/cosmic/download?genome=37). You will need to download 2 sets of files: COSMIC Mutation Data (CosmicMutantExport.tsv.gz) and COSMIC Coding Mutation VCF File (CosmicCodingMuts.vcf.gz). Please note, for download to succeed you will need to [register and login](https://cancer.sanger.ac.uk/cosmic/login) to their service. 
 
 Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed with mutation lib instegration step which will integrate the mutation resource with CTAT_GENOME_LIB. You will find this script in ctat-mutations repo in 'src' directory.
+
+    #Keep Picard in PICARD_HOME environmental variable like so
+    export PICARD_HOME=/path/to/picard
 
     #Integrate CTAT mutations lib with CTAT genome library
     python ctat-mutation-lib-integration.py \
