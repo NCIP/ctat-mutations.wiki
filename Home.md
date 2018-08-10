@@ -52,8 +52,8 @@ Use the following command: Note: values in {} will need to be updated with actua
     --right {right_sample.fa} \
     --threads 8 \
     --cosmic_vcf {cosmic.vcf} \
-    --rediportal {rediportal.txt} \
-    --radar {radar.txt} \
+    --rediportal \
+    --radar \
     --log log.txt \
     --tissue_type {tissue} \
     --email {your@email.com} \
