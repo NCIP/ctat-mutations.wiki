@@ -27,61 +27,45 @@ git clone https://github.com/NCIP/ctat-mutations.git
 
 Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/mutation_lib_prep) on prepping the mutation genome resources.
 
-### Run Pipeline
+### Run Pipeline (Usage)
 
-Download demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/demo_data.tar.gz
+Please install and set up genome resource directory before running the pipeline.
 
-You will need the following files ( found in the resource bundle ):
+1. Download and uncompress demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/demo_data.tar.gz. 
 
-A reference genome ( fasta )
-A vcf file of all know variants for your reference genome ( vcf, for example a dbSNP vcf )
-2 paired RNASeq samples ( fasta or fasta.qz)
-Either put the ctat_mutations in your path or go to its directory.
+2. Use the following command to run the pipeline: 
+   Note: values in {} will need to be updated with actual files / options.
+   ``` 
+   python ctat-mutations/ctat_mutations \
+   --plot \
+   --out_dir {OUT_DIR} \
+   --threads 8 \ 
+   --log {OUT_DIR}/variant_calling.log \
+   --variant_filtering_mode GATK \
+   --left {demo_data}/FLI1.left.fq \
+   --right {demo_data}/FLI1.right.fq \
+   --variant_call_mode GATK \
+   --tissue_type Other \
+   --email bankapur@broadinstitute.org
 
-Git Clone the repo
+   #The following arguments are optional and needed to turn on CRAVAT associated functionality:
 
-    #Git clone
-    git clone https://github.com/NCIP/ctat-mutations.git
+   --tissue_type
+   --email
+   --cravat_annotation_header
+   --is_hg19 or --is_hg38
 
-Use the following command: Note: values in {} will need to be updated with actual files / options.
-    
-    ctat_mutations \
-    --reference {reference_genome.fa} \
-    --vcf {reference_genome.vcf} \
-    --left {left_sample.fa} \
-    --right {right_sample.fa} \
-    --threads 8 \
-    --cosmic_vcf {cosmic.vcf} \
-    --rediportal \
-    --radar \
-    --log log.txt \
-    --tissue_type {tissue} \
-    --email {your@email.com} \
-    --cravat_annotation_header { ctat-mutations/headers/cravat_annotation.txt } \
-    --is_hg19 \ (Use --is_hg38 for hg38)
-    --out_dir rnaseq_mut_out \
-    --plot \
-    --index {star_index} \
-    --bed {reference.bed}
+   #The following arguments are optional and needed for RNA editing filtering:
 
-The following arguments are optional and needed to turn on CRAVAT associated functionality:
-```
---tissue_type
---email
---cravat_annotation_header
---is_hg19 or --is_hg38
-```
-The following arguments are optional and needed for RNA editing filtering:
-```
---rediportal
---radar
-```
+   --rediportal
+   --radar
 
-The following arguments are needed for some of the functionality involved in annotation and filtering:
-```
---cosmic_vcf (Please refer to Resources and Installation section for COSMIC installation)
---vcf
-```
+
+   #The following arguments are needed for some of the functionality involved in annotation and filtering:
+
+   --cosmic_vcf (Please refer to Resources and Installation section for COSMIC installation)
+   ```
+
 
 ## Public and Free Galaxy Instance
 This tool, as well as others, is installed at Indiana University on a publically available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). 
