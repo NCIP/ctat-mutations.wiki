@@ -29,11 +29,18 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
 
 ### Run Pipeline (Usage)
 
-Please [install](https://github.com/NCIP/ctat-mutations/wiki#install-and-run-pipeline-locally) and [set up genome resource](https://github.com/NCIP/ctat-mutations/wiki#resources-and-installation) directory before running the pipeline.
+**Please [install](https://github.com/NCIP/ctat-mutations/wiki#install-and-run-pipeline-locally) and [set up genome resource](https://github.com/NCIP/ctat-mutations/wiki#resources-and-installation) directory before running the pipeline.**
 
 1. Download and uncompress demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/demo_data.tar.gz. 
 
-2. Use the following command to run the pipeline: 
+2. Set up environment
+   ```
+   export GATK_HOME=/path/to/GATK
+   export PICARD_HOME=/path/to/picard
+   export CTAT_GENOME_LIB=/path/to/installed/ctat_genome_lib
+   ```
+
+3. Use the following command to run the pipeline: 
    Note: values in {} will need to be updated with actual files / options.
    ``` 
    python ctat-mutations/ctat_mutations \
