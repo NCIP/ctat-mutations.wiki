@@ -13,12 +13,13 @@ The following software is required before running the RNA-Seq variant calling pi
 ### Current versions
 At the time of writing this documentation the following versions of software are being used successfully. Other versions of the software dependencies may also be viable but are not supported.
 
-1. [GATK](https://software.broadinstitute.org/gatk/gatk4) 
+1. [GATK4](https://software.broadinstitute.org/gatk/gatk4) 
 2. [Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 3. [Python 2.7](https://www.python.org/download/releases/2.7/)
 4. [PICARD tools 1.118](https://github.com/broadinstitute/picard/tree/1.118)
 5. [STAR Aligner 2.5.2b](https://github.com/alexdobin/STAR/tree/2.5.2b) 
 6. [Samtools 1.3](http://www.htslib.org/doc/samtools-1.3.html)
+7. [bcftools](https://samtools.github.io/bcftools/)
 
 ### Clone Repo
 git clone https://github.com/NCIP/ctat-mutations.git
