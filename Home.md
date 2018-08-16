@@ -46,15 +46,15 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
    ``` 
    python ctat-mutations/ctat_mutations \
    --plot \
-   --out_dir {OUT_DIR} \
-   --threads 8 \ 
-   --log {OUT_DIR}/variant_calling.log \
+   --out_dir varcalling.outdir \
+   --threads 8 \
+   --log  variant_calling.log \
    --variant_filtering_mode GATK \
-   --left {demo_data}/FLI1.left.fq \
-   --right {demo_data}/FLI1.right.fq \
+   --left demo_data/FLI1.left.fq \
+   --right demo_data/FLI1.right.fq \
    --variant_call_mode GATK \
    --tissue_type Other \
-   --email bankapur@broadinstitute.org
+   --email yourname@broadinstitute.org
 
    #The following arguments are optional and needed to turn on CRAVAT associated functionality:
 
