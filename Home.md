@@ -15,11 +15,11 @@ At the time of writing this documentation the following versions of software are
 
 1. [GATK4](https://software.broadinstitute.org/gatk/gatk4) 
 2. [Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-3. [Python 2.7](https://www.python.org/download/releases/2.7/)
-4. [PICARD tools 1.118](https://github.com/broadinstitute/picard/tree/1.118)
-5. [STAR Aligner 2.5.2b](https://github.com/alexdobin/STAR/tree/2.5.2b) 
-6. [Samtools 1.3](http://www.htslib.org/doc/samtools-1.3.html)
-7. [bcftools](https://samtools.github.io/bcftools/)
+3. [Python 2.7 or 3.x](https://www.python.org/)
+4. [PICARD tools](https://broadinstitute.github.io/picard/)
+5. [STAR Aligner](https://github.com/alexdobin/STAR/) 
+6. [Samtools](http://www.htslib.org/)
+7. [Bcftools](http://www.htslib.org/)
 
 ### Clone Repo
 git clone https://github.com/NCIP/ctat-mutations.git
@@ -55,24 +55,7 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
    --variant_call_mode GATK \
    --tissue_type Other \
    --email yourname@broadinstitute.org
-
-   #The following arguments are optional and needed to turn on CRAVAT associated functionality:
-
-   --tissue_type
-   --email
-   --cravat_annotation_header
-   --is_hg19 or --is_hg38
-
-   #The following arguments are optional and needed for RNA editing filtering:
-
-   --rediportal
-   --radar
-
-
-   #The following arguments are needed for some of the functionality involved in annotation and filtering:
-
-   --cosmic_vcf (Please refer to Resources and Installation section for COSMIC installation)
-   ```
+```
 
 
 ## Public and Free Galaxy Instance
