@@ -32,7 +32,7 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
 
 **Please [install](https://github.com/NCIP/ctat-mutations/wiki#install-and-run-pipeline-locally) and [set up genome resource](https://github.com/NCIP/ctat-mutations/wiki#resources-and-installation) directory before running the pipeline.**
 
-1. Download and uncompress demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/demo_data.tar.gz. 
+1. Download and uncompress demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz 
 
 2. Set up environment
    ```
