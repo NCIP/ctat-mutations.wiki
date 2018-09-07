@@ -59,21 +59,22 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
 ```
 ### Main Output
 cancer.tab - This is main output file of this pipeline which has all the cancer variants detected in the sample. Following are the column headers and its description:
-CHROM 
-POS 
-REF 
-ALT 
-GENE  
-DP  
-QUAL  
-MQ  
-SAO 
+
+CHROM - chromosome
+POS - The 1-based position of the variation on the given sequence.
+REF - Base(s) at position in the reference genome (hg38)
+ALT - Alternate base(s)
+GENE - 
+DP - combined depth across samples
+QUAL - A quality score associated with the inference of the given alleles.
+MQ - RMS mapping quality
+SAO - 
 NSF
 NSM 
 NSN 
 TUMOR 
 TISSUE  
-COSMIC_ID 
+COSMIC_ID - COSMIC ID
 KGPROD  
 RS  
 PMC 
