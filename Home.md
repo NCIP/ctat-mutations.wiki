@@ -59,7 +59,7 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
 ```
 ### Description of outputs
 **annotated_min_filtered.vcf.gz**  - bcftools annotates file obtained from CRAVAT generated output 
-**refGene.sort.bed **- reference sorted BED file 				    
+**refGene.sort.bed**- reference sorted BED file 				    
 **variants_initial_filtering_clean_snp_RNAedit.vcf.gz.csi** - indexed filtered RNAedit filter applied file
 **cancer.tab** - CRAVAT generated VCF file converted to tab delimited format	       
 **variants.vcf** - GATK’s Haplotype caller generates this file which is in VCF format with raw, unfiltered SNP and indel calls.				    
@@ -69,7 +69,7 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
 **variants_initial_filtering_clean_snp_RNAedit.vcf_snpeff.vcf** - 
 **variants_initial_filtering.vcf** - initially filtered variants file by VariantFiltration in GATK4. 
 **variants_initial_filtering.vcf.idx** - indexed filtered vcf file		    **variants_initial_filtering_clean_snp_RNAedit.vcf_snpeff_updated.vcf.gz** - snpeff annotated variants filtered file
-**mutation_inspector.json**  - JSON file including all mutations, required for visualization     
+**mutation_inspector.json** - JSON file including all mutations, required for visualization     
 **variants_initial_filtering_clean_snp_RNAedit.vcf.gz**  - RNAedit variant filters REDIportal and RADAR applied.
 **variants_initial_filtering_clean_snp_RNAedit.vcf_snpeff_updated.vcf.gz.csi** - indexed snpeff annotated variants filtered file
 
