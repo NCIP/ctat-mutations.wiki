@@ -57,7 +57,32 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
    --tissue_type Other \
    --email yourname@broadinstitute.org
 ```
-### Description of outputs
+### Main Output
+cancer.tab - This is main output file of this pipeline which has all the cancer variants detected in the sample. Following are the column headers and its description:
+CHROM 
+POS 
+REF 
+ALT 
+GENE  
+DP  
+QUAL  
+MQ  
+SAO 
+NSF
+NSM 
+NSN 
+TUMOR 
+TISSUE  
+COSMIC_ID 
+KGPROD  
+RS  
+PMC 
+CHASM_PVALUE  
+CHASM_FDR 
+VEST_PVALUE 
+VEST_FDR
+
+### Description of all outputs
 **annotated_min_filtered.vcf.gz**- bcftools annotates file obtained from CRAVAT generated output 
 **refGene.sort.bed**- reference sorted BED file 				    
 **variants_initial_filtering_clean_snp_RNAedit.vcf.gz.csi**- indexed filtered RNAedit filter applied file
