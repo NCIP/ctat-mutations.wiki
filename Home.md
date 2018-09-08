@@ -65,23 +65,23 @@ POS - The 1-based position of the variation on the given sequence.
 REF - Base(s) at position in the reference genome (hg38)  
 ALT - Alternate base(s)  
 GENE -   
-DP - combined depth across samples  
-QUAL - A quality score associated with the inference of the given alleles.  
-MQ - RMS mapping quality  
-SAO - 
-NSF
-NSM 
-NSN 
-TUMOR 
-TISSUE  
-COSMIC_ID - COSMIC ID
-KGPROD  
-RS  
-PMC 
-CHASM_PVALUE  
-CHASM_FDR 
-VEST_PVALUE 
-VEST_FDR
+DP - combined depth across samples    
+QUAL - A quality score associated with the inference of the given alleles.    
+MQ - RMS mapping quality    
+SAO -   
+NSF  
+NSM   
+NSN   
+TUMOR   
+TISSUE    
+COSMIC_ID - COSMIC ID  
+KGPROD    
+RS    
+PMC   
+CHASM_PVALUE    
+CHASM_FDR   
+VEST_PVALUE   
+VEST_FDR  
 
 ### Description of all outputs
 **annotated_min_filtered.vcf.gz**- bcftools annotates file obtained from CRAVAT generated output 
