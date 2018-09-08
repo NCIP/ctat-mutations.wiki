@@ -58,7 +58,7 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
    --email yourname@broadinstitute.org
 ```
 ### Main Output
-cancer.tab - This is main output file of this pipeline which has all the cancer variants detected in the sample. Following are the column headers and its description:
+**cancer.tab** - This is main output file of this pipeline which has all the cancer variants detected in the sample. Following are the column headers and its description:
 
 CHROM - chromosome  
 POS - The 1-based position of the variation on the given sequence.  
