@@ -69,19 +69,19 @@ DP - combined depth across samples
 QUAL - A quality score associated with the inference of the given alleles.    
 MQ - RMS mapping quality    
 SAO -   
-NSF  
-NSM   
-NSN   
-TUMOR   
-TISSUE    
+NSF -   
+NSM -    
+NSN -    
+TUMOR -    
+TISSUE -     
 COSMIC_ID - COSMIC ID  
-KGPROD    
-RS    
-PMC   
-CHASM_PVALUE    
-CHASM_FDR   
-VEST_PVALUE   
-VEST_FDR  
+KGPROD -     
+RS -     
+PMC -    
+CHASM_PVALUE - Empirical p-value (probability that passenger variant is misclassified as a driver).      
+CHASM_FDR - False discovery rate expected (Benjamini-Hochberg multiple testing correction).     
+VEST_PVALUE - Empirical p-value (probability that benign variant is misclassified as pathogenic).   
+VEST_FDR - Composite false discovery rate (Benjamini-Hochberg multiple testing correction) for non-silent variants in the gene combined with Stoufferâ€™s Z-score method. 
 
 ### Description of all outputs
 **annotated_min_filtered.vcf.gz**- bcftools annotates file obtained from CRAVAT generated output 
