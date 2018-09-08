@@ -64,20 +64,20 @@ CHROM - chromosome
 POS - The 1-based position of the variation on the given sequence.  
 REF - Base(s) at position in the reference genome (hg38)  
 ALT - Alternate base(s)  
-GENE -   
+GENE -  Gene name 
 DP - combined depth across samples    
 QUAL - A quality score associated with the inference of the given alleles.    
 MQ - RMS mapping quality    
-SAO -   
-NSF -   
-NSM -    
-NSN -    
-TUMOR -    
-TISSUE -     
-COSMIC_ID - COSMIC ID  
-KGPROD -     
-RS -     
-PMC -    
+SAO - An integer that indicates variant allele origin.  The accepted values for this tag are: 0 - unspecified, 1 - Germline, 2 - Somatic, 3 - Both.  Note: "SAO" is "SNP Allele Origin".  We have changed "SNP" to the more inclusive term "variant"; the tag "SAO" remains in the vcf files.   
+NSF - The consequence of the variation is a non-synonymous frameshift -- a coding region variation where one allele in the set changes all downstream amino acids.    
+NSM - The consequence of the variation is a non-synonymous (missense) change -- it is a coding region variation where one allele in the set changes the amino acid, but translation continues.     
+NSN - The consequence of the variation is a non-synonymous stop codon (nonsense) -- it is a coding region variation where one allele in the set changes to a STOP codon (TER or *).   
+TUMOR - Tumor type  
+TISSUE - tissue name      
+COSMIC_ID - COSMIC database ID  
+KGPROD - Indicates the variation was submitted as part of the 1000 Genomes Project      
+RS -  The consequence of the variation is a non-synonymous frameshift -- a coding region variation where one allele in the set changes all downstream amino acids.      
+PMC - Indicates that links exist from the variant's rs record to a PubMed Central article.      
 CHASM_PVALUE - Empirical p-value (probability that passenger variant is misclassified as a driver).      
 CHASM_FDR - False discovery rate expected (Benjamini-Hochberg multiple testing correction).     
 VEST_PVALUE - Empirical p-value (probability that benign variant is misclassified as pathogenic).   
