@@ -49,7 +49,6 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
    --plot \
    --out_dir varcalling.outdir \
    --threads 8 \
-   --log  variant_calling.log \
    --variant_filtering_mode GATK \
    --left demo_data/FLI1.left.fq \
    --right demo_data/FLI1.right.fq \
