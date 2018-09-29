@@ -4,6 +4,7 @@ Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq vari
 You can run the pipeline 2 ways:
 1. [Install and Run pipeline locally](https://github.com/NCIP/ctat-mutations/wiki#run-pipeline-locally)
 2. [Public and Free Galaxy Instance](https://github.com/NCIP/ctat-mutations/wiki#public-and-free-galaxy-instance)
+3. Conda Installation
 
 ## Install and Run pipeline locally
 
@@ -20,6 +21,7 @@ At the time of writing this documentation the following versions of software are
 5. [STAR Aligner](https://github.com/alexdobin/STAR/) 
 6. [Samtools](http://www.htslib.org/)
 7. [Bcftools](http://www.htslib.org/)
+8. [Tabix] (http://www.htslib.org/doc/tabix.html)
 
 ### Clone Repo
 git clone https://github.com/NCIP/ctat-mutations.git
@@ -99,7 +101,13 @@ VEST_FDR - Composite false discovery rate (Benjamini-Hochberg multiple testing c
 **variants_initial_filtering_clean_snp_RNAedit.vcf_snpeff_updated.vcf.gz.csi** - indexed snpeff annotated variants filtered file  
 
 ## Public and Free Galaxy Instance
-This tool, as well as others in Trinity CTAT realm, is installed at Indiana University on a publicly available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login). 
+This tool, as well as others in Trinity CTAT realm, is installed at Indiana University on a publicly available Galaxy instance free to use for cancer research. Please register and use this service (https://galaxy.ncgas-trinity.indiana.edu/user/login).
+
+## Conda Installation
+```
+   conda install ctat-mutations=2.0.0 
+```
+Please note, you still need to set up the resource library and set the CTAT_GENOME_LIB correctly. 
 
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
