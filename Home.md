@@ -109,5 +109,19 @@ This tool, as well as others in Trinity CTAT realm, is installed at Indiana Univ
 ```
 Please note, you still need to [set up the resource library](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/mutation_lib_prep) correctly. 
 
+Invoke the pipeline like so:
+```
+ctat_mutations \
+--plot \
+--out_dir </path/out_dir> \
+--threads 8 \ 
+--variant_filtering_mode GATK \
+--left ctat_mutation_demo_1.fastq \
+--right ctat_mutation_demo_2.fastq \
+--variant_call_mode GATK \
+--tissue_type Other \
+--email <cravat_registered_username@youremail.com>
+```
+
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
