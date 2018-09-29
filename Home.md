@@ -107,7 +107,7 @@ This tool, as well as others in Trinity CTAT realm, is installed at Indiana Univ
 ```
    conda install ctat-mutations=2.0.0 
 ```
-Please note, you still need to set up the resource library and set the CTAT_GENOME_LIB correctly. 
+Please note, you still need to [set up the resource library](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/mutation_lib_prep) correctly. 
 
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
