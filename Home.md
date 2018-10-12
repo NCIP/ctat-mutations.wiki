@@ -21,7 +21,7 @@ At the time of writing this documentation the following versions of software are
 5. [STAR Aligner](https://github.com/alexdobin/STAR/) 
 6. [Samtools](http://www.htslib.org/)
 7. [Bcftools](http://www.htslib.org/)
-8. [Tabix] (http://www.htslib.org/doc/tabix.html)
+8. [Tabix](http://www.htslib.org/doc/tabix.html)
 
 ### Clone Repo
 git clone https://github.com/NCIP/ctat-mutations.git
@@ -32,7 +32,7 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
 
 ### Run Pipeline (Usage)
 
-**Please [install](https://github.com/NCIP/ctat-mutations/wiki#install-and-run-pipeline-locally) required dependencies and [set up genome resource](https://github.com/NCIP/ctat-mutations/wiki#resources-and-installation) directory before running the pipeline.**
+**Please [install](https://github.com/NCIP/ctat-mutations/wiki#install-and-run-pipeline-locally) required dependencies and [set up genome resource](https://github.com/NCIP/ctat-mutations/tree/master/mutation_lib_prep) directory before running the pipeline.**
 
 1. Download and uncompress demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz 
 
