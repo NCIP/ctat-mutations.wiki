@@ -5,48 +5,12 @@ Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq vari
 
 The CTAT-mutations pipeline requires the CTAT-mutations software and companion genomic data resources. See our [instructions for installing CTAT-mutations](CTAT-mutations-installation) for details.
 
+### Running the CTAT-mutations pipeline
 
-You can run the pipeline 2 ways:
-1. [Install and Run pipeline locally](https://github.com/NCIP/ctat-mutations/wiki#run-pipeline-locally)
-
-3. [Conda Installation](https://github.com/NCIP/ctat-mutations/wiki#conda-installation)
-
-## Install and Run pipeline locally
-
-### Requirements
-The following software is required before running the RNA-Seq variant calling pipeline. Look below for the supported versions. PLEASE use the supported versions of the tools, other versions are not supported and may not work.
-
-### Current versions
-At the time of writing this documentation the following versions of software are being used successfully. Other versions of the software dependencies may also be viable but are not supported.
-
-1. [GATK4](https://software.broadinstitute.org/gatk/gatk4) 
-2. [Java 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-3. [Python 2.7 or 3.x](https://www.python.org/)
-4. [PICARD tools](https://broadinstitute.github.io/picard/)
-5. [STAR Aligner](https://github.com/alexdobin/STAR/) 
-6. [Samtools](http://www.htslib.org/)
-7. [Bcftools](http://www.htslib.org/)
-8. [Tabix](http://www.htslib.org/doc/tabix.html)
-
-### Clone Repo
-git clone https://github.com/NCIP/ctat-mutations.git
-
-### Resources and installation:
-
-Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/mutation_lib_prep) on prepping the mutation genome resources.
-
-### Run Pipeline (Usage)
-
-**Please [install](https://github.com/NCIP/ctat-mutations/wiki#install-and-run-pipeline-locally) required dependencies and [set up genome resource](https://github.com/NCIP/ctat-mutations/tree/master/mutation_lib_prep) directory before running the pipeline.**
 
 1. Download and uncompress demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz 
 
-2. Set up environment
-   ```
-   export GATK_HOME=/path/to/GATK
-   export PICARD_HOME=/path/to/picard
-   export CTAT_GENOME_LIB=/path/to/installed/ctat_genome_lib
-   ```
+
 
 3. Use the following command to run the pipeline: 
 
