@@ -20,9 +20,7 @@ Once the software and genome lib have been installed, you can use the following 
 
 
 ### Main Output
-**cancer.tab** - This is main output file of this pipeline which has all the cancer variants detected in the sample. 
-
-[Output files and formats](output-files-and-formats)
+**cancer.tab** - This is primary output file of this pipeline which contains the prioritized set of cancer variants detected in the sample.  Documentation is provided for all [output files and formats](output-files-and-formats).
 
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
