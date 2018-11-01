@@ -26,6 +26,20 @@ CTAT-mutations makes use of the following companion utilities, which should be s
 Download and install the latest release of CTAT-mutations from the [GitHub CTAT-mutations release page](https://github.com/NCIP/ctat-mutations/releases)
 
 
+### Required Environmental Variables
+
+The CTAT-mutations pipeline depends on the following environmental variables being set:
+
+```
+   export GATK_HOME=/path/to/GATK
+   export PICARD_HOME=/path/to/picard
+   export CTAT_GENOME_LIB=/path/to/installed/ctat_genome_lib
+```
+
+>Note, for routine use, you might set these values permanently in your ~/.bashrc file.
+
+
+
 ## CTAT-mutations Genome Lib Installation
 
 ### Step 1: Genome lib setup
@@ -85,3 +99,5 @@ Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (
   
 
 Congratulations!  Your CTAT genome lib is now fully configured for use with the ctat-mutations pipeline.
+
+
