@@ -48,16 +48,11 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
 
 ``` 
    python ctat-mutations/ctat_mutations \
-   --plot \
-   --out_dir varcalling.outdir \
-   --threads 8 \
-   --variant_filtering_mode GATK \
    --left demo_data/FLI1.left.fq \
    --right demo_data/FLI1.right.fq \
-   --variant_call_mode GATK \
-   --tissue_type Other \
-   --email yourname@broadinstitute.org
+   --out_dir varcalling.outdir \
 ```
+
 ### Main Output
 **cancer.tab** - This is main output file of this pipeline which has all the cancer variants detected in the sample. Following are the column headers and its description:
 
