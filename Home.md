@@ -44,7 +44,6 @@ Refer to [README](https://github.com/NCIP/ctat-mutations/tree/no_sciedpiper/muta
    ```
 
 3. Use the following command to run the pipeline: 
-   Note: values in {} will need to be updated with actual files / options.
 
 ``` 
    python ctat-mutations/ctat_mutations \
