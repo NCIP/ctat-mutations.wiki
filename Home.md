@@ -7,19 +7,17 @@ The CTAT-mutations pipeline requires the CTAT-mutations software and companion g
 
 ### Running the CTAT-mutations pipeline
 
-
-1. Download and uncompress demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz 
-
-
-
-3. Use the following command to run the pipeline: 
+Once the software and genome lib have been installed, you can use the following command to run the pipeline: 
 
 ``` 
-   python ctat-mutations/ctat_mutations \
-   --left demo_data/FLI1.left.fq \
-   --right demo_data/FLI1.right.fq \
+   python /path/to/ctat_mutations \
+   --left reads_1.fq \
+   --right reads_2.fq \
    --out_dir varcalling.outdir \
 ```
+
+>A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz) set is available for testing purposes.  
+
 
 ### Main Output
 **cancer.tab** - This is main output file of this pipeline which has all the cancer variants detected in the sample. Following are the column headers and its description:
