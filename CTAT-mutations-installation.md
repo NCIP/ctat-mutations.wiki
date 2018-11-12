@@ -9,7 +9,7 @@ The CTAT-mutations software can be installed via Conda (simplest) or more manual
 For those that are [Conda](https://conda.io/docs/index.html) users, installation can be as simple as running the following:
 
 ```
-   conda install ctat-mutations=2.0.0 
+   conda install ctat-mutations
 ```
 
 ### Option 2: Installation from GitHub
