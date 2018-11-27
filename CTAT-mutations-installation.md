@@ -2,7 +2,7 @@
 
 ## CTAT-mutations Software
 
-The CTAT-mutations software can be installed via Conda (simplest) or more manually using the conventional approach. Both options are described below.
+The CTAT-mutations software can be installed via Conda (simplest), more manually using the conventional approach or download using Galaxy Toolshed. All options are described below.
 
 ### Option 1: Installation via Conda
 
@@ -25,6 +25,9 @@ CTAT-mutations makes use of the following companion utilities, which should be s
 
 Download and install the latest release of CTAT-mutations from the [GitHub CTAT-mutations release page](https://github.com/NCIP/ctat-mutations/releases)
 
+### Option 3: Installation via Galaxy toolshed
+
+Please follow instructions on Galaxy toolshed installation.
 
 ### Required Environmental Variables
 
