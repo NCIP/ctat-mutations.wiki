@@ -13,14 +13,14 @@
 7. Select Install new tools and select Galaxy Tool Shed
 ![New_tools](imgs/new_tools.png)
 8. Search for ctat_lncrna and install it
-![install](imgs/install_lncrna.png)
-9. Similarly install ctat_lncrna_annotations_data_manager
-![data_mgr](imgs/ctat_lncrna_data_mgr.png)
-10. Next download to ctat_lncrna data resource on your server/machine, click on Local Data (under Admin Tab). Under Data Manager Tools select CTAT lncrna annotations Data Manager and fill the form as below (this may take a while):
+![install](imgs/install_mutations.png)
+9. Similarly install ctat_annotations_data_manager
+![data_mgr](imgs/ctat_data_mgr.png)
+10. Next download to ctat_mutations data resource on your server/machine, click on Local Data (under Admin Tab). Under Data Manager Tools select CTAT annotations Data Manager and fill the form as below (this may take a while):
 ![local_data](imgs/local_data.png)
-![data_mgr_form](imgs/lncrna_data_mgr_form.png)
+![data_mgr_form](imgs/ctat_data_mgr_form.png)
 11. If install and download was a success then upload a BED file using the Get Data tool. Some test data is available here.
-12. Run the ctat-lncrna tool, leave all settings to default and select required genome. 
-![form](imgs/ctat_lncrna_form.png)
+12. Run the ctat-mutations tool, leave all settings to default and select required genome. 
+![form](imgs/ctat_mutations_form.png)
 13. In the right side history panel you will notice among other outputs, a web report. Click on eye button to view the report. 
 ![web](imgs/web_report.png)
