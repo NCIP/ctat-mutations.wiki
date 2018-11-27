@@ -18,7 +18,7 @@
 ![data_mgr](imgs/ctat_data_mgr.png)
 10. Next download to ctat_mutations data resource on your server/machine, click on Local Data (under Admin Tab). Under Data Manager Tools select CTAT annotations Data Manager and fill the form as below (this may take a while):
 ![local_data](imgs/local_data.png)
-![data_mgr_form](imgs/ctat_data_mgr_form.png)
+![data_mgr_form](imgs/mutations_data_mgr_form.png)
 11. If install and download was a success then upload a BED file using the Get Data tool. Some test data is available here.
 12. Run the ctat-mutations tool, leave all settings to default and select required genome. 
 ![form](imgs/ctat_mutations_form.png)
