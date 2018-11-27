@@ -22,5 +22,4 @@
 11. If install and download was a success then upload a BED file using the Get Data tool. Some test data is available here.
 12. Run the ctat-mutations tool, leave all settings to default and select required genome. 
 ![form](imgs/ctat_mutations_form.png)
-13. In the right side history panel you will notice among other outputs, a web report. Click on eye button to view the report. 
-![web](imgs/web_report.png)
+13. In the right side history panel you will notice a number of outputs including cancer variants and BAM file generated.
