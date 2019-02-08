@@ -1,2 +1,2 @@
 ### Flowchart for CTAT-mutations pipeline
-![](imgs/PRD1.png)
+![](imgs/flowchart.png)
