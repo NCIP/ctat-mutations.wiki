@@ -1,6 +1,6 @@
 # Overview
 Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq variant calling, several sources of variant annotation, and filtering based on CRAVAT.
-![](imgs/flowchart.png)
+<img src="imgs/flowchart.png" width="350" height="300">
 
 ## Installing CTAT-mutations
 
