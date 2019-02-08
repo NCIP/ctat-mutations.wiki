@@ -1,7 +1,7 @@
 ### Reference SNPs are known
 <img src="imgs/Examples/GIAB_RNAseq/PR.png" width="300" height="250">
 <img src="imgs/Examples/GIAB_RNAseq/ROC.png" width="300" height="250">
-<img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="400" height="300">
+<img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
 
 
 ### Exome is used as a reference
@@ -15,4 +15,4 @@
 <img src="imgs/Examples/GIAB_Exome_RNA/rnaedit_roc.png" width="300" height="250">
 
 #### SNP frequency
-<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="400" height="300">
+<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="500" height="400">
