@@ -1,7 +1,8 @@
 # Overview
 Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq variant calling, several sources of variant annotation, and filtering based on CRAVAT.
-<img src="imgs/flowchart.png" width="350" height="300">
-
+<p align="center">
+<img src="imgs/flowchart.png" width="500" height="400">
+</p>
 ## Installing CTAT-mutations
 
 The CTAT-mutations pipeline requires the CTAT-mutations software and companion genomic data resources. See our [instructions for installing CTAT-mutations](CTAT-mutations-installation) for details.
