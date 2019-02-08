@@ -16,4 +16,6 @@
 <img src="imgs/Examples/GIAB_Exome_RNA/rnaedit_roc.png" width="300" height="250">
 
 #### SNP frequency
+<p align="center">
 <img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="500" height="400">
+</p>
