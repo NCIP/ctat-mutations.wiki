@@ -1,7 +1,7 @@
 ### Reference SNPs are known
 <img src="imgs/Examples/GIAB_RNAseq/PR.png" width="300" height="250">
 <img src="imgs/Examples/GIAB_RNAseq/ROC.png" width="300" height="250">
-<img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
+<img align="center" src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
 
 
 ### Exome is used as a reference
