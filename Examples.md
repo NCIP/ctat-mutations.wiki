@@ -40,6 +40,6 @@ If the reference SNPs are not available, we provide a way to use exome reads as 
 <img src="imgs/Examples/GIAB_Exome_RNA/rnaedit_roc.png" width="350" height="300">
 
 #### SNP frequency
-<p align="center">
-<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="500" height="400">
-</p>
+<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="350" height="300">
+<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq_rnaedit.png" width="350" height="300">
+In the absence of reference SNPs information, we compare the SNPs from the exome data to RNAseq data. 
