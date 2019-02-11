@@ -6,6 +6,7 @@ The following flowchart is a simplified visualization of the steps performed in 
 <p align="center">
 <img src="imgs/flowchart.png" width="600" height="750">
 </p>
+
 ## Requirements 
 * Python-3.4 or higher/ Anaconda-3.5.1 or higher
 * Javascript 1.8.x
