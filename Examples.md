@@ -42,4 +42,12 @@ If the reference SNPs are not available, we provide a way to use exome reads as 
 #### SNP frequency
 <img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="350" height="300">
 <img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq_rnaedit.png" width="350" height="300">
+
+|Pipeline|tp|fp|fn|sn|ppv|
+|-------|--|--|--|--|---|
+|Std|35839|51485|2856|0.926192014472154|0.4104140900554258|
+|Std_stat|34912|18383|2000|0.9458170784568704|0.6550708321606155|
+|Mutpip|34763|12639|2233|0.9396421234728078|0.7333656807729632|
+|Mutpip-rnaedit|33819|7|3178|0.9141011433359462|0.9997930585939809|
+
 In the absence of reference SNPs information, we compare the SNPs from the exome data to RNAseq data. 
