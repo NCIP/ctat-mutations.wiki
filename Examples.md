@@ -11,13 +11,18 @@ For performance benchmarking of different variant calling pipelines, we utilized
 
 Finally, we excluded SNPs outside the Genome in a Bottle high confidence call regions and compared to the true positives reported by the Genome in a Bottle Consortium. We also performed a genome-based approach to variant calling for comparison.
 
-
 <img src="imgs/Examples/GIAB_RNAseq/PR.png" width="350" height="300">
 <img src="imgs/Examples/GIAB_RNAseq/ROC.png" width="350" height="300">
 <p align="center">
 <img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
 </p>
+From the benchmarking results, we observe that the mutation pipeline with RNA edits has the highest accuracy compared to other pipelines. The accuracy statistics are given in the following table: 
 
+|rna_cov|tp|fp|fn|sn|ppv|
+|-------|--|--|--|--|---|
+SN and PPV of mutations pipeline is highest at 0.9141011433359462 and 0.9997930585939809 respectively at a minimum read coverage of 10 (orange).
+
+Mutpip:  10 0.9396421234728078	0.7333656807729632
 ### Exome-RNAseq data
 If the reference SNPs are not available, we provide a way to use exome reads as a reference.
 
