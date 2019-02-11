@@ -32,7 +32,7 @@ Once the software and genome lib have been installed, you can use the following 
    --right reads_2.fq \
    --out_dir varcalling.outdir \
 ``` 
-As inputs, CTAT-mutation requires RNA-Seq reads in the form of a right and left \textbf{paired-end} FASTQ files, along with an directory name in which to output the pipeline products. 
+As inputs, CTAT-mutation requires RNA-Seq reads in the form of a right and left **paired-end** FASTQ files, along with an directory name in which to output the pipeline products. 
 --right : Path to the location of the \textbf{Right} paired end RNA-Seq Fastq file. 
 --left : Path to the location of the \textbf{Left} paired end RNA-Seq Fastq file. 
 --out_dir : Name to be given to the directory in which CTAT-Mutation outs will be placed. 
