@@ -18,8 +18,14 @@ Finally, we excluded SNPs outside the Genome in a Bottle high confidence call re
 </p>
 From the benchmarking results, we observe that the mutation pipeline with RNA edits has the highest accuracy compared to other pipelines. The accuracy statistics are given in the following table: 
 
-|rna_cov|tp|fp|fn|sn|ppv|
+|Pipeline|tp|fp|fn|sn|ppv|
 |-------|--|--|--|--|---|
+|Std|35839|51485|2856|0.926192014472154|0.4104140900554258|
+|Std_stat|34912|18383|2000|0.9458170784568704|0.6550708321606155|
+|Mutpip|34763|12639|2233|0.9396421234728078|0.7333656807729632|
+|Mutpip-rnaedit|33819|7|3178|0.9141011433359462|0.9997930585939809|
+
+
 SN and PPV of mutations pipeline is highest at 0.9141011433359462 and 0.9997930585939809 respectively at a minimum read coverage of 10 (orange).
 
 Mutpip:  10 0.9396421234728078	0.7333656807729632
