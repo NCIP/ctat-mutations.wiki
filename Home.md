@@ -33,8 +33,8 @@ Once the software and genome lib have been installed, you can use the following 
    --out_dir varcalling.outdir \
 ``` 
 As inputs, CTAT-mutation requires RNA-Seq reads in the form of a right and left **paired-end** FASTQ files, along with an directory name in which to output the pipeline products. 
---right : Path to the location of the \textbf{Right} paired end RNA-Seq Fastq file. 
---left : Path to the location of the \textbf{Left} paired end RNA-Seq Fastq file. 
+--right : Path to the location of the **Right** paired end RNA-Seq Fastq file. 
+--left : Path to the location of the **Left** paired end RNA-Seq Fastq file. 
 --out_dir : Name to be given to the directory in which CTAT-Mutation outs will be placed. 
 
 >A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz) set is available for testing purposes.  
@@ -42,7 +42,7 @@ As inputs, CTAT-mutation requires RNA-Seq reads in the form of a right and left 
 ### Main Output
 **cancer.tab** - This is primary output file of this pipeline which contains the prioritized set of cancer variants detected in the sample.  Documentation is provided for all [output files and formats](output-files-and-formats).
 
-The CTAT-Mutation Pipeline outputs many files, but the primary files of interest are \textbf{cancer.vcf} and \textbf{cancer.tab} files. Cancer.vcf is a specially formatted file (VCF version 4.0) for recording genetic variations containing the meta-information followed by many lines of data indicating variants, their locations, and additional annotation information. Cancer.tab is a tab-delimited file that contains the variant information in a user-friendly format. 
+The CTAT-Mutation Pipeline outputs many files, but the primary files of interest are **cancer.vcf** and **cancer.tab** files. Cancer.vcf is a specially formatted file (VCF version 4.0) for recording genetic variations containing the meta-information followed by many lines of data indicating variants, their locations, and additional annotation information. Cancer.tab is a tab-delimited file that contains the variant information in a user-friendly format. 
 
 ### RNAseq Variant Detection
 Most genomic variation detection is performed on whole exome and Whole Genome (WGS) and whole exome (WXS) DNA-sequencing data. Alternatively, RNA-Sequencing data would be ideal for variant discovery due to its lower cost and limited biases, along with the ability to interpret gene expression levels, RNA-editing, and alternative splicing detection. Challenges with RNA-Seq lie in its complexity.
