@@ -1,9 +1,9 @@
 # Overview
+CTAT-mutations is an variant calling pipeline focussed on detecting mutations from expressed RNA sequencing data. It integrates GATK Best Practices along with various filtering databases such as RADAR, dbSNP, 
 Mutation detection in RNA-Seq highlights the GATK Best Practices in RNA-Seq variant calling, several sources of variant annotation, and filtering based on CRAVAT.
 <p align="center">
 <img src="imgs/flowchart.png" width="600" height="750">
 </p>
-
 
 ## Installing CTAT-mutations
 
