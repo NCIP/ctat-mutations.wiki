@@ -25,10 +25,9 @@ From the benchmarking results, we observe that the mutation pipeline with RNA ed
 |Mutpip|34763|12639|2233|0.9396421234728078|0.7333656807729632|
 |Mutpip-rnaedit|33819|7|3178|0.9141011433359462|0.9997930585939809|
 
+In the SNP frequency histogram, we also notice that Mutpip-RNAedit has the lowest number of A--> G and T-->C 
+ RNA edit conversions.
 
-SN and PPV of mutations pipeline is highest at 0.9141011433359462 and 0.9997930585939809 respectively at a minimum read coverage of 10 (orange).
-
-Mutpip:  10 0.9396421234728078	0.7333656807729632
 ### Exome-RNAseq data
 If the reference SNPs are not available, we provide a way to use exome reads as a reference.
 
