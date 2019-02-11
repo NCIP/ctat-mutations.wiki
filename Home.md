@@ -46,6 +46,8 @@ The CTAT-Mutation Pipeline outputs many files, but the primary files of interest
 
 ### RNAseq Variant Detection
 Most genomic variation detection is performed on whole exome and Whole Genome (WGS) and whole exome (WXS) DNA-sequencing data. Alternatively, RNA-Sequencing data would be ideal for variant discovery due to its lower cost and limited biases, along with the ability to interpret gene expression levels, RNA-editing, and alternative splicing detection. Challenges with RNA-Seq lie in its complexity.
+
+
 ##### Reference SNPs are known
 Identifying variant calling using four methods - Reference is known
 For performance benchmarking of different variant calling pipelines, we utilized high confidence variant calls for one patient - NA12878 published by the Genome in a Bottle (GIAB) consortium. We compared the performance of 4 pipelines -
