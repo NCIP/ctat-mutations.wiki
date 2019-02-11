@@ -7,15 +7,15 @@ The following flowchart is a simplified visualization of the steps performed in 
 <img src="imgs/flowchart.png" width="600" height="750">
 </p>
 ## Requirements 
-Python-3.4 or higher/ Anaconda-3.5.1 or higher
-Samtools
-BCFtools
-GATK-4.1
-STAR Aligner
-PICARD Tools 
-CRAVAT
-Javascript 1.8.x
-Tabix
+* Python-3.4 or higher/ Anaconda-3.5.1 or higher
+* Javascript 1.8.x
+* Samtools
+* BCFtools
+* GATK-4.1
+* STAR Aligner
+* PICARD Tools 
+* CRAVAT
+* Tabix
 
 ## Installing CTAT-mutations
 
