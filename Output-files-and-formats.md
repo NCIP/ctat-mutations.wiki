@@ -2,8 +2,9 @@
 
 Following are the column headers and its description:
 
-| CHROM        | Chromosome                                                                                                                                                                                                                                                                           |
+| Column       | Description                                                                                                                                                                                                                                                                          |
 |--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| CHROM        | Chromosome                                                                                                                                                                                                                                                                           |
 | POS          | The 1-based position of the variation on the given sequence.                                                                                                                                                                                                                         |
 | REF          | Base(s) at position in the reference genome (hg38)                                                                                                                                                                                                                                   |
 | ALT          | Alternate base(s)                                                                                                                                                                                                                                                                    |
@@ -24,7 +25,6 @@ Following are the column headers and its description:
 | CHASM_FDR    | False discovery rate expected (Benjamini-Hochberg multiple testing correction).                                                                                                                                                                                                      |
 | VEST_PVALUE  | Empirical p-value (probability that benign variant is misclassified as pathogenic).                                                                                                                                                                                                  |
 | VEST_FDR     | Composite false discovery rate (Benjamini-Hochberg multiple testing correction) for non-silentvariants in the gene combined with Stoufferâ€™s Z-score method.                                                                                                                        |
-
 
 ### Description of all outputs
 
