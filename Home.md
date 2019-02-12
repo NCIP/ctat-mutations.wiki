@@ -100,5 +100,13 @@ If the reference SNPs are not available, we provide a way to use exome reads as 
 
 In the absence of reference SNPs information, we compare the SNPs from the exome data to RNAseq data. 
 
+## Example 
+``` 
+   python /path/to/ctat_mutations \
+   --left reads_1.fq \
+   --right reads_2.fq \
+   --out_dir varcalling.outdir \
+``` 
+
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
