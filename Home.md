@@ -24,7 +24,7 @@ The CTAT-mutations pipeline requires the CTAT-mutations software and companion g
 
 ### Running the CTAT-mutations pipeline
 
-Once the software and genome lib have been installed, you can use the following command to run the pipeline: 
+Once CTAT-Mutation has successfully been installed along with the obligatory Genome Library, CTAT-Mutation Pipeline can be ran using the following commands. CTAT-Mutations is a Python program and should be invoked using Python-3.4 or newer.  
 
 ``` 
    python /path/to/ctat_mutations \
