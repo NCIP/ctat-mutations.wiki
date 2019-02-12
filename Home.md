@@ -37,9 +37,9 @@ Once CTAT-Mutation has successfully been installed along with the obligatory Gen
 ``` 
 As **inputs**, CTAT-mutation requires RNA-Seq reads in the form of a right and left **paired-end** FASTQ files, along with an directory name in which to output the pipeline products. 
 
->A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz) set is available for testing purposes.The pipeline can be ran on the sample data set by running the following commands:
-
 ### Example 
+A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz) set is available for testing purposes.The pipeline can be ran on the sample data set by running the following commands:
+
 ``` 
    python /path/to/ctat_mutations \
    --left reads_1.fq \
