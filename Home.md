@@ -1,5 +1,5 @@
 # Overview
-CTAT-mutations is a variant calling pipeline focussed on detecting mutations from expressed RNA sequencing data. It integrates GATK Best Practices along with various filtering databases such as RADAR, dbSNP, RediPortal and COSMIC. We use CRAVAT to filter cancer specific SNPs.
+**CTAT-mutations** is a variant calling pipeline focussed on detecting mutations from expressed RNA sequencing data. It integrates GATK Best Practices along with various filtering databases such as RADAR, dbSNP, RediPortal and COSMIC. We use CRAVAT to filter cancer specific SNPs.
 
 Most genomic variation detection is performed on whole exome and Whole Genome (WGS) and whole exome (WXS) DNA-sequencing data. Alternatively, RNA-Sequencing data would be ideal for variant discovery due to its lower cost and limited biases, along with the ability to interpret gene expression levels, RNA-editing, and alternative splicing detection. Challenges with RNA-Seq lie in its complexity.
 
@@ -35,7 +35,7 @@ Once CTAT-Mutation has successfully been installed along with the obligatory Gen
    --out_dir : Name to be given to the directory in which CTAT-Mutation outs will 
                be placed. 
 ``` 
-As **inputs**, CTAT-mutation requires RNA-Seq reads in the form of a right and left **paired-end** FASTQ files, along with an directory name in which to output the pipeline products. 
+As **inputs**, CTAT-mutation requires RNA-Seq reads in the form of a right and left **paired-end** FASTQ files, along with an **output directory name** in which to output the pipeline products. 
 
 ### Example 
 A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz) set is available for testing purposes.The pipeline can be ran on the sample data set by running the following commands:
