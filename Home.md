@@ -39,6 +39,14 @@ As **inputs**, CTAT-mutation requires RNA-Seq reads in the form of a right and l
 
 >A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz) set is available for testing purposes.  
 
+## Example 
+``` 
+   python /path/to/ctat_mutations \
+   --left reads_1.fq \
+   --right reads_2.fq \
+   --out_dir varcalling.outdir \
+``` 
+
 ### Output
 **cancer.tab** - This is primary output file of this pipeline which contains the prioritized set of cancer variants detected in the sample.  Documentation is provided for all [output files and formats](output-files-and-formats).
 
@@ -97,14 +105,6 @@ If the reference SNPs are not available, we provide a way to use exome reads as 
 |Mutpip-rnaedit|16708|1252|1796|0.9029399048854302|0.9302895322939866|
 
 In the absence of reference SNPs information, we compare the SNPs from the exome data to RNAseq data. 
-
-## Example 
-``` 
-   python /path/to/ctat_mutations \
-   --left reads_1.fq \
-   --right reads_2.fq \
-   --out_dir varcalling.outdir \
-``` 
 
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
