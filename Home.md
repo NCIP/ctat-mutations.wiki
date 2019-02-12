@@ -39,7 +39,7 @@ As **inputs**, CTAT-mutation requires RNA-Seq reads in the form of a right and l
 
 >A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz) set is available for testing purposes.  
 
-## Example 
+### Example 
 ``` 
    python /path/to/ctat_mutations \
    --left reads_1.fq \
