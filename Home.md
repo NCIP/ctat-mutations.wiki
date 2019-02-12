@@ -32,7 +32,7 @@ Once CTAT-Mutation has successfully been installed along with the obligatory Gen
    --right   : Path to the location of the Left paired end RNA-Seq Fastq file. 
    --out_dir : Name to be given to the directory in which CTAT-Mutation outs will be placed. 
 ``` 
-As inputs, CTAT-mutation requires RNA-Seq reads in the form of a right and left **paired-end** FASTQ files, along with an directory name in which to output the pipeline products. 
+As **inputs**, CTAT-mutation requires RNA-Seq reads in the form of a right and left **paired-end** FASTQ files, along with an directory name in which to output the pipeline products. 
 
 >A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz) set is available for testing purposes.  
 
