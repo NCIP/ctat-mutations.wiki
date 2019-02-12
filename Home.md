@@ -39,7 +39,7 @@ As **inputs**, CTAT-mutation requires RNA-Seq reads in the form of a right and l
 
 >A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz) set is available for testing purposes.  
 
-### Main Output
+### Output
 **cancer.tab** - This is primary output file of this pipeline which contains the prioritized set of cancer variants detected in the sample.  Documentation is provided for all [output files and formats](output-files-and-formats).
 
 The CTAT-Mutation Pipeline outputs many files, but the primary files of interest are **cancer.vcf** and **cancer.tab** files. Cancer.vcf is a specially formatted file (VCF version 4.0) for recording genetic variations containing the meta-information followed by many lines of data indicating variants, their locations, and additional annotation information. Cancer.tab is a tab-delimited file that contains the variant information in a user-friendly format. 
