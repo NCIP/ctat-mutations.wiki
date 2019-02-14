@@ -109,7 +109,7 @@ Here, we have shown the performance comparison of the four pipelines at a read d
 <img src="imgs/Examples/GIAB_RNAseq/ROC.png" width="350" height="300" alt='PR curve'>
 <img src="imgs/Examples/GIAB_RNAseq/PR.png" width="350" height="300" title='ROC curve'>
 
-The accuracy statistics are given in the following table: 
+The summary statistics are given in the following table: 
 
 |Pipeline|tp|fp|fn|sn|ppv|
 |-------|--|--|--|--|---|
@@ -124,8 +124,8 @@ Similarly, in the SNP frequency histogram, we notice that the Mutpip-RNAedit has
 <img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
 </p>
 
-##### Reference SNPs not known
-If the reference SNPs are not available, we provide a way to use exome reads as a reference.
+##### Exome as Reference
+In this section, we accessed the accuracy of our pipeline for the case where true reference SNPs are not available by alternatively using Exome Reads (or bam) as a reference. We run the Exome alignment through GATK pipeline and only include the SNPs called in the exonic region for our benchmarking analysis. The plots are generated in the similar manner as shown previously in the above section.
 
 #### Precision-Recall curve
 <img src="imgs/Examples/GIAB_Exome_RNA/rna_PR.png" width="350" height="300">
@@ -135,16 +135,18 @@ If the reference SNPs are not available, we provide a way to use exome reads as 
 <img src="imgs/Examples/GIAB_Exome_RNA/rna_roc.png" width="350" height="300">
 <img src="imgs/Examples/GIAB_Exome_RNA/rnaedit_roc.png" width="350" height="300">
 
-#### SNP frequency
-<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="350" height="300">
-<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq_rnaedit.png" width="350" height="300">
-
+The summary statistics for plot construction is given in the following table : 
 |Pipeline|tp|fp|fn|sn|ppv|
 |-------|--|--|--|--|---|
 |Mutpip|17036|2316|1466|0.9207653226678197|0.8803224472922695|
 |Mutpip-rnaedit|16708|1252|1796|0.9029399048854302|0.9302895322939866|
 
-In the absence of reference SNPs information, we compare the SNPs from the exome data to RNAseq data. 
+#### SNP frequency
+<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="350" height="300">
+<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq_rnaedit.png" width="350" height="300">
+
+Similar to the previous section, we notice that CTAT-mutpip does a better job at filtering RNA-editing SNPs and provides a better accuracy.
+
 
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
