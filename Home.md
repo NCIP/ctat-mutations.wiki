@@ -136,6 +136,7 @@ In this section, we accessed the accuracy of our pipeline for the case where tru
 <img src="imgs/Examples/GIAB_Exome_RNA/rnaedit_roc.png" width="350" height="300">
 
 The summary statistics for plot construction is given in the following table : 
+
 |Pipeline|tp|fp|fn|sn|ppv|
 |-------|--|--|--|--|---|
 |Mutpip|17036|2316|1466|0.9207653226678197|0.8803224472922695|
