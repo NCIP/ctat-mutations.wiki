@@ -48,6 +48,7 @@ A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat
 ``` 
 
 ### Output
+
 **cancer.tab** - This is primary output file of this pipeline which contains the prioritized set of cancer variants detected in the sample.  Documentation is provided for all [output files and formats](output-files-and-formats).
 
 The CTAT-Mutation outputs many intermediate files as it moves along the pipeline, the final output files include **cancer.vcf** and **cancer.tab**. Cancer.vcf is a specially formatted file (VCF version 4.0) for recording genetic variations containing the meta-information followed by many lines of data indicating variants, their locations, and additional annotation information. Cancer.tab is a tab-delimited file that contains the variant information in a user-friendly format. 
@@ -94,22 +95,23 @@ The Precision-Recall(PR) curves and Receiver Operating(ROC) curves are plotted a
  
 #### Analysis
 ##### Reference SNPs are known
-Identifying variant calling using four methods - Reference is known
-For performance benchmarking of different variant calling pipelines, we utilized high confidence variant calls for one patient - NA12878 published by the Genome in a Bottle (GIAB) consortium. We compared the performance of 4 pipelines -
+In this analysis, we ran four different pipelines for the performance benchmarking of the variant calling process.
 
 1. Standard →  BWA aligner + GATK-4.0 variant caller
 2. Standard-STAR →  STAR aligner + GATK-4.0 variant caller
 3. Mutpip →  CTAT-mutations pipeline (based on GATK-4.0) - not filtered for RNA edits
-4. Mutpip-RNA edit → CTAT-mutations pipeline with filtered RNA edits  
+4. Mutpip-RNA edit → CTAT-mutations pipeline with filtered RNA edits 
 
+After running each pipeline, we excluded the SNPs that did not lie in the high confidence regions specified by GIA consortium. We utilized the Reference SNPs from GIAB consortium as a reference to the variant calls of the above-mentioned pipelines.
 
-Finally, we excluded SNPs outside the Genome in a Bottle high confidence call regions and compared to the true positives reported by the Genome in a Bottle Consortium. We also performed a genome-based approach to variant calling for comparison.
-
-<img src="imgs/Examples/GIAB_RNAseq/PR.png" width="350" height="300">
+Here, we have shown the performance comparison of the four pipelines at a read depth of 10.
+<img src="imgs/Examples/GIAB_RNAseq/PR.png" width="350" height="300", title=''>
 <img src="imgs/Examples/GIAB_RNAseq/ROC.png" width="350" height="300">
 <p align="center">
 <img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
 </p>
+
+
 From the benchmarking results, we observe that the mutation pipeline with RNA edits has the highest accuracy compared to other pipelines. The accuracy statistics are given in the following table: 
 
 |Pipeline|tp|fp|fn|sn|ppv|
