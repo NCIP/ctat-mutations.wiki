@@ -104,15 +104,11 @@ In this analysis, we ran four different pipelines for the performance benchmarki
 
 After running each pipeline, we excluded the SNPs that did not lie in the high confidence regions specified by GIA consortium. We utilized the Reference SNPs from GIAB consortium as a reference to the variant calls of the above-mentioned pipelines.
 
-Here, we have shown the performance comparison of the four pipelines at a read depth of 10.
-<img src="imgs/Examples/GIAB_RNAseq/PR.png" width="350" height="300" title='ROC curve'>
+Here, we have shown the performance comparison of the four pipelines at a read depth of 10. We observe that STAR aligner (Standard-STAR) provides better accuracy than BWA aligner (Standard pipeline). Additionally, the accuracy of CTAT-mutations increases with the filtering through RNA-editing databases.
 <img src="imgs/Examples/GIAB_RNAseq/ROC.png" width="350" height="300" alt='PR curve'>
-<p align="center">
-<img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
-</p>
+<img src="imgs/Examples/GIAB_RNAseq/PR.png" width="350" height="300" title='ROC curve'>
 
-
-From the benchmarking results, we observe that the mutation pipeline with RNA edits has the highest accuracy compared to other pipelines. The accuracy statistics are given in the following table: 
+The accuracy statistics are given in the following table: 
 
 |Pipeline|tp|fp|fn|sn|ppv|
 |-------|--|--|--|--|---|
@@ -120,6 +116,11 @@ From the benchmarking results, we observe that the mutation pipeline with RNA ed
 |Std_stat|34912|18383|2000|0.9458170784568704|0.6550708321606155|
 |Mutpip|34763|12639|2233|0.9396421234728078|0.7333656807729632|
 |Mutpip-rnaedit|33819|7|3178|0.9141011433359462|0.9997930585939809|
+
+
+<p align="center">
+<img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
+</p>
 
 In the SNP frequency histogram, we also notice that Mutpip-RNAedit has the lowest number of A--> G and T-->C 
  RNA edit conversions.
