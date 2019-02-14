@@ -59,10 +59,10 @@ The summary statistics are given in the following table:
 
 |Pipeline|tp|fp|fn|sn|ppv|
 |-------|--|--|--|--|---|
-|Std|35839|51485|2856|0.926192014472154|0.4104140900554258|
-|Std_stat|34912|18383|2000|0.9458170784568704|0.6550708321606155|
-|Mutpip|34763|12639|2233|0.9396421234728078|0.7333656807729632|
-|Mutpip-rnaedit|33819|7|3178|0.9141011433359462|0.9997930585939809|
+|Std|35839|51485|2856|0.9261|0.4104|
+|Std_stat|34912|18383|2000|0.9458|0.6550|
+|Mutpip|34763|12639|2233|0.9396|0.7333|
+|Mutpip-rnaedit|33819|7|3178|0.9141|0.9997|
 
 Similarly, in the SNP frequency histogram, we notice that the Mutpip-RNAedit has the lowest number of A--> G and T-->C 
  RNA edit conversions.
@@ -85,12 +85,12 @@ The summary statistics for plot construction is given in the following table :
 
 |Pipeline|tp|fp|fn|sn|ppv|
 |-------|--|--|--|--|---|
-|Mutpip|17036|2316|1466|0.9207653226678197|0.8803224472922695|
-|Mutpip-rnaedit|16708|1252|1796|0.9029399048854302|0.9302895322939866|
+|Mutpip|17036|2316|1466|0.9207|0.8803|
+|Mutpip-rnaedit|16708|1252|1796|0.9029|0.9302|
 
 #### SNP frequency
 <img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="350" height="300">
 <img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq_rnaedit.png" width="350" height="300">
 
-Similar to the previous section, we notice that CTAT-mutpip does a better job at filtering RNA-editing SNPs and provides a better accuracy.
+Similar to the previous section, we notice that CTAT-mutpip does a better job at filtering RNA-editing SNPs and provides better accuracy.
 
