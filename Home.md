@@ -105,7 +105,7 @@ In this analysis, we ran four different pipelines for the performance benchmarki
 After running each pipeline, we excluded the SNPs that did not lie in the high confidence regions specified by GIA consortium. We utilized the Reference SNPs from GIAB consortium as a reference to the variant calls of the above-mentioned pipelines.
 
 Here, we have shown the performance comparison of the four pipelines at a read depth of 10.
-<img src="imgs/Examples/GIAB_RNAseq/PR.png" width="350" height="300" alt='ROC curve'>
+<img src="imgs/Examples/GIAB_RNAseq/PR.png" width="350" height="300" title='ROC curve'>
 <img src="imgs/Examples/GIAB_RNAseq/ROC.png" width="350" height="300" alt='PR curve'>
 <p align="center">
 <img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
