@@ -65,6 +65,15 @@ The dataset has the following advantages :
 RNAseq reads:
 > https://www.ncbi.nlm.nih.gov/sra/?term=SRR5665260 
 
+High Confidence Regions:
+> https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/NA12878_HG001/latest/GRCh37/HG001_GRCh37_GIAB_highconf_CG-IllFB-IllGATKHC-Ion-10X-SOLID_CHROM1-X_v.3.3.2_highconf_nosomaticdel.bed
+
+Reference SNPs: 
+> https://ftp-trace.ncbi.nlm.nih.gov/giab/ftp/release/NA12878_HG001/latest/GRCh37/HG001_GRCh37_GIAB_highconf_CG-IllFB-IllGATKHC-Ion-10X-SOLID_CHROM1-X_v.3.3.2_highconf_PGandRTGphasetransfer.vcf.gz
+
+Exome bam file (when Exome is used as a reference):
+> ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/NA12878/Garvan_NA12878_HG001_HiSeq_Exome/project.NIST_NIST7035_H7AP8ADXX_TAAGGCGA_1_NA12878.bwa.markDuplicates.bam
+
 #### Performance measures: 
 ```
 TP: SNP detected by CTAT-mutations pipeline same as the reference
