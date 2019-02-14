@@ -53,5 +53,9 @@ A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat
 
 The CTAT-Mutation outputs many intermediate files as it moves along the pipeline, the final output files include **cancer.vcf** and **cancer.tab**. Cancer.vcf is a specially formatted file (VCF version 4.0) for recording genetic variations containing the meta-information followed by many lines of data indicating variants, their locations, and additional annotation information. Cancer.tab is a tab-delimited file that contains the variant information in a user-friendly format. 
 
+
+For performance assessment, please visit [Preformance Assessment](Performance-Assessment) page.
+### Performance Assessment
+
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
