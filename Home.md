@@ -62,6 +62,9 @@ The dataset has the following advantages :
 
 2. The matched RNA and DNA samples enable verification of RNA SNP calls because they can be compared to variation present in the DNA the GM12878 cell line has been extensively studied, and SNPs detected in its genome have been continuously deposited into dbSNP, making it a good candidate set for evaluating the precision and sensitivity of the CTAT-mutations pipeline.
 
+RNAseq reads:
+> https://www.ncbi.nlm.nih.gov/sra/?term=SRR5665260 
+
 #### Performance measures: 
 ```
 TP: SNP detected by CTAT-mutations pipeline same as the reference
