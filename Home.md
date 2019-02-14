@@ -59,9 +59,11 @@ The CTAT-Mutation outputs many intermediate files as it moves along the pipeline
 TP: SNP detected by CTAT-mutations pipeline same as the reference
 FP: SNP detected by CTAT-mutations pipeline but not found in the reference
 FN: SNP undetected by CTAT-mutations pipeline but found in the reference
-TN: SNP in high confidence region (reference is known) 
-Precision: TP/(TP+FP)
-Recall: TP/(TP+FN)
+TN: 3.2e9-(TP + FP + FN) 
+False Positive Rate = fp / (fp+tn)
+Sensitivity = float(tp)/(tp + fn)
+Positive Predictive Value = float(tp)/(tp + fp)
+False Discovery Rate = 1 - PPV
 ```
 ##### Reference SNPs are known
 Identifying variant calling using four methods - Reference is known
