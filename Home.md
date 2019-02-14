@@ -55,13 +55,14 @@ The CTAT-Mutation outputs many intermediate files as it moves along the pipeline
 ### RNAseq Variant Detection
 
 ##### Performance measure: 
+```
 TP: SNP detected by CTAT-mutations pipeline same as the reference
 FP: SNP detected by CTAT-mutations pipeline but not found in the reference
 FN: SNP undetected by CTAT-mutations pipeline but found in the reference
 TN: SNP in high confidence region (reference is known) 
 Precision: TP/(TP+FP)
 Recall: TP/(TP+FN)
-
+```
 ##### Reference SNPs are known
 Identifying variant calling using four methods - Reference is known
 For performance benchmarking of different variant calling pipelines, we utilized high confidence variant calls for one patient - NA12878 published by the Genome in a Bottle (GIAB) consortium. We compared the performance of 4 pipelines -
