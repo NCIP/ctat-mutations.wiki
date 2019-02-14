@@ -54,15 +54,15 @@ The CTAT-Mutation outputs many intermediate files as it moves along the pipeline
 
 ### Performance Benchmarking
 
-##### Datasets
-For our experiment, we chose the GM12878 cell line, also known as the **Genome in the Bottle** dataset. For this data set, the RNA is sequenced to a depth of 80 million. The reads are 150-bp paired-end reads sequenced using Illumina NextSeq (SRA accession SRS2267720). 
+#### Datasets
+For our experiment, we chose the GM12878 cell line, also known as the **Genome in the Bottle** dataset. For this data set, the RNA is sequenced to a depth of 80 million. The reads are 150-bp paired-end reads sequenced using Illumina NextSeq (SRA accession - SRS2267720). 
 
 The dataset has the following advantages :
 1. The transcriptome, exome, and whole genome of these samples have been deeply sequenced and allow accurate identification of variants from RNA and DNA of the same individual
 
 2. The matched RNA and DNA samples enable verification of RNA SNP calls because they can be compared to variation present in the DNA the GM12878 cell line has been extensively studied, and SNPs detected in its genome have been continuously deposited into dbSNP, making it a good candidate set for evaluating the precision and sensitivity of the CTAT-mutations pipeline.
 
-##### Performance measures: 
+#### Performance measures: 
 ```
 TP: SNP detected by CTAT-mutations pipeline same as the reference
 FP: SNP detected by CTAT-mutations pipeline but not found in the reference
@@ -75,10 +75,10 @@ False Discovery Rate = 1 - PPV
 ```
 The Precision-Recall(PR) curves and Receiver Operating(ROC) curves are plotted at a minimum coverage threshold of 1, 3, 5, 10 and 20. Each of the minimum coverage is filtered at read depth of 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50 and 60 to obtain the final plots. We also compare the SNP frequencies of 'A:G', 'T:C', 'G:C', 'C:A', 'G:A', 'C:T', 'T:G', 'C:G', 'G:T', 'A:T', 'A:C' and 'T:A' conversions to access the accuracy of different pipelines.
  
+#### Analysis
 ##### Reference SNPs are known
 Identifying variant calling using four methods - Reference is known
 For performance benchmarking of different variant calling pipelines, we utilized high confidence variant calls for one patient - NA12878 published by the Genome in a Bottle (GIAB) consortium. We compared the performance of 4 pipelines -
-
 
 1. Standard →  BWA aligner + GATK-4.0 variant caller
 2. Standard-STAR →  STAR aligner + GATK-4.0 variant caller
