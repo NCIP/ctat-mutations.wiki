@@ -12,8 +12,8 @@ The following flowchart is a simplified visualization of the steps performed in 
 ## Requirements 
 * Python-3.4 or higher/ Anaconda-3.5.1 or higher
 * Javascript 1.8.x
-* Samtools
-* BCFtools
+* Samtools-1.3
+* BCFtools-1.8
 * GATK-4.1
 * STAR Aligner
 * PICARD Tools 
