@@ -55,7 +55,7 @@ The CTAT-Mutation outputs many intermediate files as it moves along the pipeline
 
 
 For performance assessment, please visit [Preformance Assessment](Performance-Assessment) page.
-### Performance Assessment
+
 
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
