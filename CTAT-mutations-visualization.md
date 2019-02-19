@@ -1,11 +1,7 @@
 Once the pipeline is successfully run, you will find an html page output named "igvjs_viewer.html". You can open this page in your favorite browser to view the report. This report is a self-contained igv.js page which uses Data URIs to store all relevant data within the html page.
 
 Here is a preview:
-
-
-
-
-
-
+![mut_view](imgs/mutation_view.png)
 
 You can switch between mutations using table listed to inspect them individually:
+![mut_view2](imgs/mutation_view2.png)
