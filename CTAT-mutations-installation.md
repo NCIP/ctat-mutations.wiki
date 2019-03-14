@@ -39,7 +39,7 @@ The CTAT-mutations pipeline depends on the following environmental variables bei
    export CTAT_GENOME_LIB=/path/to/installed/ctat_genome_lib
 ```
 
->Note, for routine use, you might set these values permanently in your ~/.bashrc file.
+>Note, for routine use, you should set these values permanently in your ~/.bashrc file or have other means to ensure that they are set prior to each invocation of the CTAT-Mutations Pipeline.
 
 
 
