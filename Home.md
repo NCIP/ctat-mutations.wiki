@@ -1,14 +1,11 @@
 # Overview
-**CTAT-mutations** is a variant calling pipeline focussed on detecting mutations from expressed RNA sequencing data. It integrates GATK Best Practices along with various filtering databases such as RADAR, dbSNP, RediPortal and COSMIC. We use CRAVAT to filter cancer specific SNPs.
+**CTAT-Mutations Pipeline** is a variant calling pipeline focussed on detecting mutations from RNA sequencing (RNA-seq) data. It integrates GATK Best Practices along with downstream steps to annotate, filter, and prioritize cancer mutations. This includes leveraging the RADAR and RediPortal databases for identifying likely RNA-editing events, dbSNP for excluding common variants, and COSMIC to highlight known cancer mutations.  Finally, CRAVAT is leveraged to annotate and prioritize variants according to likely biological impact and relevance to cancer.
 
-Most genomic variation detection is performed on whole exome and Whole Genome (WGS) and whole exome (WXS) DNA-sequencing data. Alternatively, RNA-Sequencing data would be ideal for variant discovery due to its lower cost and limited biases, along with the ability to interpret gene expression levels, RNA-editing, and alternative splicing detection. Challenges with RNA-Seq lie in its complexity.
+The CTAT Mutations pipeline is one of the components of the [Trinity Cancer Transcriptome Analysis Toolkit (CTAT)](https://github.com/NCIP/Trinity_CTAT/wiki), complementing other functionality that leverages RNA-Seq data for characterizing cancer transcriptomes, including identification of fusion transcripts, copy number variations from tumor single cell transcriptomes, among other analyses.
 
-The following flowchart is a simplified visualization of the steps performed in the CTAT-Mutation Pipeline. The RNA labeled steps represent the CTAT-Mutation pipeline workflow for RNA-Seq data. The WXS labeled steps represent the steps performed outside of the CTAT-Mutation pipeline on WXS data. The WXS data is used for performance benchmarking purposes in order to assess the accuracy of the pipeline’s variant calling and filtering on RNA-Seq data, in the absence of true reference SNPs.
+>todo: add flowchart for ctat-mutation rna pipe
 
-<p align="center">
-<img src="imgs/flowchart.png" width="600" height="750">
-</p>
-
+The following flowchart is a simplified visualization of the steps performed by the CTAT-Mutation Pipeline. 
 ## Requirements 
 * Python-3.4 or higher/ Anaconda-3.5.1 or higher
 * Javascript 1.8.x
