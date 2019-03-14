@@ -6,16 +6,6 @@ The CTAT Mutations pipeline is one of the components of the [Trinity Cancer Tran
 >todo: add flowchart for ctat-mutation rna pipe
 
 The following flowchart is a simplified visualization of the steps performed by the CTAT-Mutation Pipeline. 
-## Requirements 
-* Python-3.4 or higher/ Anaconda-3.5.1 or higher
-* Javascript 1.8.x
-* Samtools-1.3
-* BCFtools-1.8
-* GATK-4.1
-* STAR Aligner
-* PICARD Tools 
-* CRAVAT
-* Tabix
 
 ## Installing CTAT-mutations
 
