@@ -73,6 +73,14 @@ Similarly, in the SNP frequency histogram, we notice that the Mutpip-RNAedit has
 ##### Exome as Reference
 In this section, we accessed the accuracy of our pipeline for the case where true reference SNPs are not available by alternatively using Exome Reads (or bam) as a reference. We run the Exome alignment through GATK pipeline and only include the SNPs called in the exonic region for our benchmarking analysis. The plots are generated in the similar manner as shown previously in the above section.
 
+The flowchart below represents the exome and rna-seq mutation detection workflows.  The RNA labeled steps represent the CTAT-Mutation pipeline workflow for RNA-Seq data. The WXS labeled steps represent the steps performed outside of the CTAT-Mutation pipeline on WXS data. The WXS data is used for performance benchmarking purposes in order to assess the accuracy of the pipeline’s variant calling and filtering on RNA-Seq data, in the absence of true reference SNPs.
+
+<p align="center">
+<img src="imgs/flowchart.png" width="600" height="750">
+</p>
+
+
+
 #### Precision-Recall curve
 <img src="imgs/Examples/GIAB_Exome_RNA/rna_PR.png" width="350" height="300">
 <img src="imgs/Examples/GIAB_Exome_RNA/rnaedit_PR.png" width="350" height="300">
