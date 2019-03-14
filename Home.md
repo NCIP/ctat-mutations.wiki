@@ -7,7 +7,7 @@ The CTAT Mutations pipeline is one of the components of the [Trinity Cancer Tran
 
 Our CTAT-Mutation pipeline aims to make mutation discovery from rna-seq data as easy as possible, requiring only the rna-seq reads as input, and generating summary reports and visualizations to help guide you to the most meaningful findings.
 
-![workflow](imgs/workflow.pdf)
+<img src='imgs/workflow.pdf' />
 
 The following flowchart is a simplified visualization of the steps performed by the CTAT-Mutation Pipeline. 
 
