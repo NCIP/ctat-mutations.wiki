@@ -64,3 +64,5 @@ To examine our performance assessment, please visit our [Performance Assessment 
 
 ## User support
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
+
+We aim to be responsive with user support. You will generally be responded to within hours time (not days or weeks).  
