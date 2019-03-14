@@ -1,4 +1,4 @@
-<img src='imgs/ctat-mutations-logo.png' />
+<img src='imgs/ctat-mutations-logo.png' width=200 />
 
 # Overview
 **CTAT-Mutations Pipeline** is a variant calling pipeline focussed on detecting mutations from RNA sequencing (RNA-seq) data. It integrates GATK Best Practices along with downstream steps to annotate, filter, and prioritize cancer mutations. This includes leveraging the RADAR and RediPortal databases for identifying likely RNA-editing events, dbSNP for excluding common variants, and COSMIC to highlight known cancer mutations.  Finally, CRAVAT is leveraged to annotate and prioritize variants according to likely biological impact and relevance to cancer.
