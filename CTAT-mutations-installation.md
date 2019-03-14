@@ -34,8 +34,8 @@ Please follow instructions on Galaxy toolshed installation.
 The CTAT-mutations pipeline depends on the following environmental variables being set:
 
 ```
-   export GATK_HOME=/path/to/GATK
-   export PICARD_HOME=/path/to/picard
+   export GATK_HOME=/path/to/GATK_basedir
+   export PICARD_HOME=/path/to/picard_basedir
    export CTAT_GENOME_LIB=/path/to/installed/ctat_genome_lib
 ```
 
