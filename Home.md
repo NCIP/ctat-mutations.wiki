@@ -53,7 +53,7 @@ More info for exploring the [variant visualization framework is available here](
 
 We've assessed performance of the CTAT-Mutations pipeline using a variety of methods, including the [Genome in a Bottle](https://www.nist.gov/programs-projects/genome-bottle) reference data and by applying our pipeline to cancer data sets having matched rna-seq and exome data.
 
-To examine our performance assessment, please visit our [Performance Assessment](Performance-Assessment Report).
+To examine our performance assessment, please visit our [Performance Assessment](Performance-Assessment-Report).
 
 
 ## User support
