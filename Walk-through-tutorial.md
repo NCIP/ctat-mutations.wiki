@@ -19,6 +19,8 @@
           --threads 8 
 ```
 
+>Note, this step might take ~45 minutes to complete.
+
 The main output of the pipeline is cancer.tab file. The demo data is a small set of reads and variants used for testing purposes which correspond to breast cancer cell line BT474. Let's take a look at cancer.tab output which lists all the cancer variants with respect to these small set of reads only:
 
 
