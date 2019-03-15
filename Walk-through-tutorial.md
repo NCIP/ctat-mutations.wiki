@@ -21,7 +21,7 @@
 
 The main output of the pipeline is cancer.tab file. The demo data is a small set of reads and variants used for testing purposes which correspond to breast cancer cell line BT474. Let's take a look at cancer.tab output which lists all the cancer variants with respect to these small set of reads only:
 
-```
+
 CHROM | POS | REF | ALT | GENE | DP | QUAL | MQ | SAO | NSF | NSM | NSN | TUMOR | TISSUE | COSMIC_ID | KGPROD | RS | PMC | CHASM_PVALUE | CHASM_FDR | VEST_PVALUE | VEST_FDR
 ----- | ---- | ---- | ---- | ----- | --- | ----- | --- | ---- | ---- | ---- | ---- | ------ | ------- | ---------- | ------- | --- | ---- | ------------- | ---------- | ------------ | ---------
 chr5 | 474989 | A | G | LOC100288152,SLC9A3 | 4 | 96.03 | 60 | NA | NA | NA | NA | carcinoma_--_NS | urinary_tract | COSM4006021 | NA | NA | NA | 0.1114 | 0.3 | 0.96802 | 1 
@@ -37,7 +37,7 @@ chr17 | 43093454 | C | T | BRCA1 | 11 | 425.77 | 60 | NA | NA | NA | NA | rhabdo
 chr19 | 39177761 | G | C | PAK4 | 107 | 1232.77 | 60 | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | 0.0004 | 0.05 | 0.01093 | 0.3
 chr19 | 47271515 | T | C | CCDC9 | 12 | 321.77 | 60 | NA | NA | NA | NA | haematopoietic_neoplasm_--_acute_myeloid_leukaemia | haematopoietic_and_lymphoid_tissue | COSM3721172 | NA | NA | NA | 0.093 | 0.3 | 0.97622 | 1
 chr20 | 46687147 | C | T | TP53RK | 26 | 453.77 | 60 | NA | NA | NA | NA | carcinoma_--_ductal_carcinoma | pancreas | COSM3758608 | NA | NA | NA | 0.0834 | 0.3 | 0.88584 | 1
-```
+
 
 
 All genes such as TRIM41 and BRCA1 listed here are usual mutations sites implicated in Breast cancer. 
