@@ -5,3 +5,6 @@ Here is a preview:
 
 You can switch between mutations using table listed to inspect them individually:
 ![mut_view2](imgs/mutation_view2.png)
+
+
+To explore dynamic interaction with an example CTAT-Mutations igvjs.html report file, download this file: [igvjs_report.html](https://github.com/NCIP/ctat-mutations/raw/master/example_igvjs/igvjs_viewer.html) by right-click, save-as.  Then open it up in your web browser.
