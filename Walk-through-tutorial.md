@@ -1,4 +1,4 @@
-**Please be sure to have [installed the CTAT-Mutations Pipeline software](CTAT-mutations-installation) including [setting up the CTAT genome library](CTAT-mutations-installation#CTAT-mutations Genome Lib Installation) before running the pipeline.**
+>Please be sure to have [installed the CTAT-Mutations Pipeline software](CTAT-mutations-installation) including [setting up the CTAT genome library](CTAT-mutations-installation#CTAT-mutations-Genome-Lib-Installation) before running the pipeline.
 
 1. Download and uncompress demo data at 
 
