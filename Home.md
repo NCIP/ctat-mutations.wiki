@@ -13,13 +13,13 @@ The following flowchart is a simplified visualization of the steps performed by 
 <img src='imgs/workflow.png' width=350 />
 
 
-## Installing CTAT-mutations
+## Installing CTAT-Mutations
 
-The CTAT-mutations pipeline requires the CTAT-mutations software and companion genomic data resources. See our [instructions for installing CTAT-mutations](CTAT-mutations-installation) for details.
+The CTAT-Mutations pipeline requires the CTAT-Mutations software and companion genomic data resources. See our [instructions for installing CTAT-Mutations](CTAT-mutations-installation) for details.
 
-## Running the CTAT-mutations pipeline
+## Running the CTAT-Mutations Pipeline
 
-Once CTAT-Mutation has successfully been installed along with the obligatory CTAT Genome Library, CTAT-Mutation Pipeline can be ran using the following command, only requiring the input reads. 
+Once the CTAT-Mutation Pipeline has successfully been installed along with the obligatory CTAT Genome Library, CTAT-Mutation Pipeline can be ran using the following command, only requiring the input reads. 
 
 ``` 
    python /path/to/ctat_mutations \
@@ -28,7 +28,7 @@ Once CTAT-Mutation has successfully been installed along with the obligatory CTA
    --out_dir : Name to be given to the directory in which CTAT-Mutation outputs will 
                be placed. 
 ``` 
-As **inputs**, CTAT-mutation requires RNA-Seq reads in the form of a right and left **paired-end** FASTQ files, along with an **output directory name** in which to output the pipeline products. 
+As **inputs**, CTAT-Mutation requires RNA-Seq reads in the form of a right and left paired-end FASTQ files, along with an output directory name where the pipeline products will be stored. 
 
 ### Example 
 A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz) set is available for testing purposes. The pipeline can be ran on the sample data set by running the following command:
@@ -39,6 +39,9 @@ A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat
    --right reads_2.fq \
    --out_dir varcalling.outdir \
 ``` 
+
+See our more detailed [walk through tutorial leveraging these data](Walk-through-tutorial).
+
 
 ## Output
 
