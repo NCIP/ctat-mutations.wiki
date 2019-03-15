@@ -1,26 +1,21 @@
-**Please [install](https://github.com/NCIP/ctat-mutations/wiki#install-and-run-pipeline-locally) required dependencies and [set up genome resource](https://github.com/NCIP/ctat-mutations/wiki#resources-and-installation) directory before running the pipeline.**
+**Please be sure to have [installed the CTAT-Mutations Pipeline software](CTAT-mutations-installation) including [setting up the CTAT genome library](CTAT-mutations-installation#CTAT-mutations Genome Lib Installation) before running the pipeline.**
 
-1. Download and uncompress demo data at https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz 
-   Unzip folder.  
-2. Set up environment
-   ```
-   export GATK_HOME=/path/to/GATK
-   export PICARD_HOME=/path/to/picard
-   export CTAT_GENOME_LIB=/path/to/installed/ctat_genome_lib
-   ```  
-3. Use the following command to run the pipeline: 
+1. Download and uncompress demo data at 
+
+    wget https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz 
+
+    # Uncompress and extract data from the tar.gz file
+    tar xvf ctat_mutation_demo.tar.gz
+
+ 
+2. Use the following command to run the pipeline: 
    ``` 
    python ctat-mutations/ctat_mutations \
-   --plot \
-   --out_dir varcalling.outdir \
-   --threads 8 \
-   --variant_filtering_mode GATK \
-   --left ctat_mutation_demo_1.fastq \
-   --right ctat_mutation_demo_2.fastq \
-   --variant_call_mode GATK \
-   --tissue_type Other \
-   --email <your_emai_id>
-   ```
+          --left ctat_mutation_demo_1.fastq \
+          --right ctat_mutation_demo_2.fastq \
+          --out_dir varcalling.outdir \
+          --threads 8 
+```
 
 The main output of the pipeline is cancer.tab file. The demo data is a small set of reads and variants used for testing purposes which correspond to breast cancer cell line BT474. Let's take a look at cancer.tab output which lists all the cancer variants with respect to these small set of reads only:
 
