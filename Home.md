@@ -10,7 +10,7 @@ Our CTAT-Mutation pipeline aims to make mutation discovery from rna-seq data as 
 The following flowchart is a simplified visualization of the steps performed by the CTAT-Mutation Pipeline. 
 
 
-<img src='imgs/workflow.png' width=300 />
+<img src='imgs/workflow.png' width=350 />
 
 
 ## Installing CTAT-mutations
