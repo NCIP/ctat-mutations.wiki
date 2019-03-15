@@ -1,12 +1,12 @@
 >Please be sure to have [installed the CTAT-Mutations Pipeline software](CTAT-mutations-installation) including [setting up the CTAT genome library](CTAT-mutations-installation#CTAT-mutations-Genome-Lib-Installation) before running the pipeline.
 
 1. Download and uncompress demo data at 
-
-    wget https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz 
-
-    # Uncompress and extract data from the tar.gz file
-    tar xvf ctat_mutation_demo.tar.gz
-
+```
+     wget https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz 
+     
+     # Uncompress and extract data from the tar.gz file
+     tar xvf ctat_mutation_demo.tar.gz
+```
  
 2. Use the following command to run the pipeline: 
    ``` 
