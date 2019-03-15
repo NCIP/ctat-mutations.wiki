@@ -71,3 +71,7 @@ To examine our performance assessment, please visit our [Performance Assessment 
 Contact us on our google group https://groups.google.com/forum/#!forum/trinity_ctat_users
 
 We aim to be responsive with user support. You will be responded to within hours time, generally (not days or weeks).  
+
+## Funding
+
+CTAT-Mutations is supported as part of the [Trinity CTAT Project](https://github.com/NCIP/Trinity_CTAT/wiki), funded by the [National Cancer Institute Informatics Technology for Cancer Research](https://itcr.cancer.gov/)
