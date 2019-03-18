@@ -53,7 +53,7 @@ The primary outputs include the **cancer.vcf** and corresponding simpler summary
 
 ### Variant Visualization
 
-You will also find an html page output named "igvjs_viewer.html", which allows for dynamic navigation of the identified cancer variants and the read evidence supporting their identification.  This file can be simply opened in your web browser. An example view is shown below.
+You will also find an html page output named "igvjs_viewer.html" (based on [igv-reports](https://github.com/igvteam/igv-reports) ), which allows for dynamic navigation of the identified cancer variants and the read evidence supporting their identification.  This file can be simply opened in your web browser. An example view is shown below.
 
 ![mut_view2](imgs/mutation_view2.png)
 
