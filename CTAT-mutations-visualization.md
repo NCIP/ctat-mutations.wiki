@@ -9,8 +9,8 @@ You can switch between mutations using table listed to inspect them individually
 
 
 To explore dynamic interaction with an example CTAT-Mutations igvjs.html report file, download this file: [igvjs_report.html](https://github.com/NCIP/ctat-mutations/raw/master/example_igvjs/igvjs_viewer.html) by right-click, save-as.  Then open it up in your web browser.
-
->CTAT-Mutations visualizations are based on [igv-reports](https://github.com/igvteam/igv-reports).
-< img src="https://media.giphy.com/media/8mvTnzOLoxUME4pcBd/giphy.gif" width="650"/>
+<img src="https://media.giphy.com/media/8mvTnzOLoxUME4pcBd/giphy.gif" width="650"/>
 ![](https://media.giphy.com/media/8mvTnzOLoxUME4pcBd/giphy.gif)
 ![](https://media.giphy.com/media/4EEGR5AnryFuxenOHN/giphy.gif)
+
+>CTAT-Mutations visualizations are based on [igv-reports](https://github.com/igvteam/igv-reports).
