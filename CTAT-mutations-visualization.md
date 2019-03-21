@@ -13,3 +13,4 @@ To explore dynamic interaction with an example CTAT-Mutations igvjs.html report 
 >CTAT-Mutations visualizations are based on [igv-reports](https://github.com/igvteam/igv-reports).
 
 ![](https://media.giphy.com/media/8mvTnzOLoxUME4pcBd/giphy.gif)
+![](https://media.giphy.com/media/4EEGR5AnryFuxenOHN/giphy.gif)
