@@ -59,6 +59,8 @@ You will also find an html page output named "igvjs_viewer.html" (based on [igv-
 
 More info for exploring the [variant visualization framework is available here](CTAT-mutations-visualization).
 
+>The [igv-reports](https://github.com/igvteam/igv-reports) based html report derives from a collaboration with [James Robinson](https://github.com/jrobinso). 
+
 
 ## CTAT-Mutations Variant detection accuracy
 
