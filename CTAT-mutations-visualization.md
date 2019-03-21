@@ -12,4 +12,5 @@ To explore dynamic interaction with an example CTAT-Mutations igvjs.html report 
 >CTAT-Mutations visualizations are based on [igv-reports](https://github.com/igvteam/igv-reports).
 
 
-<video src="gif1.1.mp4" width="320" height="200" ></video>
+<video src="imgs/gif1.1.mp4" width="320" height="200" ></video>
+![mut_view2](imgs/gif1.1.mp4)
