@@ -1,18 +1,3 @@
-# CTAT-mutations Installation
-
-## CTAT-mutations Software
-
-The CTAT-mutations software can be installed via Conda (simplest), more manually using the conventional approach or download using Galaxy Toolshed. All options are described below.
-
-### Option 1: Installation via Conda
-
-For those that are [Conda](https://conda.io/docs/index.html) users, installation can be as simple as running the following:
-
-```
-   conda install ctat-mutations
-```
-
-### Option 2: Installation from GitHub
 
 CTAT-mutations makes use of the following companion utilities, which should be separately installed if not already available.
 
@@ -25,9 +10,7 @@ CTAT-mutations makes use of the following companion utilities, which should be s
 
 Download and install the latest release of CTAT-mutations from the [GitHub CTAT-mutations release page](https://github.com/NCIP/ctat-mutations/releases)
 
-### Option 3: Installation via Galaxy toolshed
-
-Please follow instructions on Galaxy toolshed installation.
+>Note, for those that are [Conda](https://conda.io/docs/index.html) users, installation can be as simple as running the following: **conda install ctat-mutations**
 
 ### Required Environmental Variables
 
@@ -40,8 +23,6 @@ The CTAT-mutations pipeline depends on the following environmental variables bei
 ```
 
 >Note, for routine use, you should set these values permanently in your ~/.bashrc file or have other means to ensure that they are set prior to each invocation of the CTAT-Mutations Pipeline.
-
-
 
 ## CTAT-mutations Genome Lib Installation
 
