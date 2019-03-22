@@ -2,13 +2,13 @@ Once the pipeline is successfully run, you will find an html page output named "
 
 
 Here is a preview:
-<img src="https://media.giphy.com/media/8mvTnzOLoxUME4pcBd/giphy.gif" width="650"/>
+<img src="https://media.giphy.com/media/8mvTnzOLoxUME4pcBd/giphy.gif" width="700"/>
 
 ![mut_view](imgs/mutation_view.png)
 
 You can switch between mutations using table listed to inspect them individually:
-<img src="https://media.giphy.com/media/4EEGR5AnryFuxenOHN/giphy.gif" width="650"/>
-<img src="https://media.giphy.com/media/dAXwQNEDnTrY2ri1Ax/giphy.gif" width="650"/>
+<img src="https://media.giphy.com/media/4EEGR5AnryFuxenOHN/giphy.gif" width="700"/>
+<img src="https://media.giphy.com/media/dAXwQNEDnTrY2ri1Ax/giphy.gif" width="700"/>
 
 ![mut_view2](imgs/mutation_view2.png)
 
