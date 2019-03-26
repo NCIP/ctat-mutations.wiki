@@ -70,16 +70,16 @@ Next download [COSMIC resources](https://cancer.sanger.ac.uk/cosmic/download) re
 
 ### Step 3: Mutation lib integration
 
-Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed with mutation lib integration step which will integrate the mutation resource with CTAT_GENOME_LIB (This corresponds to "GRCh37_v19_CTAT_lib_Feb092018" or "GRCh38_v27_CTAT_lib_Feb092018" downloaded in Step 1). You will find this script in ctat-mutations repo in 'src' directory.
+Once you have downloaded CosmicMutantExport.tsv.gz AND CosmicCodingMuts.vcf.gz (hg38 or hg19), proceed with mutation lib integration step which will integrate the mutation resource with CTAT_GENOME_LIB (This corresponds to "GRCh37_v19_CTAT_lib_Feb092018" or "GRCh38_v27_CTAT_lib_Feb092018" downloaded in Step 1). You will find this script in ctat-mutations repo in 'mutation_lib_prep' directory.
 
     #Keep Picard in PICARD_HOME environmental variable like so
     export PICARD_HOME=/path/to/picard
 
-    #Integrate CTAT mutations lib with CTAT genome library
-    python ctat-mutations/mutation_lib_prep/ctat-mutation-lib-integration.py \
-         --CosmicMutantExport CosmicMutantExport.tsv.gz \
+    #Integrate CTAT mutations lib with CTAT genome library (works with Python-2.7)
+    python ctat-mutations/mutation_lib_prep/ctat-mutation-lib-integration.py 
          --CosmicCodingMuts CosmicCodingMuts.vcf.gz \
-         --genome_lib_dir GRCh37_v19_CTAT_lib_Feb092018/ # OR GRCh38_v27_CTAT_lib_Feb092018/
+         --CosmicMutantExport CosmicMutantExport.tsv.gz \
+         --genome_lib_dir GRCh38_v27_CTAT_lib_Feb092018/ctat_genome_lib_build_dir/ # OR GRCh37_v19_CTAT_lib_Feb092018/
   
 
 Congratulations!  Your CTAT genome lib is now fully configured for use with the ctat-mutations pipeline.
