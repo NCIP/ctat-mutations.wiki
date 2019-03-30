@@ -1,4 +1,13 @@
+## Installation:
+'''
+git clone https://github.com/NCIP/ctat-mutations.git
+git submodule init
+git submodule update
 
+OR
+
+git clone --recursive https://github.com/NCIP/ctat-mutations.git
+'''
 CTAT-mutations makes use of the following companion utilities, which should be separately installed if not already available.
 
 1. [GATK4](https://software.broadinstitute.org/gatk/gatk4) 
