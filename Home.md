@@ -1,6 +1,6 @@
 <img src='imgs/ctat-mutations-logo.png' width=450 />
 
->Announcements: Now provides simplified integration for existing STAR-Fusion users.
+>Announcements: Now provides simplified integration for existing [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki) users.
 
 # Overview
 **CTAT-Mutations Pipeline** is a variant calling pipeline focussed on detecting mutations from RNA sequencing (RNA-seq) data. It integrates GATK Best Practices along with downstream steps to annotate, filter, and prioritize cancer mutations. This includes leveraging the [RADAR](https://www.ncbi.nlm.nih.gov/pubmed/24163250) and [RediPortal](https://www.ncbi.nlm.nih.gov/pubmed/27587585) databases for identifying likely RNA-editing events, [dbSNP](https://www.ncbi.nlm.nih.gov/pubmed/10447503) for excluding common variants, and [COSMIC](https://www.ncbi.nlm.nih.gov/pubmed/27899578) to highlight known cancer mutations.  Finally, [CRAVAT](https://www.ncbi.nlm.nih.gov/pubmed/29092935) is leveraged to annotate and prioritize variants according to likely biological impact and relevance to cancer.
