@@ -1,20 +1,20 @@
+# CTAT-Mutations installation
+
 Download and install the latest release of CTAT-mutations from the [GitHub CTAT-mutations release page](https://github.com/NCIP/ctat-mutations/releases)
 
+## Software dependencies
 
 CTAT-mutations makes use of the following companion utilities, which should be separately installed if not already available.
 
 1. [GATK4](https://software.broadinstitute.org/gatk/gatk4) 
 2. [PICARD tools](https://broadinstitute.github.io/picard/)
-3. [STAR Aligner](https://github.com/alexdobin/STAR/) 
+3. [STAR Aligner](https://github.com/alexdobin/STAR/)  note, you'll need the version that's compatible with the corresponding [CTAT genome lib data resources to be used](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix)
 4. [Samtools](http://www.htslib.org/)
 5. [Bcftools](http://www.htslib.org/)
 6. [Tabix](http://www.htslib.org/doc/tabix.html)
 
 
-
-
-
-### Required Environmental Variables
+## Required Environmental Variables
 
 The CTAT-mutations pipeline depends on the following environmental variables being set:
 
