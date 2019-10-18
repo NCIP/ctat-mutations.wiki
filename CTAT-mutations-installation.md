@@ -35,14 +35,14 @@ Place the 'mutation lib tar.gz' file into the CTAT genome lib build directory (t
 
 Run the CTAT mutation lib integration utility like so.
 
-If you installed ctat_mutations directly (and aren't using Docker or Singularity), your command would be:
+If you **installed ctat_mutations directly** (and aren't using Docker or Singularity), your command would be:
 
 ```
     python ctat-mutations/mutation_lib_prep/ctat-mutation-lib-integration.py \
         --genome_lib_dir /path/to/your/ctat_genome_lib_build_dir
 ```
 
-If you're using Docker, your command is:
+Alternatively, if you're using **Docker**, your command is:
 ```
     docker run --rm -v /path/to/your/ctat_genome_lib_build_dir:/ctat_genome_lib_build_dir \
         trinityctat/ctat_mutations \
@@ -50,7 +50,7 @@ If you're using Docker, your command is:
        --genome_lib_dir /ctat_genome_lib_build_dir
 ```
 
-If you're running Singularity, your command is:
+Alternatively, if you're running **Singularity**, your command is:
 ```
    singularity exec -e -B /path/to/your/ctat_genome_lib_build_dir \
       ctat-mutations.simg \
