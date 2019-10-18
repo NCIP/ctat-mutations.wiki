@@ -1,37 +1,16 @@
 ## Installation:
-```
-git clone https://github.com/NCIP/ctat-mutations.git
-git submodule init
-git submodule update
 
-OR
+CTAT Mutations installation involves a combination of software and data resources leveraged by the pipeline. Each are described below.
 
-git clone --recursive https://github.com/NCIP/ctat-mutations.git
-```
-CTAT-mutations makes use of the following companion utilities, which should be separately installed if not already available.
+### Software Installation
 
-1. [GATK4](https://software.broadinstitute.org/gatk/gatk4) 
-2. [PICARD tools](https://broadinstitute.github.io/picard/)
-3. [STAR Aligner](https://github.com/alexdobin/STAR/) 
-4. [Samtools](http://www.htslib.org/)
-5. [Bcftools](http://www.htslib.org/)
-6. [Tabix](http://www.htslib.org/doc/tabix.html)
+Recommended - **Docker or Singularity**:  If you use Docker or Singularity, [we provide images](ctat_mutations_docker_singularity) that come with everything you need!
 
-Download and install the latest release of CTAT-mutations from the [GitHub CTAT-mutations release page](https://github.com/NCIP/ctat-mutations/releases)
+Otherwise, you can [download and install the software and various dependencies](ctat_mutations_software_installation).
 
->Note, for those that are [Conda](https://conda.io/docs/index.html) users, installation can be as simple as running the following: **conda install ctat-mutations**
 
-### Required Environmental Variables
 
-The CTAT-mutations pipeline depends on the following environmental variables being set:
 
-```
-   export GATK_HOME=/path/to/GATK_basedir
-   export PICARD_HOME=/path/to/picard_basedir
-   export CTAT_GENOME_LIB=/path/to/installed/ctat_genome_lib
-```
-
->Note, for routine use, you should set these values permanently in your ~/.bashrc file or have other means to ensure that they are set prior to each invocation of the CTAT-Mutations Pipeline.
 
 ## CTAT-mutations Genome Lib Installation
 
