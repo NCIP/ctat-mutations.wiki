@@ -4,7 +4,7 @@ CTAT Mutations installation involves a combination of software and data resource
 
 ### Software Installation
 
-Recommended - **Docker or Singularity**:  If you use Docker or Singularity, [we provide images](ctat_mutations_docker_singularity) that come with everything you need!
+**Recommended** - [Docker or Singularity](ctat_mutations_docker_singularity):  If you use Docker or Singularity, [we provide images](ctat_mutations_docker_singularity) that come with everything you need!
 
 Otherwise, you can [download and install the software and various dependencies](ctat_mutations_software_installation).
 
