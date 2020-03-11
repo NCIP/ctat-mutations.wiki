@@ -44,7 +44,9 @@ A small [sample data](https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat
 
 See our more detailed [walk through tutorial leveraging these data](Walk-through-tutorial).
 
-By default, hard filters are applied to capture the most confident variant sites.  Optionally, boosting methods can be applied to further augment prediction accuracy.  We currently support an implementation of the RVBoost method (we call RVBLR for RVBoost-Like R), which can be incorporated using: the '--boosting_method RVBLR' parameter.  Hard-filtering and boosting methods are mutually exclusive, but you can first run with the default hard-filtering and then run again with the boosting option, and the boosting method will reuse preexisting outputs from the earlier execution where possible, speeding up the process.  See Output section below for more details.
+### Variant filtering and boosting methods
+
+By default, GATK hard filters are applied to capture the most confident variant sites.  Optionally, boosting methods can be applied to further augment prediction accuracy.  We currently support an implementation of the [RVBoost](https://www.ncbi.nlm.nih.gov/pubmed/25170027) method (we call RVBLR for RVBoost-Like R), which can be incorporated using: the '--boosting_method RVBLR' parameter.  Hard-filtering and boosting methods are mutually exclusive, but you can first run with the default hard-filtering and then run again with the boosting option, and the boosting method will reuse preexisting outputs from the earlier execution where possible, speeding up the process.  See Output section below for more details.
 
 >Additional boosting methods are currently being implemented and tested and will appear in upcoming CTAT-mutation pipeline releases.
 
