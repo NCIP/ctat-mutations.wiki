@@ -44,4 +44,5 @@ Singularity is easier and safer to use than Docker, and is our preferred method 
            --genome_lib_dir /ctat_genome_lib_dir
 ```
 
+>If you have difficulty using the Singularity image that we provide, you can build one directly like so:  'singularity pull docker://trinityctat/ctat_mutations'
 
