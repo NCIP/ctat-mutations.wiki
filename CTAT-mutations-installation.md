@@ -58,6 +58,26 @@ Alternatively, if you're running **Singularity**, your command is:
       --genome_lib_dir /path/to/your/ctat_genome_lib_build_dir
 ```
 
+
+
+#### Step 4: Install Open-CRAVAT and related annotation resources
+
+Open-CRAVAT is easily installed using pip.
+
+```
+pip install requests open-cravat==2.0.1
+```
+
+Next, install the open-cravat resources needed by using the Open-CRAVAT 'oc' utility.  This will populate a 'cravat' subdirectory of your ctat_mutation_lib directory:
+
+```
+mkdir /path/to/your/ctat_genome_lib_build_dir/ctat_mutation_lib/cravat
+oc config md /path/to/your/ctat_genome_lib_build_dir/ctat_mutation_lib/cravat
+oc module install-base 
+oc module install --yes vest chasmplus vcfreporter mupit clinvar
+```
+
+
 Congratulations!  Your CTAT genome lib is now fully configured for use with the ctat-mutations pipeline.
 
 
