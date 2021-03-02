@@ -1,22 +1,14 @@
 >Please be sure to have [installed the CTAT-Mutations Pipeline software](CTAT-mutations-installation) including [setting up the CTAT genome library](CTAT-mutations-installation#CTAT-mutations-Genome-Lib-Installation) before running the pipeline.
 
-1. Download and uncompress demo data at 
 
-```
-     wget https://data.broadinstitute.org/Trinity/CTAT/mutation/ctat_mutation_demo.tar.gz 
-     
-     # Uncompress and extract data from the tar.gz file
-     tar xvf ctat_mutation_demo.tar.gz
-```
  
-2. Use the following command to run the pipeline: 
+Use the following command to run the pipeline, using the sample data provided in the [testing/](https://github.com/NCIP/ctat-mutations/tree/master/testing) subdirectory that's included with the ctat_mutations software.
 
 ``` 
-   python ctat-mutations/ctat_mutations \
-          --left ctat_mutation_demo_1.fastq \
-          --right ctat_mutation_demo_2.fastq \
-          --out_dir varcalling.outdir \
-          --threads 8 
+   python /path/to/ctat_mutations \
+       --left reads_1.fastq.gz \
+       --right reads_2.fastq.gz \
+       --out_dir varcalling.outdir 
 ```
 
 >Note, this step might take ~30 minutes to complete.
