@@ -50,6 +50,8 @@ chr22  41170455   T    A    EP300    19   134.64             60  NA             
 
 ```
 
+The corresponding interactive igv-js.html report is available as [variants.HC_hard_cutoffs_applied.cancer.igvjs_viewer.html](https://github.com/NCIP/ctat-mutations/raw/devel/testing/__example_outputs/variants.HC_hard_cutoffs_applied.cancer.igvjs_viewer.html). Just right-click, save-as, and open up the html file in your web browser.
+
 
 
 
