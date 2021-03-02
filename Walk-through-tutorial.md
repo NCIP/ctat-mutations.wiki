@@ -13,7 +13,7 @@ Use the following command to run the pipeline, using the sample data provided in
 
 >Note, this step might take ~30 minutes to complete.
 
-The main output of the pipeline is cancer.tab file. The demo data is a small set of reads and variants used for testing purposes which correspond to breast cancer cell line BT474. Let's take a look at cancer.tab output which lists all the cancer variants with respect to these small set of reads only:
+The demo data is a small set of reads and variants used for testing purposes. Let's take a look at cancer.tab output which lists all the cancer variants with respect to these small set of reads only:
 
 ```
 CHROM  POS        REF  ALT  GENE     DP   QUAL               MQ  clinvar_sig                                    TUMOR                                                             TISSUE                              COSMIC_ID     FATHMM      chasmplus_pval  vest_pval  mupit_link
