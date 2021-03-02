@@ -19,31 +19,35 @@
           --threads 8 
 ```
 
->Note, this step might take ~45 minutes to complete.
+>Note, this step might take ~30 minutes to complete.
 
 The main output of the pipeline is cancer.tab file. The demo data is a small set of reads and variants used for testing purposes which correspond to breast cancer cell line BT474. Let's take a look at cancer.tab output which lists all the cancer variants with respect to these small set of reads only:
 
-
-CHROM | POS | REF | ALT | GENE | DP | QUAL | MQ | SAO | NSF | NSM | NSN | TUMOR | TISSUE | COSMIC_ID | KGPROD | RS | PMC | CHASM_PVALUE | CHASM_FDR | VEST_PVALUE | VEST_FDR
------ | ---- | ---- | ---- | ----- | --- | ----- | --- | ---- | ---- | ---- | ---- | ------ | ------- | ---------- | ------- | --- | ---- | ------------- | ---------- | ------------ | ---------
-chr5 | 474989 | A | G | LOC100288152,SLC9A3 | 4 | 96.03 | 60 | NA | NA | NA | NA | carcinoma_--_NS | urinary_tract | COSM4006021 | NA | NA | NA | 0.1114 | 0.3 | 0.96802 | 1 
-chr5 | 181224474 | G | A | TRIM41 | 45 | 375.77 | 60 | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | 0.0694 | 0.3 | 0.48052 | 1 
-chr8 | 143923759 | G | A | PLEC | 66 | 878.77 | 60 | NA | NA | NA | NA | carcinoma_--_adenocarcinoma | large_intestine | COSM3750086 | NA | NA | NA | 0.0344 | 0.2 | 0.84202 | 1 
-chr12 | 56420869 | G | A | TIMELESS | 48 | 392.77 | 60 | NA | NA | NA | NA | carcinoma_--_adenocarcinoma | large_intestine | COSM3753397 | NA | NA | NA | 0.0744 | 0.3 | 0.18439 | 1 
-chr17 | 7673767 | C | T | TP53 | 61 | 2000.77 | 60 | NA | NA | NA | NA | Ewings_sarcoma-peripheral_primitive_neuroectodermal_tumour_--_NS | bone | COSM3717625 | NA | NA | NA | 0 | 0.05 | 0.01447 | 0.3 
-chr17 | 7676154 | G | C | TP53 | 80 | 2150.77 | 60 | NA | NA | NA | NA | haematopoietic_neoplasm_--_acute_myeloid_leukaemia | haematopoietic_and_lymphoid_tissue | COSM3766193 | NA | NA | NA | 0.087 | 0.3 | 0.52717 | 1
-chr17 | 43071077 | T | C | BRCA1 | 4 | 97.03 | 60 | NA | NA | NA | NA | haematopoietic_neoplasm_--_acute_myeloid_leukaemia | haematopoietic_and_lymphoid_tissue | COSM3755560 | NA | NA | NA | 0.0372 | 0.2 | 0.3446 | 1
-chr17 | 43091983 | T | C | BRCA1 | 4 | 89.03 | 60 | NA | NA | NA | NA | haemangioblastoma_--_NS | soft_tissue | COSM3755561 | NA | NA | NA | 0.0002 | 0.05 | 0.64447 | 1
-chr17 | 43092919 | G | A | BRCA1 | 2 | 39.74 | 60 | NA | NA | NA | NA | carcinoma_--_NS | prostate | COSM3755564 | NA | NA | NA | 0.0004 | 0.05 | 0.33539 | 1
-chr17 | 43093454 | C | T | BRCA1 | 11 | 425.77 | 60 | NA | NA | NA | NA | rhabdomyosarcoma_--_embryonal | soft_tissue | COSM4989394 | NA | NA | NA | 0.0014 | 0.05 | 0.51068 | 1
-chr19 | 39177761 | G | C | PAK4 | 107 | 1232.77 | 60 | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | 0.0004 | 0.05 | 0.01093 | 0.3
-chr19 | 47271515 | T | C | CCDC9 | 12 | 321.77 | 60 | NA | NA | NA | NA | haematopoietic_neoplasm_--_acute_myeloid_leukaemia | haematopoietic_and_lymphoid_tissue | COSM3721172 | NA | NA | NA | 0.093 | 0.3 | 0.97622 | 1
-chr20 | 46687147 | C | T | TP53RK | 26 | 453.77 | 60 | NA | NA | NA | NA | carcinoma_--_ductal_carcinoma | pancreas | COSM3758608 | NA | NA | NA | 0.0834 | 0.3 | 0.88584 | 1
-
-
-
-All genes such as TRIM41 and BRCA1 listed here are usual mutations sites implicated in Breast cancer. 
-
+```
+CHROM	POS	REF	ALT	GENE	DP	QUAL	MQ	clinvar_sig	TUMOR	TISSUE	COSMIC_ID	FATHMM	chasmplus_pval	vest_pval	mupit_link	
+chr1	11130632	G	T	MTOR	59	745.6399999999999	60	NA	carcinoma_--_adenocarcinoma	lung	COSV63879124	PATHOGENIC	0.0606	0.44247	"http://www.cravat.us/MuPIT_Interactive?gm=chr1:11130632"
+chr1	11130740	A	C	MTOR	62	202.64	60	NA	carcinoma_--_adenocarcinoma	lung	COSV63872139	PATHOGENIC	4.76e-05	0.04777	"http://www.cravat.us/MuPIT_Interactive?gm=chr1:11130740"
+chr1	26774594	C	T	ARID1A	23	303.64	60	NA	malignant_melanoma_--_acral_lentiginous	skin	COSV61383982	PATHOGENIC	1.6e-06	0.01528	NA
+chr1	114716123	C	T	NRAS	259	6233.06	60	"Pathogenic"	haematopoietic_neoplasm_--_acute_myeloid_leukaemia	haematopoietic_and_lymphoid_tissue	COSV54736416	PATHOGENIC	0	NA	"http://www.cravat.us/MuPIT_Interactive?gm=chr1:114716123"
+chr2	177234087	T	A	NFE2L2	81	1812.06	60	NA	carcinoma_--_NS	liver	COSV67960411	PATHOGENIC	0	0.00344	"http://www.cravat.us/MuPIT_Interactive?gm=chr2:177234087"
+chr2	201286575	T	G	CASP8	19	360.98	60	NA	carcinoma_--_adenocarcinoma	large_intestine	COSV51852791	PATHOGENIC	3.2e-06	0.00536	"http://www.cravat.us/MuPIT_Interactive?gm=chr2:201286575"
+chr2	208248388	C	T	IDH1	51	357.64	60	"Pathogenic"	glioma_--_oligodendroglioma_Grade_III	central_nervous_system	COSV61615239	PATHOGENIC	0	0.02014	"http://www.cravat.us/MuPIT_Interactive?gm=chr2:208248388"
+chr3	49375540	C	T	RHOA	646	5072.64	60	NA	carcinoma_--_adenocarcinoma	large_intestine	COSV69041693	PATHOGENIC	3.15e-05	0.01042	"http://www.cravat.us/MuPIT_Interactive?gm=chr3:49375540"
+chr3	179218303	G	A	PIK3CA	19	145.64	60	"Pathogenic/Likely-pathogenic"	carcinoma_--_papillary_carcinoma	thyroid	COSV55873239	PATHOGENIC	0	NA	"http://www.cravat.us/MuPIT_Interactive?gm=chr3:179218303"
+chr5	68293360	C	T	PIK3R1	26	216.64	60	"Benign/Likely-benign"	carcinoma_--_NS	breast	COSV57123112	PATHOGENIC	NA	NA	NA
+chr5	112780896	G	A	APC	7	70.64	60	"Uncertain-significance"	carcinoma_--_adenocarcinoma	stomach	COSV57397660	PATHOGENIC	0.000105	0.05192	"http://www.cravat.us/MuPIT_Interactive?gm=chr5:112780896"
+chr7	55191831	T	A	EGFR	190	675.6399999999999	60	"Pathogenic/Likely-pathogenic,-drug-response"	carcinoma_--_non_small_cell_carcinoma	lung	COSV51766344	PATHOGENIC	0	0.0082	"http://www.cravat.us/MuPIT_Interactive?gm=chr7:55191831"
+chr12	25245350	C	A	KRAS	24	261.64	60	"Pathogenic"	carcinoma_--_adenocarcinoma	large_intestine	COSV55497419	PATHOGENIC	0	0.01002	"http://www.cravat.us/MuPIT_Interactive?gm=chr12:25245350"
+chr12	112450394	G	T	PTPN11	65	275.64	60	"Pathogenic"	glioma_--_astrocytoma_Grade_III	central_nervous_system	COSV61004869	PATHOGENIC	6.4e-07	0.01609	"http://www.cravat.us/MuPIT_Interactive?gm=chr12:112450394"
+chr14	95103424	C	T	DICER1	10	252.06	60	"Benign/Likely-benign"	carcinoma_--_endometrioid_carcinoma	endometrium	COSV58615839	PATHOGENIC	NA	NA	NA
+chr16	3781283	C	T	CREBBP	23	79.64	60	NA	carcinoma_--_adenocarcinoma	large_intestine	COSV52114432	PATHOGENIC	0.00543	0.92066	NA
+chr16	68813455	C	A	CDH1	96	617.64	60	NA	carcinoma_--_squamous_cell_carcinoma	oesophagus	COSV55737831	PATHOGENIC	5.44e-05	0.00557	NA
+chr17	7674221	G	A	TP53	26	737.06	60	"Pathogenic"	carcinoma_--_NS	urinary_tract	COSV52662035	PATHOGENIC	0	0.00071	"http://www.cravat.us/MuPIT_Interactive?gm=chr17:7674221"
+chr17	39723967	T	C	ERBB2	80	967.64	60	"Likely-pathogenic"	carcinoma_--_lobular_carcinoma	breast	COSV54062780	PATHOGENIC	0	0.00293	"http://www.cravat.us/MuPIT_Interactive?gm=chr17:39723967"
+chr19	12690014	T	G	FBXW9	42	156.64	60	NA	Ewings_sarcoma-peripheral_primitive_neuroectodermal_tumour_--_NS	bone	COSV66709239	PATHOGENIC	0.306	0.15899	"http://www.cravat.us/MuPIT_Interactive?gm=chr19:12690014"
+chr19	52216574	T	C	PPP2R1A	3	54.84	60	NA	NA	NA	NA	NA	0.0178	0.03623	"http://www.cravat.us/MuPIT_Interactive?gm=chr19:52216574"
+chr22	41170455	T	A	EP300	19	134.64	60	NA	glioma_--_astrocytoma_Grade_IV	central_nervous_system	COSV54331178	PATHOGENIC	0	NA	"http://www.cravat.us/MuPIT_Interactive?gm=chr22:41170455"
+```
 
 
 
