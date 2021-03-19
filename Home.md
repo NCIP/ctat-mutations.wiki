@@ -46,7 +46,7 @@ See our more detailed [walk through tutorial leveraging these data](Walk-through
 
 ### Variant filtering and boosting methods
 
-By default, GATK hard filters are applied to capture the most confident variant sites.  Optionally, boosting methods can be applied to further augment prediction accuracy.  We currently support an implementation of the [RVBoost](https://www.ncbi.nlm.nih.gov/pubmed/25170027) method (we call RVBLR for RVBoost-Like R), which can be incorporated using: the '--boosting_method RVBLR' parameter.  Additional machine learning approaches are incorporated for reducing false positive calls, including gradient boosting, stochastic gradient boosting, adaptive boosting, and random forests.  Hard-filtering and boosting methods are mutually exclusive, but you can first run with the default hard-filtering and then run again with the boosting option, and the boosting method will reuse preexisting outputs from the earlier execution where possible, speeding up the process.  See Output section below for more details.
+By default, gradient boosting is applied to augment prediction accuracy. You can set the flag --boosting_method to `none` to apply hard filters instead of boosting. Additional machine learning approaches are incorporated for reducing false positive calls, including gradient boosting, stochastic gradient boosting, adaptive boosting, and random forests.  Hard-filtering and boosting methods are mutually exclusive. You can first run with the boosting enabled and then run again with hard filtering, and the second run will reuse preexisting outputs from the earlier execution where possible, speeding up the process.  See Output section below for more details.
 
 ## Output
 
