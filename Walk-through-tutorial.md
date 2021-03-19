@@ -8,7 +8,8 @@ Use the following command to run the pipeline, using the sample data provided in
    python /path/to/ctat_mutations \
        --left reads_1.fastq.gz \
        --right reads_2.fastq.gz \
-       --out_dir varcalling.outdir 
+       --sample_id test \
+       --output varcalling.outdir 
 ```
 
 >Note, this step might take ~30 minutes to complete.
