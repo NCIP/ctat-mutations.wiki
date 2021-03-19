@@ -25,8 +25,9 @@ Once the CTAT-Mutation Pipeline has successfully been installed along with the o
 
 ``` 
    python /path/to/ctat_mutations \
-   --left    : Path to the location of the left (ie. /1) paired end RNA-Seq Fastq file.
-   --right   : Path to the location of the right (ie, /2) paired end RNA-Seq Fastq file. 
+   --left      : Path to the location of the left (ie. /1) paired end RNA-Seq Fastq file.
+   --right     : Path to the location of the right (ie, /2) paired end RNA-Seq Fastq file. 
+   --sample_id : The sample id
    --outputdir : Name to be given to the directory in which CTAT-Mutation outputs will 
                be placed. 
 ``` 
