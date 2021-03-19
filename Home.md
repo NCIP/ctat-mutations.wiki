@@ -40,6 +40,7 @@ A small [sample data](https://github.com/NCIP/ctat-mutations/tree/master/testing
    --left reads_1.fastq.gz \
    --right reads_2.fastq.gz \
    --outputdir varcalling.outdir \
+   --sample_id test
 ``` 
 
 See our more detailed [walk through tutorial leveraging these data](Walk-through-tutorial).
