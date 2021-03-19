@@ -27,7 +27,7 @@ Once the CTAT-Mutation Pipeline has successfully been installed along with the o
    python /path/to/ctat_mutations \
    --left    : Path to the location of the left (ie. /1) paired end RNA-Seq Fastq file.
    --right   : Path to the location of the right (ie, /2) paired end RNA-Seq Fastq file. 
-   --out_dir : Name to be given to the directory in which CTAT-Mutation outputs will 
+   --outputdir : Name to be given to the directory in which CTAT-Mutation outputs will 
                be placed. 
 ``` 
 As **inputs**, CTAT-Mutation requires RNA-Seq reads in the form of a right and left paired-end FASTQ files, along with an output directory name where the pipeline products will be stored. 
@@ -39,7 +39,7 @@ A small [sample data](https://github.com/NCIP/ctat-mutations/tree/master/testing
    python /path/to/ctat_mutations \
    --left reads_1.fastq.gz \
    --right reads_2.fastq.gz \
-   --out_dir varcalling.outdir \
+   --outputdir varcalling.outdir \
 ``` 
 
 See our more detailed [walk through tutorial leveraging these data](Walk-through-tutorial).
