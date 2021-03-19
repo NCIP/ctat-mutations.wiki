@@ -13,5 +13,5 @@ CTAT-mutations makes use of the following companion utilities, which should be s
 1. [pblat](https://icebert.github.io/pblat/)
 1. Python packages: requests==2.22.0 open-cravat==2.0.1 pandas==1.2.1 xgboost==1.3.3 statsmodels==0.12.2 ngboost==0.3.9 scikit-learn==0.23.2
 1. [Samtools](http://www.htslib.org/)
-1. [STAR](https://github.com/alexdobin/STAR/)  note, you'll need the version that's [compatible with the corresponding CTAT genome lib](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix) data resources to be used.
+1. [STAR](https://github.com/alexdobin/STAR/) - note that you'll need the version that's [compatible with the corresponding CTAT genome lib](https://github.com/STAR-Fusion/STAR-Fusion/wiki/STAR-Fusion-release-and-CTAT-Genome-Lib-Compatibility-Matrix) data resources used.
 
