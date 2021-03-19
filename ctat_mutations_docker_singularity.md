@@ -20,8 +20,9 @@ Run the CTAT Mutations Pipeline like so (eg. as shown where with a very small te
         /usr/local/src/ctat-mutations/ctat_mutations \
         --left /data/reads_1.fastq.gz \
         --right /data/reads_2.fastq.gz \
-        --out_dir /data/ctat_mutations_outdir \
-        --threads 10 \
+        --sample_id test \
+        --output /data/ctat_mutations_outdir \
+        --cpu 10 \
         --genome_lib_dir /ctat_genome_lib_dir
 ```
 
@@ -39,8 +40,9 @@ Singularity is easier and safer to use than Docker, and is our preferred method 
            /usr/local/src/ctat-mutations/ctat_mutations \
            --left /data/reads_1.fastq.gz \
            --right /data/reads_2.fastq.gz \
-           --out_dir /data/example.HC.singularity \
-           --threads 10 \
+           --sample_id test \
+           --output /data/example.HC.singularity \
+           --cpu 10 \
            --genome_lib_dir /ctat_genome_lib_dir
 ```
 
