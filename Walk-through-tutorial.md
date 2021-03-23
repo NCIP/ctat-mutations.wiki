@@ -9,6 +9,7 @@ Use the following command to run the pipeline, using the sample data provided in
        --left reads_1.fastq.gz \
        --right reads_2.fastq.gz \
        --sample_id test \
+       --boosting_method none \
        --output varcalling.outdir 
 ```
 
