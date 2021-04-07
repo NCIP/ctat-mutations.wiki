@@ -1,7 +1,7 @@
 
-### Performance Benchmarking
+## Performance Benchmarking
 
-#### Datasets
+### Datasets
 For our experiment, we chose the GM12878 cell line, also known as the **Genome in the Bottle** dataset. For this data set, the RNA is sequenced to a depth of 80 million. The reads are 150-bp paired-end reads sequenced using Illumina NextSeq (SRA accession - SRS2267720). 
 
 The dataset has the following advantages :
@@ -26,7 +26,7 @@ Exome bam file (when Exome is used as a reference):
 ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/NA12878/Garvan_NA12878_HG001_HiSeq_Exome/project.NIST_NIST7035_H7AP8ADXX_TAAGGCGA_1_NA12878.bwa.markDuplicates.bam
 ```
 
-#### Performance measures: 
+### Performance measures: 
 ```
 TP (True Positive): SNP detected by CTAT-mutations pipeline same as the reference
 FP (False Positive): SNP detected by CTAT-mutations pipeline but not found in the reference
@@ -39,8 +39,8 @@ False Discovery Rate = 1 - PPV
 ```
 The Precision-Recall(PR) curves and Receiver Operating(ROC) curves are plotted at a minimum coverage threshold of 1, 3, 5, 10 and 20. Each of the minimum coverage is filtered at read depth of 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50 and 60 to obtain the final plots. We also compare the SNP frequencies of 'A:G', 'T:C', 'G:C', 'C:A', 'G:A', 'C:T', 'T:G', 'C:G', 'G:T', 'A:T', 'A:C' and 'T:A' conversions to access the accuracy of different pipelines.
  
-#### Analysis
-##### Reference SNPs are known
+### Analysis
+#### Reference SNPs are known
 In this analysis, we ran four different pipelines for the performance benchmarking of the variant calling process.
 
 1. Standard →  BWA aligner + GATK-4.0 variant caller
@@ -70,7 +70,7 @@ Similarly, in the SNP frequency histogram, we notice that the Mutpip-RNAedit has
 <img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
 </p>
 
-##### Exome as Reference
+#### Exome as Reference
 In this section, we accessed the accuracy of our pipeline for the case where true reference SNPs are not available by alternatively using Exome Reads (or bam) as a reference. We run the Exome alignment through GATK pipeline and only include the SNPs called in the exonic region for our benchmarking analysis. The plots are generated in the similar manner as shown previously in the above section.
 
 The flowchart below represents the exome and rna-seq mutation detection workflows.  The RNA labeled steps represent the CTAT-Mutation pipeline workflow for RNA-Seq data. The WXS labeled steps represent the steps performed outside of the CTAT-Mutation pipeline on WXS data. The WXS data is used for performance benchmarking purposes in order to assess the accuracy of the pipeline’s variant calling and filtering on RNA-Seq data, in the absence of true reference SNPs.
@@ -81,11 +81,11 @@ The flowchart below represents the exome and rna-seq mutation detection workflow
 
 
 
-#### Precision-Recall curve
+### Precision-Recall curve
 <img src="imgs/Examples/GIAB_Exome_RNA/rna_PR.png" width="350" height="300">
 <img src="imgs/Examples/GIAB_Exome_RNA/rnaedit_PR.png" width="350" height="300">
 
-#### ROC curve
+### ROC curve
 <img src="imgs/Examples/GIAB_Exome_RNA/rna_roc.png" width="350" height="300">
 <img src="imgs/Examples/GIAB_Exome_RNA/rnaedit_roc.png" width="350" height="300">
 
@@ -96,7 +96,7 @@ The summary statistics for plot construction is given in the following table :
 |Mutpip|17036|2316|1466|0.9207|0.8803|
 |Mutpip-rnaedit|16708|1252|1796|0.9029|0.9302|
 
-#### SNP frequency
+### SNP frequency
 <img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="350" height="300">
 <img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq_rnaedit.png" width="350" height="300">
 
