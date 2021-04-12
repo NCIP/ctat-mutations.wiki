@@ -1,7 +1,18 @@
 
-## Performance Benchmarking
+# Performance Benchmarking
 
-### Datasets
+## Intro
+
+<p align="justify">
+The following is a variant identification analysis performed on CTAT-Mutation pipeline outputs in order to assess the pipeline's accuracy and performance. To validate the accuracy CTAT-Mutation pipeline was applied to GM12878 cell line, referred to as the Genome In A Bottle (GIAB), then benchmarked against the well-curated high confidence reference variants provided by the GIAB consortium. Performance is measured with Precision-Recall (PR) and Receiver-Operating (ROC) curves plotted under several different coverage thresholds. 
+</p>
+
+## Outline
+- [Intro](#Intro)
+- [Dataset](#Dataset)
+
+
+## Dataset
 For our experiment, we chose the GM12878 cell line, also known as the **Genome in the Bottle** dataset. For this data set, the RNA is sequenced to a depth of 80 million. The reads are 150-bp paired-end reads sequenced using Illumina NextSeq (SRA accession - SRS2267720). 
 
 The dataset has the following advantages :
