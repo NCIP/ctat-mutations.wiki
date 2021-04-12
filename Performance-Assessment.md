@@ -1,18 +1,19 @@
 
 # Performance Benchmarking
 
-## Intro
+# Intro
 
 <p align="justify">
 The following is a variant identification analysis performed on CTAT-Mutation pipeline outputs in order to assess the pipeline's accuracy and performance. To validate the accuracy CTAT-Mutation pipeline was applied to GM12878 cell line, referred to as the Genome In A Bottle (GIAB), then benchmarked against the well-curated high confidence reference variants provided by the GIAB consortium. Performance is measured with Precision-Recall (PR) and Receiver-Operating (ROC) curves plotted under several different coverage thresholds. 
 </p>
 
-## Outline
+# Outline
 - [Intro](#Intro)
 - [Dataset](#Dataset)
+- [Analysis](#Analysis)
 
 
-## Dataset
+# Dataset
 
 <p align="justify">
 For the following analysis, GM12878 **Genome in the Bottle** (GIAB) cell line was chosen. 
@@ -43,7 +44,9 @@ Exome bam file (when Exome is used as a reference):
 ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/NA12878/Garvan_NA12878_HG001_HiSeq_Exome/project.NIST_NIST7035_H7AP8ADXX_TAAGGCGA_1_NA12878.bwa.markDuplicates.bam
 ```
 
-## Performance measures: 
+# Analysis
+
+### Performance measures: 
 
 ```
 TP (True Positive): SNP detected by CTAT-mutations pipeline same as the reference
@@ -58,7 +61,6 @@ F1 = (2 * SN * PPV) / (SN + PPV)
 ```
 The Precision-Recall(PR) curves and Receiver Operating(ROC) curves are plotted at a minimum coverage threshold of 1, 3, 5, 10 and 20. Each of the minimum coverage is filtered at read depth of 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50 and 60 to obtain the final plots. We also compare the SNP frequencies of 'A:G', 'T:C', 'G:C', 'C:A', 'G:A', 'C:T', 'T:G', 'C:G', 'G:T', 'A:T', 'A:C' and 'T:A' conversions to access the accuracy of different pipelines.
  
-### Analysis
 #### Reference SNPs are known
 In this analysis, we ran four different pipelines for the performance benchmarking of the variant calling process.
 
