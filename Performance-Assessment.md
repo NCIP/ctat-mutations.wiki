@@ -54,6 +54,7 @@ False Positive Rate = fp/(fp+tn)
 Sensitivity = float(tp)/(tp + fn)
 Positive Predictive Value = float(tp)/(tp + fp)
 False Discovery Rate = 1 - PPV
+F1 = (2 * SN * PPV) / (SN + PPV)
 ```
 The Precision-Recall(PR) curves and Receiver Operating(ROC) curves are plotted at a minimum coverage threshold of 1, 3, 5, 10 and 20. Each of the minimum coverage is filtered at read depth of 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50 and 60 to obtain the final plots. We also compare the SNP frequencies of 'A:G', 'T:C', 'G:C', 'C:A', 'G:A', 'C:T', 'T:G', 'C:G', 'G:T', 'A:T', 'A:C' and 'T:A' conversions to access the accuracy of different pipelines.
  
