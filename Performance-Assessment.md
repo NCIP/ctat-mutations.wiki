@@ -20,9 +20,11 @@ The RNA is sequenced to a depth of 80 million. The reads are 150-bp paired-end r
 </p>
 
 The dataset has the following advantages :
-1. The transcriptome, exome, and whole genome of these samples have been deeply sequenced and allow accurate identification of variants from RNA and DNA of the same individual
+1. The transcriptome, exome, and whole genome have been deeply sequenced for these samples, allowing accurate identification of variants from RNA and DNA of the same individual.
 
-2. The matched RNA and DNA samples enable verification of RNA SNP calls because they can be compared to variation present in the DNA the GM12878 cell line has been extensively studied, and SNPs detected in its genome have been continuously deposited into dbSNP, making it a good candidate set for evaluating the precision and sensitivity of the CTAT-mutations pipeline.
+2. Matching between RNA and DNA samples enables certainty in RNA SNP calls. 
+The RNA variant calls are compared with the variants present in the more reliable DNA samples, ensuring confidence in the RNA-seq variant calls. The GM12878 cell line has been extensively studied, and SNPs detected in its genome have been continuously deposited into dbSNP. These features make GM12878 good candidate set for evaluating the precision and sensitivity of the CTAT-mutations pipeline.
+
 
 RNAseq reads:
 ```
