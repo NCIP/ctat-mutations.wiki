@@ -13,7 +13,11 @@ The following is a variant identification analysis performed on CTAT-Mutation pi
 
 
 ## Dataset
-For our experiment, we chose the GM12878 cell line, also known as the **Genome in the Bottle** dataset. For this data set, the RNA is sequenced to a depth of 80 million. The reads are 150-bp paired-end reads sequenced using Illumina NextSeq (SRA accession - SRS2267720). 
+
+<p align="justify">
+For the following analysis, GM12878 **Genome in the Bottle** (GIAB) cell line was chosen. 
+The RNA is sequenced to a depth of 80 million. The reads are 150-bp paired-end reads sequenced using Illumina NextSeq (SRA accession - SRS2267720). GIAB is a public-private-academia consortium hosted by the National Institute of Standards and Technology (NIST) to develop reference methods, reference data and reference standards for research purposes.
+</p>
 
 The dataset has the following advantages :
 1. The transcriptome, exome, and whole genome of these samples have been deeply sequenced and allow accurate identification of variants from RNA and DNA of the same individual
