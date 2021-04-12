@@ -44,13 +44,13 @@ ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/NA12878/Garvan_NA12878_HG001_HiSeq_Ex
 ```
 
 ## Performance measures: 
+
 ```
 TP (True Positive): SNP detected by CTAT-mutations pipeline same as the reference
 FP (False Positive): SNP detected by CTAT-mutations pipeline but not found in the reference
 FN (False Negative): SNP undetected by CTAT-mutations pipeline but found in the reference
 TN (True Negative): 3.2e9-(TP + FP + FN) 
-False Positive Rate = $/frac{fp}{(fp+tn)}$
-<img src="https://latex.codecogs.com/gif.latex?/frac{fp}{(fp+tn)}" /> 
+False Positive Rate = fp/(fp+tn)
 Sensitivity = float(tp)/(tp + fn)
 Positive Predictive Value = float(tp)/(tp + fp)
 False Discovery Rate = 1 - PPV
