@@ -147,17 +147,7 @@ INDELS
 |     SVML | 1620 | 1432 | 1056 | 0.605381 | 0.530799 |
 
 
-
-#### Reference SNPs are known
-
-
-Similarly, in the SNP frequency histogram, we notice that the Mutpip-RNAedit has the lowest number of A--> G and T-->C 
- RNA edit conversions.
-<p align="center">
-<img src="imgs/Examples/GIAB_RNAseq/plot_snp_freq.png" width="500" height="400">
-</p>
-
-#### Exome as Reference
+#### Workflow
 
 The flowchart below represents the exome and rna-seq mutation detection workflows.  The RNA labeled steps represent the CTAT-Mutation pipeline workflow for RNA-Seq data. The WXS labeled steps represent the steps performed outside of the CTAT-Mutation pipeline on WXS data. The WXS data is used for performance benchmarking purposes in order to assess the accuracy of the pipeline’s variant calling and filtering on RNA-Seq data, in the absence of true reference SNPs.
 
@@ -166,21 +156,6 @@ The flowchart below represents the exome and rna-seq mutation detection workflow
 </p>
 
 
-
-### Precision-Recall curve
-<img src="imgs/Examples/GIAB_Exome_RNA/rna_PR.png" width="350" height="300">
-<img src="imgs/Examples/GIAB_Exome_RNA/rnaedit_PR.png" width="350" height="300">
-
-### ROC curve
-<img src="imgs/Examples/GIAB_Exome_RNA/rna_roc.png" width="350" height="300">
-<img src="imgs/Examples/GIAB_Exome_RNA/rnaedit_roc.png" width="350" height="300">
-
-The summary statistics for plot construction is given in the following table : 
-
-|Pipeline|tp|fp|fn|sn|ppv|
-|-------|--|--|--|--|---|
-|Mutpip|17036|2316|1466|0.9207|0.8803|
-|Mutpip-rnaedit|16708|1252|1796|0.9029|0.9302|
 
 ### SNP frequency
 <img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="350" height="300">
