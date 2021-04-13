@@ -88,6 +88,17 @@ The following plots are F1 scores for CTAT-Mutation pipeline outputs leveraging 
 <img src="imgs/INDEL_ref.png" width="350" height="300" title='INDEL F1'>
 
 #### summary statistics:
+|     Type |    tp |    fp |   fn |       sn |      ppv |
+|---------:|------:|------:|-----:|---------:|---------:|
+|       RF | 28314 |   420 | 1851 | 0.938637 | 0.985383 |
+|      SGB | 28187 |   636 | 1978 | 0.934427 | 0.977934 |
+|       GB | 27895 |   525 | 2270 | 0.924747 | 0.981527 |
+|      NGB | 27919 |   673 | 2246 | 0.925543 | 0.976462 |
+| ADABOOST | 27916 |   993 | 2249 | 0.925443 | 0.965651 |
+|  SVM-RBF | 27944 |  1199 | 2221 | 0.926372 | 0.958858 |
+|     SVML | 28233 |  4326 | 1932 | 0.935952 | 0.867134 |
+|       LR | 28491 |  4997 | 1674 | 0.944505 | 0.850782 |
+| BASELINE | 29321 | 12239 |  844 | 0.972021 | 0.705510 |
 
 
 ### Exome Variants as Reference
