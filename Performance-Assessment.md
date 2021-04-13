@@ -148,18 +148,8 @@ INDELS
 
 
 
-The Precision-Recall(PR) curves and Receiver Operating(ROC) curves are plotted at a minimum coverage threshold of 1, 3, 5, 10 and 20. Each of the minimum coverage is filtered at read depth of 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50 and 60 to obtain the final plots. We also compare the SNP frequencies of 'A:G', 'T:C', 'G:C', 'C:A', 'G:A', 'C:T', 'T:G', 'C:G', 'G:T', 'A:T', 'A:C' and 'T:A' conversions to access the accuracy of different pipelines.
- 
 #### Reference SNPs are known
 
-The summary statistics are given in the following table: 
-
-|Pipeline|tp|fp|fn|sn|ppv|
-|-------|--|--|--|--|---|
-|Std|35839|51485|2856|0.9261|0.4104|
-|Std_stat|34912|18383|2000|0.9458|0.6550|
-|Mutpip|34763|12639|2233|0.9396|0.7333|
-|Mutpip-rnaedit|33819|7|3178|0.9141|0.9997|
 
 Similarly, in the SNP frequency histogram, we notice that the Mutpip-RNAedit has the lowest number of A--> G and T-->C 
  RNA edit conversions.
@@ -168,7 +158,6 @@ Similarly, in the SNP frequency histogram, we notice that the Mutpip-RNAedit has
 </p>
 
 #### Exome as Reference
-In this section, we accessed the accuracy of our pipeline for the case where true reference SNPs are not available by alternatively using Exome Reads (or bam) as a reference. We run the Exome alignment through GATK pipeline and only include the SNPs called in the exonic region for our benchmarking analysis. The plots are generated in the similar manner as shown previously in the above section.
 
 The flowchart below represents the exome and rna-seq mutation detection workflows.  The RNA labeled steps represent the CTAT-Mutation pipeline workflow for RNA-Seq data. The WXS labeled steps represent the steps performed outside of the CTAT-Mutation pipeline on WXS data. The WXS data is used for performance benchmarking purposes in order to assess the accuracy of the pipeline’s variant calling and filtering on RNA-Seq data, in the absence of true reference SNPs.
 
