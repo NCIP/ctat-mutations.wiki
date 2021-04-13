@@ -67,8 +67,7 @@ False Discovery Rate = 1 - PPV
 F1 = (2 * SN * PPV) / (SN + PPV)
 ```
 
-The following plots are F1 scores for CTAT-Mutation pipeline outputs leveraging the assigned algorithm, along with a baseline output. 
-
+### Symbol to Algorithm reference:
 | Symbol   | Algorithm                                                  |
 |----------|------------------------------------------------------------|
 | ADABOOST | Adaboosting                                                |
@@ -81,6 +80,7 @@ The following plots are F1 scores for CTAT-Mutation pipeline outputs leveraging 
 | LR       | Logistic Regression                                        |
 
 
+The following plots are F1 scores for CTAT-Mutation pipeline outputs leveraging the assigned algorithm, along with a baseline output. 
 
 ### GIAB Reference Variants 
 
