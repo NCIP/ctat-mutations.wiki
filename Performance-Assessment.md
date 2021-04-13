@@ -121,6 +121,32 @@ In the case where a true variant reference is not available, Variants identified
 <img src="imgs/SNP_Exome.png" width="350" height="300" alt='SNV Ex F1'>
 <img src="imgs/INDEL_Exome.png" width="350" height="300" title='INDEL Ex F1'>
 
+SNV
+|     Type |    tp |   fp |   fn |       sn |      ppv |
+|---------:|------:|-----:|-----:|---------:|---------:|
+|      SGB | 16550 |  464 | 2117 | 0.886591 | 0.972728 |
+|       GB | 16507 |  427 | 2159 | 0.884335 | 0.974784 |
+|      NGB | 16485 |  492 | 2181 | 0.883157 | 0.971020 |
+|       RF | 16268 |  354 | 2399 | 0.871484 | 0.978703 |
+| ADABOOST | 16456 |  587 | 2210 | 0.881603 | 0.965558 |
+|  SVM-RBF | 16675 | 1075 | 1991 | 0.893335 | 0.939437 |
+|       LR | 16942 | 2238 | 1724 | 0.907640 | 0.883316 |
+|     SVML | 16925 | 2240 | 1741 | 0.906729 | 0.883120 |
+| BASELINE | 17094 | 2818 | 1572 | 0.915783 | 0.858477 |
+
+INDELS
+|     Type |   tp |   fp |   fn |       sn |      ppv |
+|---------:|-----:|-----:|-----:|---------:|---------:|
+| ADABOOST | 1592 |  397 | 1084 | 0.594918 | 0.800402 |
+|       GB | 1585 |  395 | 1091 | 0.592302 | 0.800505 |
+|      SGB | 1600 |  483 | 1076 | 0.597907 | 0.768123 |
+|      NGB | 1620 |  709 | 1056 | 0.605381 | 0.695578 |
+|       RF | 1624 |  815 | 1052 | 0.606876 | 0.665847 |
+|  SVM-RBF | 1604 |  848 | 1072 | 0.599402 | 0.654160 |
+| BASELINE | 1670 | 1547 | 1006 | 0.624066 | 0.519117 |
+|     SVML | 1620 | 1432 | 1056 | 0.605381 | 0.530799 |
+
+
 
 The Precision-Recall(PR) curves and Receiver Operating(ROC) curves are plotted at a minimum coverage threshold of 1, 3, 5, 10 and 20. Each of the minimum coverage is filtered at read depth of 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50 and 60 to obtain the final plots. We also compare the SNP frequencies of 'A:G', 'T:C', 'G:C', 'C:A', 'G:A', 'C:T', 'T:G', 'C:G', 'G:T', 'A:T', 'A:C' and 'T:A' conversions to access the accuracy of different pipelines.
  
