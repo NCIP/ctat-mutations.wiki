@@ -88,6 +88,7 @@ The following plots are F1 scores for CTAT-Mutation pipeline outputs leveraging 
 <img src="imgs/INDEL_ref.png" width="350" height="300" title='INDEL F1'>
 
 #### summary statistics:
+SNV
 |     Type |    tp |    fp |   fn |       sn |      ppv |
 |---------:|------:|------:|-----:|---------:|---------:|
 |       RF | 28314 |   420 | 1851 | 0.938637 | 0.985383 |
@@ -99,6 +100,18 @@ The following plots are F1 scores for CTAT-Mutation pipeline outputs leveraging 
 |     SVML | 28233 |  4326 | 1932 | 0.935952 | 0.867134 |
 |       LR | 28491 |  4997 | 1674 | 0.944505 | 0.850782 |
 | BASELINE | 29321 | 12239 |  844 | 0.972021 | 0.705510 |
+
+INDEL
+|     Type |   tp |   fp |  fn |       sn |      ppv |
+|---------:|-----:|-----:|----:|---------:|---------:|
+|       GB | 2942 |  554 | 703 | 0.807133 | 0.841533 |
+| ADABOOST | 2945 |  588 | 700 | 0.807956 | 0.833569 |
+|      SGB | 2958 |  720 | 687 | 0.811523 | 0.804241 |
+|      NGB | 2941 | 1024 | 704 | 0.806859 | 0.741740 |
+|       RF | 2949 | 1206 | 696 | 0.809053 | 0.709747 |
+|  SVM-RBF | 2920 | 1499 | 725 | 0.801097 | 0.660783 |
+|     SVML | 2863 | 2402 | 782 | 0.785460 | 0.543780 |
+| BASELINE | 3010 | 2947 | 635 | 0.825789 | 0.505288 |
 
 
 ### Exome Variants as Reference
