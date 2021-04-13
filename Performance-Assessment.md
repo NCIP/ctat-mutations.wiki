@@ -84,7 +84,7 @@ The following plots are F1 scores for CTAT-Mutation pipeline outputs leveraging 
 
 ### GIAB Reference Variants 
 
-<img src="imgs/Examples/GIAB_RNAseq/.png" width="350" height="300" alt='PR curve'>
+<img src="imgs/Examples/GIAB_RNAseq/SNP_Ref.png" width="350" height="300" alt='PR curve'>
 <img src="imgs/Examples/GIAB_RNAseq/.png" width="350" height="300" title='ROC curve'>
 
 
