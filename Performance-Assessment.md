@@ -158,8 +158,4 @@ The flowchart below represents the exome and rna-seq mutation detection workflow
 
 
 ### SNP frequency
-<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq.png" width="350" height="300">
-<img src="imgs/Examples/GIAB_Exome_RNA/plot_snp_freq_rnaedit.png" width="350" height="300">
-
-Similar to the previous section, we notice that CTAT-mutpip does a better job at filtering RNA-editing SNPs and provides better accuracy.
 
