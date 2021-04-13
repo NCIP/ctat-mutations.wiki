@@ -87,23 +87,16 @@ The following plots are F1 scores for CTAT-Mutation pipeline outputs leveraging 
 <img src="imgs/SNP_Ref.png" width="350" height="300" alt='SNV F1'>
 <img src="imgs/INDEL_ref.png" width="350" height="300" title='INDEL F1'>
 
+#### summary statistics:
+
+
+### Exome Variants as Reference
+
+
 
 The Precision-Recall(PR) curves and Receiver Operating(ROC) curves are plotted at a minimum coverage threshold of 1, 3, 5, 10 and 20. Each of the minimum coverage is filtered at read depth of 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50 and 60 to obtain the final plots. We also compare the SNP frequencies of 'A:G', 'T:C', 'G:C', 'C:A', 'G:A', 'C:T', 'T:G', 'C:G', 'G:T', 'A:T', 'A:C' and 'T:A' conversions to access the accuracy of different pipelines.
  
 #### Reference SNPs are known
-In this analysis, we ran four different pipelines for the performance benchmarking of the variant calling process.
-
-1. Standard →  BWA aligner + GATK-4.0 variant caller
-2. Standard-STAR →  STAR aligner + GATK-4.0 variant caller
-3. Mutpip →  CTAT-mutations pipeline (based on GATK-4.0) - not filtered for RNA edits
-4. Mutpip-RNA edit → CTAT-mutations pipeline with filtered RNA edits 
-
-After running each pipeline, we excluded the SNPs that did not lie in the high confidence regions specified by GIA consortium. We utilized the Reference SNPs from GIAB consortium as a reference to the variant calls of the above-mentioned pipelines.
-
-Here, we have shown the performance comparison of the four pipelines at a read depth of 10. We observe that STAR aligner (Standard-STAR) provides better accuracy than BWA aligner (Standard pipeline). Additionally, the accuracy of CTAT-mutations increases with the filtering through RNA-editing databases.
-
-<img src="imgs/Examples/GIAB_RNAseq/ROC.png" width="350" height="300" alt='PR curve'>
-<img src="imgs/Examples/GIAB_RNAseq/PR.png" width="350" height="300" title='ROC curve'>
 
 The summary statistics are given in the following table: 
 
