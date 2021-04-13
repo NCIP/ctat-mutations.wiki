@@ -85,7 +85,7 @@ The following plots are F1 scores for CTAT-Mutation pipeline outputs leveraging 
 ### GIAB Reference Variants 
 
 <img src="imgs/SNP_Ref.png" width="350" height="300" alt='SNV F1'>
-<img src="imgs/INDEL_Ref.png" width="350" height="300" title='INDEL F1'>
+<img src="imgs/INDEL_ref.png" width="350" height="300" title='INDEL F1'>
 
 
 The Precision-Recall(PR) curves and Receiver Operating(ROC) curves are plotted at a minimum coverage threshold of 1, 3, 5, 10 and 20. Each of the minimum coverage is filtered at read depth of 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50 and 60 to obtain the final plots. We also compare the SNP frequencies of 'A:G', 'T:C', 'G:C', 'C:A', 'G:A', 'C:T', 'T:G', 'C:G', 'G:T', 'A:T', 'A:C' and 'T:A' conversions to access the accuracy of different pipelines.
