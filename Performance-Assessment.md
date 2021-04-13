@@ -47,8 +47,11 @@ ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/NA12878/Garvan_NA12878_HG001_HiSeq_Ex
 # Analysis
 
 <p align="justify">
-CTAT-Mutations frames SNV refinement as a class-imbalance classification problem, and INDEL refinement as a regression-based classification problem, simultaneously targeting both somatic and germline variants. The models leveraged in the CTAT-Mutation pipeline go through hyperparameter optimization with standard 10-fold cross-validation designed to optimize their F1 scores. The F1 score can be thought of as a weighted average of the precision and recall. Therefore the F1 score is chosen to optimize as it achieves the best trade-off between sensitivity and specificity. 
+CTAT-Mutations frames SNV refinement as a class-imbalance classification problem, and INDEL refinement as a regression-based classification problem, simultaneously targeting both somatic and germline variants. The models leveraged in the CTAT-Mutation pipeline go through hyperparameter optimization with standard 10-fold cross-validation designed to optimize their F1 scores. The F1 score can be thought of as a weighted average of the precision and recall. Therefore the F1 score is chosen to optimize as it achieves the best trade-off between sensitivity and specificity. There are Five tree based models (ADABOOST, GB, NGB, SGB, RF), and three linear based models (SVML, SVM, LR). 
+<br /> <br />
+For benchmarking purposes, reference variants provided by the GIAB consortium and Exome sequencing variants are used as known/true variance references. 
 </p>
+
 
 ### Performance measures: 
 
@@ -63,6 +66,26 @@ Positive Predictive Value = float(tp)/(tp + fp)
 False Discovery Rate = 1 - PPV
 F1 = (2 * SN * PPV) / (SN + PPV)
 ```
+
+The following plots are F1 scores for CTAT-Mutation pipeline outputs leveraging the assigned algorithm, along with a baseline output. 
+
+| Symbol   | Algorithm                                                  |
+|----------|------------------------------------------------------------|
+| ADABOOST | Adaboosting                                                |
+| GB       | Gradient Boosting                                          |
+| SGB      | Stochastic Gradient Boosting                               |
+| NGB      | Natural Gradient boosting                                  |
+| RF       | Random Forest                                              |
+| SVML     | Support Vector Machine with a Linear kernel                |
+| SVM-RBF  | Support Vector Machine with a Radial Basis Function kernel |
+| LR       | Logistic Regression                                        |
+
+
+
+### GIAB Reference Variants 
+
+
+
 The Precision-Recall(PR) curves and Receiver Operating(ROC) curves are plotted at a minimum coverage threshold of 1, 3, 5, 10 and 20. Each of the minimum coverage is filtered at read depth of 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50 and 60 to obtain the final plots. We also compare the SNP frequencies of 'A:G', 'T:C', 'G:C', 'C:A', 'G:A', 'C:T', 'T:G', 'C:G', 'G:T', 'A:T', 'A:C' and 'T:A' conversions to access the accuracy of different pipelines.
  
 #### Reference SNPs are known
