@@ -157,5 +157,4 @@ The flowchart below represents the exome and rna-seq mutation detection workflow
 
 
 
-### SNP frequency
 
