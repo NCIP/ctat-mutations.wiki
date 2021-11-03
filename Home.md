@@ -69,11 +69,9 @@ More info for exploring the [variant visualization framework is available here](
 >The [igv-reports](https://github.com/igvteam/igv-reports) based html report derives from a collaboration with [James Robinson](https://github.com/jrobinso). 
 
 
-## CTAT-Mutations Variant detection accuracy
+## Scalable/Secure Cloud Computing on Terra
 
-We've assessed performance of the CTAT-Mutations pipeline using a variety of methods, including the [Genome in a Bottle](https://www.nist.gov/programs-projects/genome-bottle) reference data and by applying our pipeline to cancer data sets having matched rna-seq and exome data.
-
-To examine our performance assessment, please visit our [Performance Assessment Report](Performance-Assessment).
+CTAT-Mutations is available for running on [Terra](https://app.terra.bio/#workspaces/ctat-firecloud/ctat-mutations) and easy to use - select the Hg19 or Hg38 based workflow from the web interface, specify your RNA-seq fastq inputs, and click 'go'.
 
 
 ## User support
