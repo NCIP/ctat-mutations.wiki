@@ -3,4 +3,4 @@
 * [Walk-through tutorial](Walk-through-tutorial)
 * [Outputs Described](Output-files-and-formats)
 * [Interactive Visualizations](CTAT-mutations-visualization)
-* [Performance Assessment](Performance-Assessment)
+
