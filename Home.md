@@ -1,4 +1,4 @@
-<img src='[imgs/ctat-mutations-logo.png](https://raw.githubusercontent.com/wiki/NCIP/ctat-mutations/imgs/ctat-mutations-logo.png)' width=450 />
+<img src='https://raw.githubusercontent.com/wiki/NCIP/ctat-mutations/imgs/ctat-mutations-logo.png' width=450 />
 
 >Announcements: Now provides simplified integration for existing [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki) users.
 
@@ -12,7 +12,7 @@ Our CTAT-Mutation pipeline aims to make variant discovery from rna-seq data as e
 The following flowchart is a simplified visualization of the steps performed by the CTAT-Mutation Pipeline. 
 
 
-<img align="center" src='[imgs/workflow.png](https://raw.githubusercontent.com/wiki/NCIP/ctat-mutations/imgs/workflow.png)' width=350 />
+<img align="center" src='https://raw.githubusercontent.com/wiki/NCIP/ctat-mutations/imgs/workflow.png' width=350 />
 
 
 ## Installing CTAT-Mutations
