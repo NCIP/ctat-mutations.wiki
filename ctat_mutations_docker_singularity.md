@@ -2,7 +2,7 @@
 
 # Run Trinity Using Docker
 
-<img src="https://s3.amazonaws.com/media-p.slid.es/uploads/602799/images/3238125/moby.svg" width=500 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/trinityrnaseq/images/docker_logo.svg" width=500 />
 
 If you have [Docker](https://www.docker.com/) installed, you can pull [our image from DockerHub](https://hub.docker.com/r/trinityctat/ctat_mutations), which contains  all software used for RNA-seq based variant calling in the Trinity CTAT Mutations Pipeline.
 
@@ -29,7 +29,7 @@ Run the CTAT Mutations Pipeline like so (eg. as shown where with a very small te
 <a name='trinity_singularity'></a>
 # Running Trinity Using Singularity
 
-<img src="https://sylabs.io/assets/images/logos/singularity.png" width=200 >
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/trinityrnaseq/images/singularity_logo.png" width=200 >
 
 Singularity is easier and safer to use than Docker, and is our preferred method for running the CTAT Mutations Pipeline. All modern releases of the CTAT Mutation Pipeline have a Singularity image (.simg) offered for download from our [CTAT Singularity Repo](https://data.broadinstitute.org/Trinity/CTAT_SINGULARITY/).  If you have [Singularity](https://sylabs.io/docs/) installed and the .simg file downloaded, you can run the CTAT Mutations Pipeline like so:
 
