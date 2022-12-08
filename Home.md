@@ -62,7 +62,7 @@ The primary outputs include **variants.HC_init.wAnnot.vcf.gz**, containing Haplo
 
 You will also find an html page output named "igvjs_viewer.html" (based on [igv-reports](https://github.com/igvteam/igv-reports) ), which allows for dynamic navigation of the identified cancer variants and the read evidence supporting their identification.  This file can be simply opened in your web browser. An example view is shown below.
 
-![mut_view2](imgs/mutation_view2.png)
+<img src="https://raw.githubusercontent.com/wiki/NCIP/ctat-mutations/imgs/mutation_view2.png" />
 
 More info for exploring the [variant visualization framework is available here](CTAT-mutations-visualization).
 
