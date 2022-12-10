@@ -34,7 +34,7 @@ Run the CTAT Mutations Pipeline like so (eg. as shown where with a very small te
 Singularity is easier and safer to use than Docker, and is our preferred method for running the CTAT Mutations Pipeline. All modern releases of the CTAT Mutation Pipeline have a Singularity image (.simg) offered for download from our [CTAT Singularity Repo](https://data.broadinstitute.org/Trinity/CTAT_SINGULARITY/).  If you have [Singularity](https://sylabs.io/docs/) installed and the .simg file downloaded, you can run the CTAT Mutations Pipeline like so:
 
 ```
-    %  singularity exec -e -B `pwd`:/data \
+    %  singularity exec -e -B `pwd`:/data -B /tmp:/tmp \
           -B ${CTAT_GENOME_LIB}:/ctat_genome_lib_dir:ro  \
             ctat_mutations.simg \
            /usr/local/src/ctat-mutations/ctat_mutations \
