@@ -14,7 +14,7 @@ Pull the latest Docker image for CTAT Mutations Pipeline like so:
 Run the CTAT Mutations Pipeline like so (eg. as shown where with a very small test data set):
 
 ```
-    % docker run --rm -v `pwd`:/data \
+    % docker run --rm -v `pwd`:/data -v /tmp:/tmp \
          -v ${CTAT_GENOME_LIB}:/ctat_genome_lib_dir:ro \
          trinityctat/ctat_mutations \
         /usr/local/src/ctat-mutations/ctat_mutations \
