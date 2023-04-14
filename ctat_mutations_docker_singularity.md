@@ -14,14 +14,15 @@ Pull the latest Docker image for CTAT Mutations Pipeline like so:
 Run the CTAT Mutations Pipeline like so (eg. as shown where with a very small test data set):
 
 ```
-    % docker run --rm -v `pwd`:/data -v /tmp:/tmp \
+    % DATA_FOLDER=`pwd`
+    % docker run --rm -v ${DATA_FOLDER}:${DATA_FOLDER} -v /tmp:/tmp \
          -v ${CTAT_GENOME_LIB}:/ctat_genome_lib_dir:ro \
          trinityctat/ctat_mutations \
         /usr/local/src/ctat-mutations/ctat_mutations \
-        --left /data/reads_1.fastq.gz \
-        --right /data/reads_2.fastq.gz \
+        --left ${DATA_FOLDER}/reads_1.fastq.gz \
+        --right ${DATA_FOLDER}/reads_2.fastq.gz \
         --sample_id test \
-        --output /data/ctat_mutations_outdir \
+        --output ${DATA_FOLDER}/ctat_mutations_outdir \
         --cpu 10 \
         --genome_lib_dir /ctat_genome_lib_dir
 ```
@@ -34,14 +35,15 @@ Run the CTAT Mutations Pipeline like so (eg. as shown where with a very small te
 Singularity is easier and safer to use than Docker, and is our preferred method for running the CTAT Mutations Pipeline. All modern releases of the CTAT Mutation Pipeline have a Singularity image (.simg) offered for download from our [CTAT Singularity Repo](https://data.broadinstitute.org/Trinity/CTAT_SINGULARITY/).  If you have [Singularity](https://sylabs.io/docs/) installed and the .simg file downloaded, you can run the CTAT Mutations Pipeline like so:
 
 ```
-    %  singularity exec -e -B `pwd`:/data -B /tmp:/tmp \
+    %  DATA_FOLDER=`pwd`
+    %  singularity exec -e -B ${DATA_FOLDER}:${DATA_FOLDER} -B /tmp:/tmp \
           -B ${CTAT_GENOME_LIB}:/ctat_genome_lib_dir:ro  \
             ctat_mutations.simg \
            /usr/local/src/ctat-mutations/ctat_mutations \
-           --left /data/reads_1.fastq.gz \
-           --right /data/reads_2.fastq.gz \
+           --left ${DATA_FOLDER}/reads_1.fastq.gz \
+           --right ${DATA_FOLDER}/reads_2.fastq.gz \
            --sample_id test \
-           --output /data/example.HC.singularity \
+           --output ${DATA_FOLDER}/example.HC.singularity \
            --cpu 10 \
            --genome_lib_dir /ctat_genome_lib_dir
 ```
