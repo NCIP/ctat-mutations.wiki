@@ -67,7 +67,11 @@ Open-CRAVAT is easily installed using pip.
 >If using Singularity or Docker, it's already installed, so don't run this step to install the Open-Cravat software. See below for installing the open-cravat data library.
 
 ```
+
+# only if NOT using singularity or docker
+
 pip install requests open-cravat==2.0.1
+
 ```
 
 Next, install the open-cravat resources needed by using the Open-CRAVAT 'oc' utility.  This will populate a 'cravat' subdirectory of your ctat_mutation_lib directory:
