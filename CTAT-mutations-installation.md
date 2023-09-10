@@ -64,17 +64,24 @@ Alternatively, if you're running **Singularity**, your command is:
 
 Open-CRAVAT is easily installed using pip.
 
+>If using Singularity or Docker, it's already installed, so don't run this step to install the Open-Cravat software. See below for installing the open-cravat data library.
+
 ```
 pip install requests open-cravat==2.0.1
 ```
 
 Next, install the open-cravat resources needed by using the Open-CRAVAT 'oc' utility.  This will populate a 'cravat' subdirectory of your ctat_mutation_lib directory:
 
+>this is needed even if you're using Docker or Singularity, as it's part of configuring your CTAT genome lib.
+
+Visit our [cravat data library](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/MUTATION_LIB_SUPPLEMENT/cravat_lib/) directory and download the tar.bz2 file corresponding to your genome lib (GRCh38 or 37). 
+
+Place this tar.bz2 file in your ctat genome library and unpack it
+
 ```
-mkdir /path/to/your/ctat_genome_lib_build_dir/ctat_mutation_lib/cravat
-oc config md /path/to/your/ctat_genome_lib_build_dir/ctat_mutation_lib/cravat
-oc module install-base 
-oc module install --yes vest chasmplus vcfreporter mupit clinvar
+# from within your ctat genome library directory:
+
+tar xvf cravat.tar.bz2 # use the name of the tar.bz2 file you downloaded
 ```
 
 
