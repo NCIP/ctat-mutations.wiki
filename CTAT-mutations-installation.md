@@ -80,10 +80,10 @@ Next, install the open-cravat resources needed by using the Open-CRAVAT 'oc' uti
 
 Visit our [cravat data library](https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/MUTATION_LIB_SUPPLEMENT/cravat_lib/) directory and download the tar.bz2 file corresponding to your genome lib (GRCh38 or 37). 
 
-Place this tar.bz2 file in your ctat genome library and unpack it
+Place this tar.bz2 file in your '${CTAT_GENOME_LIB}/ctat_mutation_lib/' subdirectory and unpack it
 
 ```
-# from within your ctat genome library directory:
+# from within your ${CTAT_GENOME_LIB}/ctat_mutation_lib/ subdirectory:
 
 tar xvf cravat.tar.bz2 # use the name of the tar.bz2 file you downloaded
 ```
