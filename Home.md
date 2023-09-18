@@ -48,7 +48,17 @@ See our more detailed [walk through tutorial leveraging these data](Walk-through
 
 ### Variant filtering and boosting methods
 
-By default, gradient boosting is applied to augment prediction accuracy. You can set the flag --boosting_method to `none` to apply hard filters instead of boosting. Additional machine learning approaches are incorporated for reducing false positive calls, including gradient boosting, stochastic gradient boosting, adaptive boosting, and random forests.  Hard-filtering and boosting methods are mutually exclusive. You can first run with the boosting enabled and then run again with hard filtering, and the second run will reuse preexisting outputs from the earlier execution where possible, speeding up the process.  See Output section below for more details.
+Boosting can be applied to augment prediction accuracy. By default, --boosting_method is set to `none` to apply hard filters instead of boosting. Additional machine learning approaches are incorporated for reducing false positive calls, including gradient boosting, stochastic gradient boosting, adaptive boosting, and random forests.  Hard-filtering and boosting methods are mutually exclusive. You can first run with the default hard filtering, and then run again with boosting enabled, and the second run will reuse preexisting outputs from the earlier execution where possible, speeding up the process.  See Output section below for more details.
+
+### Variant calling with IsoSeq Long Reads
+
+As of version 4.0.0, the CTAT-Mutations pipeline is capable of leveraging long IsoSeq reads from PacBio. Given a fastq file with long reads, run ctat_mutations like so:
+
+    ctat_mutations --left long_reads.fastq.gz --is_long_reads
+
+>Boosting is disabled with long reads, as no training of parameters was done with long reads yet.
+
+>While we've observed detection of driver mutations using long IsoSeq reads, no benchmarking of overall accuracy has been performed as of yet.
 
 ## Output
 
