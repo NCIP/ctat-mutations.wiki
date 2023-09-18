@@ -56,6 +56,8 @@ As of version 4.0.0, the CTAT-Mutations pipeline is capable of leveraging long I
 
     ctat_mutations --left long_reads.fastq.gz --is_long_reads
 
+>Before running with your ctat genome lib, be sure to rerun this command from the v4.0.0+ software release: "python ctat-mutations/mutation_lib_prep/ctat-mutation-lib-integration.py --genome_lib_dir /path/to/your/ctat_genome_lib_build_dir" which will prep the genome for minimap2 alignment used in the long read analyses.
+
 >Boosting is disabled with long reads, as no training of parameters was done with long reads yet.
 
 >While we've observed detection of driver mutations using long IsoSeq reads, no benchmarking of overall accuracy has been performed as of yet.
