@@ -95,13 +95,10 @@ We aim to be responsive with user support. You will be responded to within hours
 
 Users of CTAT-Mutations should reference this GitHub Repo (https://github.com/NCIP/ctat-mutations) and also consider referencing the relevant resources leveraged incluing:
 
-- GATK: DePristo M, Banks E, Poplin R, Garimella K, Maguire J, Hartl C, Philippakis A, del Angel G, Rivas MA, Hanna M, McKenna A, Fennell T, Kernytsky A, Sivachenko A, Cibulskis K, Gabriel S, Altshuler D, Daly M. (2011). A framework for variation discovery and genotyping using next-generation DNA sequencing data. Nat Genet, 43:491-498. [DOI: 10.1038/ng.806.](http://dx.doi.org/10.1038/ng.806)
+- GATK: DePristo M, Banks E, Poplin R, Garimella K, Maguire J, Hartl C, Philippakis A, del Angel G, Rivas MA, Hanna M, McKenna A, Fennell T, Kernytsky A, Sivachenko A, Cibulskis K, Gabriel S, Altshuler D, Daly M. (2011). A framework for variation discovery and genotyping using next-generation DNA sequencing data. Nat Genet, 43:491-498. [DOI: 10.1038/ng.806.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3083463/)
 
 
-- STAR aligner: STAR: ultrafast universal RNA-seq aligner.
-Dobin A, Davis CA, Schlesinger F, Drenkow J, Zaleski C, Jha S, Batut P, Chaisson M, Gingeras TR.
-Bioinformatics. 2013 Jan 1;29(1):15-21. doi: 10.1093/bioinformatics/bts635. Epub 2012 Oct 25.
-PMID: 23104886
+- STAR aligner: [STAR: ultrafast universal RNA-seq aligner.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530905/) Dobin A, Davis CA, Schlesinger F, Drenkow J, Zaleski C, Jha S, Batut P, Chaisson M, Gingeras TR. Bioinformatics. 2013 Jan 1;29(1):15-21. doi: 10.1093/bioinformatics/bts635. Epub 2012 Oct 25. PMID: 23104886
 
 - OpenCRAVAT:  Pagel KA et al. [Integrated Informatics Analysis of Cancer-Related Variants. JCO Clinical Cancer Informatics 2020](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7113103/) 4, 310-317.
 
