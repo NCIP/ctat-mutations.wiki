@@ -109,6 +109,7 @@ PMID: 23104886
 
 ### Notable uses of CTAT-Mutations or Benchmarking 
 
+- Liu F, Zhang Y, Zhang L, Li Z, Fang Q, Gao R, Zhang Z. Systematic comparative analysis of single-nucleotide variant detection methods from single-cell RNA sequencing data. Genome Biol. 2019 Nov 19;20(1):242. doi: 10.1186/s13059-019-1863-4. PMID: 31744515; PMCID: PMC6862814.
 
 
 ## Funding
