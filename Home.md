@@ -103,13 +103,13 @@ Dobin A, Davis CA, Schlesinger F, Drenkow J, Zaleski C, Jha S, Batut P, Chaisson
 Bioinformatics. 2013 Jan 1;29(1):15-21. doi: 10.1093/bioinformatics/bts635. Epub 2012 Oct 25.
 PMID: 23104886
 
-- OpenCRAVAT:  Pagel KA et al. Integrated Informatics Analysis of Cancer-Related Variants. JCO Clinical Cancer Informatics 2020 4, 310-317.
+- OpenCRAVAT:  Pagel KA et al. [Integrated Informatics Analysis of Cancer-Related Variants. JCO Clinical Cancer Informatics 2020](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7113103/) 4, 310-317.
 
-- Rediportal: Picardi E, D'Erchia AM, Lo Giudice C, Pesole G. REDIportal: a comprehensive database of A-to-I RNA editing events in humans. Nucleic Acids Res. 2017 Jan 4;45(D1):D750-D757. doi: 10.1093/nar/gkw767. Epub 2016 Sep 1. PMID: 27587585; PMCID: PMC5210607.
+- Rediportal: Picardi E, D'Erchia AM, Lo Giudice C, Pesole G. [REDIportal: a comprehensive database of A-to-I RNA editing events in humans. Nucleic Acids Res. 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210607/) Jan 4;45(D1):D750-D757. doi: 10.1093/nar/gkw767. Epub 2016 Sep 1. PMID: 27587585; PMCID: PMC5210607.
 
 ### Notable uses of CTAT-Mutations or Benchmarking 
 
-- Liu F, Zhang Y, Zhang L, Li Z, Fang Q, Gao R, Zhang Z. Systematic comparative analysis of single-nucleotide variant detection methods from single-cell RNA sequencing data. Genome Biol. 2019 Nov 19;20(1):242. doi: 10.1186/s13059-019-1863-4. PMID: 31744515; PMCID: PMC6862814.
+- Liu F, Zhang Y, Zhang L, Li Z, Fang Q, Gao R, Zhang Z. [Systematic comparative analysis of single-nucleotide variant detection methods from single-cell RNA sequencing data. Genome Biol. 2019](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1863-4) Nov 19;20(1):242. doi: 10.1186/s13059-019-1863-4. PMID: 31744515; PMCID: PMC6862814.
 
 
 ## Funding
