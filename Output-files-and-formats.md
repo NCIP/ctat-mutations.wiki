@@ -42,4 +42,7 @@ The variant annotations and descriptions include:
 | | |
 | Homopolymer |  Variant is located in or near a homopolymer sequence |
 | | |
+| FATHMM | FATHMM (Functional Analysis through Hidden Markov Models). 'Pathogenic':Cancer or damaging 'Neutral':Passanger or Tolerated. |
+| | |
+
 
