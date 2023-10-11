@@ -20,7 +20,7 @@ The variant annotations and descriptions include:
 | GENE         | Gene name DP - combined depth across samples                                                                                                                                                                                                                                         |
 | QUAL         | A quality score associated with the inference of the given alleles.                                                                                                                                                                                                                  |
 | MQ           | RMS mapping quality        |                                                                                                                                                                                                                                                          |
-| RNAEDIT      | A known or predicted RNA-editing site |
+| RNAEDIT      | A known or predicted RNA-editing site (from Rediportal) |
 |              |                      |
 | RPT          | Repeat family from UCSC Genome Browser Repeatmasker Annotations |
 |  |   |
