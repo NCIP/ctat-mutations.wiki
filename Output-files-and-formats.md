@@ -17,7 +17,7 @@ The variant annotations and descriptions include:
 | POS          | The 1-based position of the variation on the given sequence.                                                                                                                                                                                                                         |
 | REF          | Base(s) at position in the reference genome (hg38)                                                                                                                                                                                                                                   |
 | ALT          | Alternate base(s)                                                                                                                                                                                                                                                                    |
-| GENE         | Gene name DP - combined depth across samples                                                                                                                                                                                                                                         |
+| GENE         | The name of the gene/s in the genomic region of the SNP as annotated by SNPeff                                                                                                                                                                                                                                         |
 | QUAL         | A quality score associated with the inference of the given alleles.                                                                                                                                                                                                                  |
 | MQ           | RMS mapping quality        |                                                                                                                                                                                                                                                          |
 | RNAEDIT      | A known or predicted RNA-editing site (from Rediportal) |
@@ -40,3 +40,6 @@ The variant annotations and descriptions include:
 | | |
 | ANN | SnpEff annotations |
 | | |
+| Homopolymer |  Variant is located in or near a homopolymer sequence |
+| | |
+
