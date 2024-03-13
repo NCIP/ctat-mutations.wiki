@@ -5,4 +5,5 @@
 * [Outputs Described](Output-files-and-formats)
 * [Using PacBio Long ISO-seq Reads](https://github.com/NCIP/ctat-mutations/wiki#variant-calling-with-isoseq-long-reads)
 * [Interactive Visualizations](CTAT-mutations-visualization)
+* [Identifying Variants in Single Cell Transcriptomes](single-cell-variant-calling)
 
