@@ -56,5 +56,5 @@ chr10:100000235:C:T     TGACTAGTCATTCACT        1.0     0.0
 chr10:100000235:C:T     TGAGCCGAGTTGTAGA        1.0     0.0
 ```
 
-From this output, you can extract for every variant the cells that express the REF and/or the ALT allele, and explore these further using single cell analysis techniques - such as painting variant containing cells in a UMAP plot.
+From this output, you can extract for every variant the cells that express the REF and/or the ALT allele, and explore these further using single cell analysis techniques - such as painting variant containing cells in a UMAP plot, or identifying those variants that show up in tumor cells as opposed to normal cells and likely represent somatic mutations.
 
