@@ -1,5 +1,11 @@
 # CTAT-Mutations Docker and Singularity Images
 
+
+# CTAT-Mutations is available on Dockstore for plug/play with Cloud environments
+
+You can import a preconfigured CTAT-Mutations for GRCh38 from [Dockstore](https://dockstore.org/workflows/github.com/TrinityCTAT/ctat-mutations/hg38_ctat_mutations:master?tab=info)
+
+
 # Run Trinity Using Docker
 
 <img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/trinityrnaseq/images/docker_logo.svg" width=500 />
