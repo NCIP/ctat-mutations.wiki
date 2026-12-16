@@ -1,3 +1,5 @@
+> **CTAT-Mutations has been succeeded by [ctat-mutations-DV](https://github.com/MethodsDev/ctat-mutations-DV).** It calls variants with DeepVariant and supports Illumina, PacBio long-read and single-cell RNA-seq. This repository is no longer developed or maintained. New users should start with the [ctat-mutations-DV documentation](https://github.com/MethodsDev/ctat-mutations-DV/wiki).
+
 >Please be sure to have [installed the CTAT-Mutations Pipeline software](CTAT-mutations-installation) including [setting up the CTAT genome library](CTAT-mutations-installation#CTAT-mutations-Genome-Lib-Installation) before running the pipeline.
 
 

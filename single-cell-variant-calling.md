@@ -1,3 +1,5 @@
+> **CTAT-Mutations has been succeeded by [ctat-mutations-DV](https://github.com/MethodsDev/ctat-mutations-DV).** It calls variants with DeepVariant and supports Illumina, PacBio long-read and single-cell RNA-seq. This repository is no longer developed or maintained. New users should start with the [ctat-mutations-DV documentation](https://github.com/MethodsDev/ctat-mutations-DV/wiki).
+
 # Calling Variants from Single Cell Transcriptomes
 
 Our current approach for detecting variants and mutations in single cells involves running CTAT-Mutations on all reads, identifying variants, and then identifying the cells expressing reference or alternate allelic variants.

@@ -1,3 +1,5 @@
+**Successor:** [ctat-mutations-DV](https://github.com/MethodsDev/ctat-mutations-DV) ([docs](https://github.com/MethodsDev/ctat-mutations-DV/wiki))
+
 * [CTAT-Mutations Home](Home)
 * [Installing CTAT-Mutations](CTAT-mutations-installation)
     * [run using Docker or Singularity](https://github.com/NCIP/ctat-mutations/wiki/ctat_mutations_docker_singularity)

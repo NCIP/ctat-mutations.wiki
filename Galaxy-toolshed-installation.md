@@ -1,3 +1,5 @@
+> **CTAT-Mutations has been succeeded by [ctat-mutations-DV](https://github.com/MethodsDev/ctat-mutations-DV).** It calls variants with DeepVariant and supports Illumina, PacBio long-read and single-cell RNA-seq. This repository is no longer developed or maintained. New users should start with the [ctat-mutations-DV documentation](https://github.com/MethodsDev/ctat-mutations-DV/wiki).
+
 1. Git clone Galaxy by following instructions [here](https://galaxyproject.org/admin/get-galaxy/).
 2. cd </path/to/galaxy>
 3. Configure Galaxy (config/galaxy.yml) with settings below:
